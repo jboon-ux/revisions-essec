@@ -6,7 +6,7 @@
  "code": "DEVD31118",
  "lang": "FR",
  "src": true,
- "srcnote": "Chapitres 1 à 5 rédigés à partir des supports des séances 1 à 5 publiés sur Moodle ; plan des séances et modalités tirés des supports et de la répartition des exposés. Les autres supports ne sont pas encore en ligne : ces chapitres présentent les notions de référence du thème annoncé (droit français), à compléter avec les slides harmonisées.",
+ "srcnote": "Chapitres 1 à 5 et 8 rédigés à partir des supports des séances 1 à 5 et 8 publiés sur Moodle ; plan des séances et modalités tirés des supports et de la répartition des exposés. Les autres supports ne sont pas encore en ligne : ces chapitres présentent les notions de référence du thème annoncé (droit français), à compléter avec les slides harmonisées.",
  "eval": "Examen oral (exposé en groupe) : 40 %. Examen final : QCM pendant la dernière séance, 60 %, sur les slides harmonisées. Participation : jusqu'à +2 points, sans malus.",
  "chapters": [
   [
@@ -36,6 +36,10 @@
   [
    "conc",
    "Droit de la concurrence"
+  ],
+  [
+   "resp",
+   "Responsabilité civile et pénale"
   ]
  ],
  "fr": [
@@ -73,6 +77,11 @@
    "conc",
    "S7 · Droit de la concurrence",
    "\n<h4>Introduction : entretenir une économie concurrentielle</h4>\n<ul><li>Le droit de la concurrence vise à entretenir une économie fondée sur la concurrence entre entreprises : présomption que le marché ne s'« auto-régule » pas.</li>\n<li>Modèle de référence : la <b>concurrence pure et parfaite</b> — produit identique vendu par toutes les entreprises ; aucune ne peut influencer les prix, quelles que soient ses parts de marché ; information complète et parfaite des consommateurs ; capital (dont humain) parfaitement mobile et aucun coût d'entrée.</li>\n<li><b>Rôle central de l'analyse économique</b> (plus que dans toute autre branche du droit) : les marchés ne sont jamais parfaitement compétitifs, il faut peser les effets pro- et anti-compétitifs de chaque pratique. Concepts très interprétables (qu'est-ce que la concurrence ? la dominance ?), variables selon l'évolution des marchés et les priorités politiques.</li>\n<li>Objectif central : <b>protéger l'intérêt des consommateurs</b> — mentionné surtout dans la doctrine et la jurisprudence (≠ la loi), donc débattu.</li>\n<li>Périmètre : le droit vise l'<b>entreprise</b> (≠ société) = « toute entité exerçant une activité économique, indépendamment du statut juridique de cette entité » (société individuelle, groupe de sociétés, entité publique...). Les amendes sont toutefois systématiquement imposées à une <b>personne morale</b>.</li>\n<li>Trois catégories de pratiques supervisées et sanctionnées dans le monde : <b>cartels</b>, <b>abus de position dominante</b>, <b>concentrations</b>.</li></ul>\n<h4>Les règles applicables (focus droit européen)</h4>\n<table><tr><th>Zone</th><th>Cartels</th><th>Abus de position dominante</th><th>Concentrations</th></tr>\n<tr><td><b>UE</b></td><td>Art. 101 TFUE</td><td>Art. 102 TFUE</td><td>Règlement n° 139/2004 (contrôle des concentrations)</td></tr>\n<tr><td><b>France</b></td><td>Art. L. 420-1 C. com.</td><td>Art. L. 420-2 C. com.</td><td>Art. L. 430-1 à L. 430-10 C. com.</td></tr>\n<tr><td><b>États-Unis</b></td><td>Section 1 du Sherman Act (1890)</td><td>Section 2 du Sherman Act</td><td>Clayton Act (1914), Hart-Scott-Rodino Act (1976)</td></tr></table>\n<ul><li>Convergence substantielle des règles dans le monde ; droit français très similaire au droit européen (applicable aux plus petits dossiers).</li>\n<li>Rôle central de la <b>jurisprudence</b> dans la définition des concepts principaux.</li>\n<li>Le droit de la concurrence est <b>d'ordre public</b> : il ne peut pas être écarté par contrat.</li></ul>\n<h4>Les cartels (art. 101 TFUE)</h4>\n<ul><li><b>Concept</b> : accord entre plusieurs entreprises dont l'<b>objet ou l'effet</b> est d'empêcher, de restreindre ou de fausser le jeu de la concurrence. Exemples majeurs : fixation des prix et répartition de marchés.</li>\n<li><b>Régime</b> : interdiction de principe (art. 101(1)), sauf si l'accord est procompétitif — <b>quatre conditions</b> (art. 101(3)) :</li></ul>\n<ol><li>L'accord contribue à améliorer la production ou la distribution des produits ou à promouvoir le progrès technique ou économique ;</li>\n<li>Les utilisateurs (consommateurs) reçoivent une partie équitable du profit qui en résulte ;</li>\n<li>Pas de restrictions qui ne soient indispensables pour atteindre ces objectifs ;</li>\n<li>Pas d'élimination de la concurrence.</li></ol>\n<ul><li>Exemple : un distributeur bénéficiant d'une <b>exclusivité</b> pour distribuer les produits d'un fournisseur dans une zone, pour l'inciter à investir dans son réseau de distribution.</li></ul>\n<h4>Abus de position dominante (art. 102 TFUE)</h4>\n<ul><li><b>Analyse en deux étapes</b> : (i) identifier le <b>marché pertinent</b> sur lequel les entreprises opèrent (il peut être très large ou très spécifique) ; (ii) établir la <b>position dominante</b> sur ce marché.</li>\n<li><b>Dominance</b> : présomption si parts de marché <b>&gt; 50 %</b> ; peu probable en dessous de <b>40 %</b>. Elle résulte souvent d'une supériorité économique (économies d'échelle, effets de réseau, « coûts de transfert », technologie supérieure...) ou d'obstacles légaux (brevets).</li>\n<li><b>La dominance n'est pas illégale en soi</b> — seuls les abus le sont. Plus l'entreprise est dominante, plus il est aisé de prouver la dominance (autres facteurs : barrières à l'entrée, position des concurrents, clients, fournisseurs).</li>\n<li>Abus <b>d'éviction</b> : empêcher de nouveaux entrants (exclusivité avec un fournisseur, prix prédateurs...).</li>\n<li>Abus <b>d'exploitation</b> : dégager une rente de monopole aux dépens des consommateurs (limitation de la production, prix excessifs, pratiques discriminatoires...).</li></ul>\n<h4>Exemples d'abus</h4>\n<ul><li><b>Prix excessifs</b> : prix reflétant une rente de monopole ou décorrélés des coûts (ex. : frais de licence excessifs imposés par une société de droits d'auteur). Sanctionnés dans l'UE, beaucoup moins aux États-Unis.</li>\n<li><b>Prix prédateurs</b> : prix <b>inférieurs au coût marginal</b> pour exclure les concurrents, puis rehaussement des prix (ex. : opérateur mobile offrant des prix très bas, à perte, jusqu'à l'éviction des concurrents).</li>\n<li><b>Refus de contracter</b> : refuser l'accès à des droits ou biens essentiels aux concurrents pour leur nuire (ex. : empêcher les créateurs d'applications d'offrir leurs apps sur sa plateforme — interopérabilité ; résiliation d'un contrat profitable exclusivement motivée par la volonté de nuire).</li></ul>\n<h4>Le contrôle des concentrations</h4>\n<ul><li><b>Champ</b> : fusions, mais aussi acquisitions d'actifs ou de participations majoritaires voire minoritaires, joint ventures, contrats de long terme...</li>\n<li><b>Intégration</b> : <b>verticale</b> (différentes étapes de la chaîne d'approvisionnement), <b>horizontale</b> (même étape, même marché — habituellement la plus problématique) ou de <b>conglomérat</b> (marchés liés).</li>\n<li><b>Philosophie</b> : acquérir des parts de marché par fusion est vu comme moins « légitime » que par l'activité opérationnelle et l'innovation (caractère « artificiel »), mais les fusions peuvent avoir des effets bénéfiques (économies d'échelle, meilleure gestion) → mise en balance des effets pro- et anti-compétitifs.</li>\n<li><b>Méthode</b> : analyse <b>prospective et contrefactuelle</b> par les autorités pour mesurer le risque pour la concurrence.</li>\n<li><b>Règles substantielles</b> : concentration = possibilité d'exercer une <b>influence déterminante</b> sur une autre entreprise ; interdite si elle « entrave de manière significative une concurrence effective » (création ou renforcement d'une position dominante, opportunités de coordination, acquisition d'un concurrent potentiel...). Les bénéfices économiques substantiels profitant aux consommateurs (ex. : baisse des prix) peuvent être pris en compte.</li>\n<li><b>Test des parts de marché</b> : part combinée <b>&gt; 50 %</b> → opération généralement prohibée ; <b>25–50 %</b> → cas par cas ; <b>&lt; 25 %</b> → généralement autorisée.</li>\n<li><b>Procédure</b> : <b>pré-notification</b> à l'Autorité de la concurrence ou à la Commission européenne, puis examen. Décisions : interdiction (très rare) ; autorisation sous réserve d'engagements (rare) ; autorisation simple (grande majorité des cas).</li></ul>\n<h4>Architecture de supervision et d'application</h4>\n<ul><li><b>Système à deux niveaux</b> : Commission européenne (Direction générale de la concurrence — « DG COMP ») pour les affaires transfrontalières et importantes + autorités nationales de la concurrence dans chaque État membre (plus petits dossiers, en coopération avec la Commission).</li>\n<li><b>Seuils de compétence de la Commission</b> (concentrations) : chiffre d'affaires mondial cumulé &gt; <b>5 milliards €</b> et chiffres d'affaires individuels &gt; <b>250 millions €</b>, sauf si les 2/3 du chiffre d'affaires de chaque entreprise sont réalisés dans un même État membre.</li>\n<li><b>Recours</b> : tribunaux compétents ; contre les décisions de la Commission, Tribunal de l'Union européenne puis pourvoi devant la <b>CJUE</b>.</li></ul>\n"
+  ],
+  [
+   "resp",
+   "S8 · Responsabilité civile et pénale",
+   "\n<h4>Objectifs de la séance</h4>\n<p class=\"note\">Chaque décision quotidienne a des implications juridiques potentielles : un contrat signé trop vite, une négligence dans les processus de sécurité ou une validation budgétaire douteuse peuvent engager la responsabilité personnelle du décideur et celle de l'entreprise. Plan : responsabilité civile (principes, contrats, délits), responsabilité pénale (infractions, personnes morales), cartographie des risques, prévention et assurances.</p>\n<h4>I. Responsabilité civile : les fondamentaux</h4>\n<ul><li>Elle vise à <b>indemniser la victime</b> en restaurant sa situation antérieure : principe de la <b>réparation intégrale</b>.</li>\n<li>Trois conditions : le <b>dommage</b> (préjudice réel, certain et évaluable en argent : matériel, corporel, moral ou économique), la <b>faute ou fait générateur</b> (comportement fautif, négligence, manquement à une obligation) et le <b>lien de causalité</b> (direct et certain).</li>\n<li>La <b>preuve</b> est cruciale : conserver constats, emails, logs informatiques, photos, témoignages et expertises. Sans preuve solide, même un dommage réel est difficile à faire reconnaître.</li></ul>\n<h4>Responsabilité contractuelle</h4>\n<ul><li>Elle joue quand une obligation contractuelle n'est pas exécutée ou mal exécutée (retard de livraison, produit non conforme, service défaillant).</li>\n<li>Distinction fondamentale : <b>obligation de résultat</b> (garantir un résultat précis) vs <b>obligation de moyens</b> (mettre en œuvre tous les moyens nécessaires).</li>\n<li>Clauses essentielles : clauses de limitation ou d'exclusion de responsabilité (invalides en cas de dol ou de faute lourde), <b>plafonnement</b> (cap), <b>clause pénale</b> (indemnité forfaitaire prédéfinie), exclusions (pertes indirectes souvent exclues), <b>SLA</b> (engagements de performance mesurables).</li>\n<li><b>Force majeure</b> : exonère si l'événement est extérieur, irrésistible et imprévisible (catastrophe naturelle majeure, mais pas une simple grève ni un fournisseur défaillant).</li>\n<li>Exemple : un éditeur SaaS subit une panne de 48 h ; le client perd des ventes et réclame 50 000 €. Le contrat plafonne à 10 000 € et exclut les pertes indirectes : l'indemnisation est limitée.</li>\n<li>Remèdes possibles : exécution forcée, réduction du prix, résolution (annulation) après mise en demeure.</li></ul>\n<h4>Responsabilité délictuelle (hors contrat)</h4>\n<p>Elle s'applique en l'absence de lien contractuel entre l'auteur du dommage et la victime.</p>\n<table><tr><th>Fondement</th><th>Principe</th></tr>\n<tr><td><b>Fait personnel</b></td><td>Négligence ou imprudence causant un dommage à autrui (ex. : sol mouillé non signalé dans un magasin)</td></tr>\n<tr><td><b>Commettant-préposé</b></td><td>L'employeur répond des fautes de ses salariés commises dans le cadre de leurs fonctions, même sans faute de sa part</td></tr>\n<tr><td><b>Fait des choses</b></td><td>Responsabilité du gardien d'une chose qui a causé un dommage (véhicule, machine, animal)</td></tr>\n<tr><td><b>Produits défectueux</b></td><td>Responsabilité stricte du fabricant ou de l'importateur en cas de défaut de sécurité, sans preuve de faute</td></tr></table>\n<p><b>Concurrence déloyale</b> : <b>parasitisme</b> (copier le look and feel d'un concurrent, profiter de ses investissements marketing), <b>dénigrement</b> (diffuser des informations négatives sur un concurrent, vraies ou fausses), <b>désorganisation</b> (débauchage massif, rupture brutale de relations commerciales).</p>\n<h4>II. Responsabilité pénale : principes et infractions</h4>\n<ul><li>Elle vise à <b>punir et dissuader</b> (et non à réparer). Trois éléments cumulatifs : <b>élément légal</b> (un texte définit l'infraction), <b>élément matériel</b> (actes constitutifs) et <b>élément moral</b> (intention ou négligence).</li>\n<li><b>Personnes physiques</b> : dirigeants, cadres et salariés peuvent être poursuivis pour leurs actes. <b>Personnes morales</b> : responsables pénalement depuis 1994 des infractions commises pour leur compte par leurs organes ou représentants.</li>\n<li>Infractions fréquentes : <b>abus de biens sociaux</b> (usage des biens de l'entreprise à des fins personnelles, contraire à l'intérêt social et de mauvaise foi), <b>corruption et trafic d'influence</b>, <b>fraude et blanchiment</b> (fraude fiscale, dissimulation de l'origine de fonds illicites, manipulation comptable), <b>travail dissimulé</b>, atteintes à la santé, la sécurité et l'environnement.</li></ul>\n<h4>Sanctions et procédure pénale</h4>\n<table><tr><th>Personnes physiques</th><th>Personnes morales</th></tr>\n<tr><td>Amendes pouvant atteindre plusieurs millions d'euros ; prison de quelques mois à 10 ans pour les infractions graves ; interdictions (gérer une entreprise, exercer une profession, droits civiques) ; confiscation des biens ayant servi à l'infraction</td><td>Amendes jusqu'à 5 fois le montant prévu pour les personnes physiques ; dissolution dans les cas les plus graves ; fermeture temporaire ou définitive d'établissements ; exclusion des marchés publics (5 ans maximum) ; publication de la condamnation</td></tr></table>\n<ul><li>Procédure : <b>enquête</b> (investigations, auditions, perquisitions) &rarr; <b>garde à vue</b> (jusqu'à 48 h, prolongeable ; avocat dès la première heure) &rarr; <b>instruction</b> (juge d'instruction) &rarr; <b>audience</b> (tribunal correctionnel).</li>\n<li><b>CJIP</b> (convention judiciaire d'intérêt public) : alternative au procès pour corruption ou fraude fiscale. L'entreprise reconnaît les faits, paie une amende, met en place un programme de conformité et répare le préjudice, ce qui évite la condamnation publique.</li></ul>\n<h4>III. Cartographie des risques et assurances</h4>\n<ul><li>Démarche en 4 temps : <b>identifier</b> (activités sensibles, textes applicables), <b>analyser</b> (contrôles existants, failles), <b>planifier</b> (priorités, responsables, indicateurs), <b>améliorer</b> (actions, amélioration continue).</li>\n<li>Assurances : <b>RC Exploitation</b> (dommages aux tiers dans l'activité quotidienne), <b>RC Produits</b> (produits défectueux après livraison), <b>D&amp;O</b> (responsabilité personnelle des dirigeants pour fautes de gestion), <b>cyber-risques</b> (cyberattaques, violations de données, interruptions de service), <b>rappel de produits</b> (coûts de retrait du marché).</li>\n<li>À négocier dans les contrats : notification d'incident (délais, modalités), étendue des assurances obligatoires, caps d'indemnisation, pénalités de retard, conformité réglementaire.</li></ul>\n<h4>À retenir</h4>\n<ul><li>Civil : comprendre et négocier les clauses, constituer et préserver les preuves, vérifier régulièrement les couvertures d'assurance.</li>\n<li>Pénal : former les équipes aux risques pénaux, mettre en place des contrôles internes solides, envisager la CJIP si une procédure est engagée.</li></ul>\n"
   ]
  ],
  "en": [
@@ -110,6 +119,11 @@
    "conc",
    "S7 · Competition law (Nov 25)",
    "\n<h4>Introduction: maintaining a competitive economy</h4>\n<ul><li>Competition law aims to maintain an economy based on competition between businesses: the presumption is that the market does not \"self-regulate\".</li>\n<li>Reference model: <b>pure and perfect competition</b> — identical product sold by all firms; no firm can influence prices whatever its market share; consumers have complete and perfect information; capital (including human) is perfectly mobile and there are no market entry costs.</li>\n<li><b>Central role of economic analysis</b> (more than in any other branch of law): markets are never perfectly competitive, so the pro- and anti-competitive effects of each practice must be weighed. Concepts (what is competition? dominance?) are largely open to interpretation as markets and political priorities evolve.</li>\n<li>Central objective: <b>protecting consumers' interest</b> — mentioned mainly in academic literature and case law (≠ statute), hence debated.</li>\n<li>Scope: the law focuses on the <b>undertaking</b> (≠ company) = \"any entity engaged in an economic activity, regardless of its legal status\" (sole proprietorship, group of companies, public entity...). Fines are nevertheless systematically imposed on a <b>legal person</b>.</li>\n<li>Three main categories of practices supervised and sanctioned worldwide: <b>cartels</b>, <b>abuse of dominant position</b>, <b>mergers</b>.</li></ul>\n<h4>Applicable rules (focus on EU law)</h4>\n<table><tr><th>Area</th><th>Cartels</th><th>Abuse of dominant position</th><th>Merger control</th></tr>\n<tr><td><b>EU</b></td><td>Art. 101 TFEU</td><td>Art. 102 TFEU</td><td>Merger Regulation No. 139/2004</td></tr>\n<tr><td><b>France</b></td><td>Art. L. 420-1 Commercial Code</td><td>Art. L. 420-2 Commercial Code</td><td>Art. L. 430-1 to L. 430-10 Commercial Code</td></tr>\n<tr><td><b>US</b></td><td>Section 1 of the Sherman Act (1890)</td><td>Section 2 of the Sherman Act</td><td>Clayton Act (1914), Hart-Scott-Rodino Act (1976)</td></tr></table>\n<ul><li>Substantial worldwide convergence; French law is very similar to EU law (applies to smaller cases).</li>\n<li>Central role of <b>case law</b> in defining the main concepts.</li>\n<li>Competition law is <b>mandatory public policy</b>: it cannot be contracted out.</li></ul>\n<h4>Cartels (Art. 101 TFEU)</h4>\n<ul><li><b>Concept</b>: an agreement between several undertakings whose <b>object or effect</b> is to prevent, restrict or distort competition. Major examples: price fixing and market sharing.</li>\n<li><b>Regime</b>: prohibited in principle (Art. 101(1)), unless the agreement is pro-competitive — <b>four conditions</b> (Art. 101(3)):</li></ul>\n<ol><li>It contributes to improving production or distribution or to promoting technical or economic progress;</li>\n<li>Users (consumers) receive a fair share of the resulting benefit;</li>\n<li>No restrictions that are not indispensable to those objectives;</li>\n<li>No elimination of competition.</li></ol>\n<ul><li>Example: a distributor granted <b>exclusive rights</b> to distribute a supplier's products in an area, to encourage investment in its distribution network.</li></ul>\n<h4>Abuse of dominant position (Art. 102 TFEU)</h4>\n<ul><li><b>Two-step analysis</b>: (i) identify the <b>relevant market</b> (which can be very broad or very specific); (ii) establish the <b>dominant position</b> on that market.</li>\n<li><b>Dominance</b>: presumed above <b>50%</b> market share; unlikely below <b>40%</b>. Often results from economic superiority (economies of scale, network effects, \"switching costs\", superior technology...) or legal barriers (patents).</li>\n<li><b>Dominance is not illegal in itself</b> — only abuses are. The more dominant the firm, the easier dominance is to prove (other factors: entry barriers, position of competitors/customers/suppliers).</li>\n<li><b>Exclusionary</b> abuse: keeping out new entrants (supplier exclusivity, predatory pricing...).</li>\n<li><b>Exploitative</b> abuse: extracting monopoly rent at consumers' expense (limiting production, excessive pricing, discriminatory practices...).</li></ul>\n<h4>Examples of abuse</h4>\n<ul><li><b>Excessive pricing</b>: prices reflecting monopoly rent or uncorrelated with costs (e.g. excessive licence fees charged by a copyright society). Sanctioned in the EU, much less in the US.</li>\n<li><b>Predatory pricing</b>: prices <b>below marginal cost</b> to drive out competitors, then raised again (e.g. a mobile operator selling at a loss until rivals are evicted).</li>\n<li><b>Refusal to deal</b>: denying competitors access to essential rights or goods to harm them (e.g. blocking app developers from a platform — interoperability; terminating a profitable contract solely to harm a competitor).</li></ul>\n<h4>Merger control</h4>\n<ul><li><b>Scope</b>: mergers, but also acquisitions of assets or of majority or even minority shareholdings, joint ventures, long-term contracts...</li>\n<li><b>Integration</b>: <b>vertical</b> (different stages of the supply chain), <b>horizontal</b> (same stage, same market — usually the most problematic) or <b>conglomerate</b> (related markets).</li>\n<li><b>Philosophy</b>: acquiring market share by merger is seen as less \"legitimate\" than through operations and innovation (\"artificial\" dominance), but mergers can have beneficial effects (economies of scale, better management) → pro- and anti-competitive effects are weighed.</li>\n<li><b>Method</b>: <b>prospective, counterfactual analysis</b> by competition authorities.</li>\n<li><b>Substantive rules</b>: a concentration is the possibility of exercising <b>decisive influence</b> over another undertaking; prohibited if it \"significantly impedes effective competition\" (creating or strengthening a dominant position, coordination opportunities, acquiring a potential competitor...). Substantial economic benefits for consumers (e.g. lower prices) may be taken into account.</li>\n<li><b>Market share test</b>: combined share <b>&gt; 50%</b> → generally prohibited; <b>25–50%</b> → case by case; <b>&lt; 25%</b> → generally cleared.</li>\n<li><b>Procedure</b>: <b>pre-notification</b> to the national authority or the European Commission, then review. Outcomes: prohibition (very rare); clearance subject to commitments (rare); unconditional clearance (the vast majority).</li></ul>\n<h4>Supervision and enforcement architecture</h4>\n<ul><li><b>Two-level system</b>: the European Commission (Directorate-General for Competition — \"DG COMP\") for major cross-border cases + national competition authorities in each Member State (smaller cases, cooperating with the Commission).</li>\n<li><b>Commission jurisdiction thresholds</b> (mergers): combined worldwide turnover &gt; <b>€5 billion</b> and individual turnovers &gt; <b>€250 million</b>, unless each undertaking makes 2/3 of its turnover in one and the same Member State.</li>\n<li><b>Appeals</b>: competent courts; against Commission decisions, the General Court of the EU, then appeal to the <b>CJEU</b>.</li></ul>\n"
+  ],
+  [
+   "resp",
+   "S8 · Civil and criminal liability",
+   "\n<h4>Session goals</h4>\n<p class=\"note\">Every day-to-day decision can carry legal implications: a contract signed too quickly, a lapse in safety processes or a doubtful budget approval can engage both the decision-maker's personal liability and the company's. Outline: civil liability (principles, contracts, torts), criminal liability (offences, legal entities), risk mapping, prevention and insurance.</p>\n<h4>I. Civil liability: the basics</h4>\n<ul><li>Its purpose is to <b>compensate the victim</b> by restoring the earlier situation: the principle of <b>full compensation</b>.</li>\n<li>Three conditions: the <b>damage</b> (real, certain and measurable in money: material, bodily, moral or economic), the <b>fault or triggering event</b> (wrongful conduct, negligence, breach of an obligation) and the <b>causal link</b> (direct and certain).</li>\n<li><b>Evidence</b> is crucial: keep reports, emails, IT logs, photos, witness statements and expert reports. Without solid evidence, even real damage is hard to get recognised.</li></ul>\n<h4>Contractual liability</h4>\n<ul><li>It applies when a contractual obligation is not performed or badly performed (late delivery, non-conforming goods, failing service).</li>\n<li>Key distinction: <b>obligation of result</b> (guarantee a specific result) vs <b>obligation of means</b> (use all necessary means).</li>\n<li>Essential clauses: limitation or exclusion of liability clauses (void for wilful misconduct or gross negligence), <b>cap</b> on compensation, <b>penalty clause</b> (predefined lump-sum compensation), exclusions (indirect losses often excluded), <b>SLA</b> (measurable performance commitments).</li>\n<li><b>Force majeure</b> exonerates if the event is external, irresistible and unforeseeable (a major natural disaster, but not a simple strike or a failing supplier).</li>\n<li>Example: a SaaS provider has a 48-hour outage; the customer loses sales and claims &euro;50,000. The contract caps liability at &euro;10,000 and excludes indirect losses: compensation is limited.</li>\n<li>Possible remedies: specific performance, price reduction, termination after formal notice.</li></ul>\n<h4>Tort liability (outside contract)</h4>\n<p>It applies where there is no contract between the person who caused the damage and the victim.</p>\n<table><tr><th>Basis</th><th>Principle</th></tr>\n<tr><td><b>Personal act</b></td><td>Negligence or carelessness causing damage to another (e.g. an unmarked wet floor in a shop)</td></tr>\n<tr><td><b>Employer-employee</b></td><td>The employer answers for employees' faults committed in the course of their duties, even without fault of its own</td></tr>\n<tr><td><b>Things in one's custody</b></td><td>Liability of the keeper of a thing that caused damage (vehicle, machine, animal)</td></tr>\n<tr><td><b>Defective products</b></td><td>Strict liability of the manufacturer or importer for a safety defect, with no need to prove fault</td></tr></table>\n<p><b>Unfair competition</b>: <b>free-riding</b> (copying a competitor's look and feel, profiting from its marketing investment), <b>disparagement</b> (spreading negative information about a competitor, true or false), <b>disorganisation</b> (mass poaching of staff, abrupt termination of commercial relationships).</p>\n<h4>II. Criminal liability: principles and offences</h4>\n<ul><li>Its purpose is to <b>punish and deter</b> (not to compensate). Three cumulative elements: <b>legal element</b> (a text defines the offence), <b>material element</b> (the acts) and <b>moral element</b> (intent or negligence).</li>\n<li><b>Individuals</b>: managers, executives and employees can be prosecuted for their acts. <b>Legal entities</b>: criminally liable since 1994 for offences committed on their behalf by their organs or representatives.</li>\n<li>Frequent offences: <b>misuse of company assets</b> (using company property for personal ends, against the company's interest and in bad faith), <b>corruption and influence peddling</b>, <b>fraud and money laundering</b> (tax fraud, concealing the origin of illicit funds, accounting manipulation), <b>undeclared work</b>, health, safety and environmental offences.</li></ul>\n<h4>Sanctions and criminal procedure</h4>\n<table><tr><th>Individuals</th><th>Legal entities</th></tr>\n<tr><td>Fines of up to several million euros; prison from a few months to 10 years for serious offences; bans (managing a company, practising a profession, civic rights); confiscation of property used in the offence</td><td>Fines up to 5 times the amount applicable to individuals; dissolution in the most serious cases; temporary or permanent closure of premises; exclusion from public procurement (5 years maximum); publication of the conviction</td></tr></table>\n<ul><li>Procedure: <b>investigation</b> (inquiries, interviews, searches) &rarr; <b>police custody</b> (up to 48 h, extendable; lawyer from the first hour) &rarr; <b>judicial investigation</b> (investigating judge) &rarr; <b>hearing</b> (criminal court).</li>\n<li><b>CJIP</b> (judicial public-interest agreement): an alternative to trial for corruption or tax fraud. The company admits the facts, pays a fine, sets up a compliance programme and repairs the harm, which avoids a public conviction.</li></ul>\n<h4>III. Risk mapping and insurance</h4>\n<ul><li>Four steps: <b>identify</b> (sensitive activities, applicable texts), <b>analyse</b> (existing controls, gaps), <b>plan</b> (priorities, owners, indicators), <b>improve</b> (actions, continuous improvement).</li>\n<li>Insurance: <b>public liability</b> (damage to third parties in daily business), <b>product liability</b> (defective products after delivery), <b>D&amp;O</b> (directors' personal liability for management faults), <b>cyber risks</b> (cyberattacks, data breaches, service interruptions), <b>product recall</b> (cost of withdrawing a product from the market).</li>\n<li>To negotiate in contracts: incident notification (deadlines, procedure), scope of mandatory insurance, compensation caps, late-delivery penalties, regulatory compliance.</li></ul>\n<h4>Key takeaways</h4>\n<ul><li>Civil: understand and negotiate clauses, build and preserve evidence, check insurance cover regularly.</li>\n<li>Criminal: train teams on criminal risks, set up solid internal controls, consider a CJIP if proceedings begin.</li></ul>\n"
   ]
  ],
  "ess": [
@@ -201,6 +215,20 @@
     "Concentrations : interdites si elles « entravent de manière significative une concurrence effective » ; test PDM combinée > 50 % prohibée, 25-50 % cas par cas, < 25 % autorisée ; pré-notification ; autorisation simple dans la grande majorité des cas.",
     "Contrôle : DG COMP (CA mondial cumulé > 5 Md€ et CA individuels > 250 M€, sauf 2/3 dans un même État membre) + autorités nationales ; recours Tribunal de l'UE puis CJUE."
    ]
+  ],
+  [
+   "resp",
+   [
+    "Responsabilité civile = indemniser la victime (réparation intégrale) ; 3 conditions : dommage (réel, certain, évaluable en argent), faute ou fait générateur, lien de causalité direct et certain.",
+    "La preuve est cruciale : constats, emails, logs, photos, témoignages, expertises.",
+    "Contractuelle : obligation de résultat vs de moyens ; clauses de limitation ou d'exclusion invalides en cas de dol ou faute lourde ; cap, clause pénale, exclusion des pertes indirectes, SLA.",
+    "Force majeure : événement extérieur, irrésistible et imprévisible (pas une simple grève ni un fournisseur défaillant). Remèdes : exécution forcée, réduction du prix, résolution après mise en demeure.",
+    "Délictuelle (hors contrat) : fait personnel, commettant-préposé (même sans faute de l'employeur), fait des choses, produits défectueux (responsabilité stricte). Concurrence déloyale : parasitisme, dénigrement, désorganisation.",
+    "Pénale = punir et dissuader ; 3 éléments cumulatifs : légal, matériel, moral. Personnes morales responsables depuis 1994 (infractions commises pour leur compte par organes ou représentants).",
+    "Sanctions personnes morales : amende jusqu'à 5 fois celle des personnes physiques, dissolution, fermeture d'établissements, exclusion des marchés publics (5 ans max), publication de la condamnation.",
+    "Procédure : enquête, garde à vue (48 h prolongeable, avocat dès la 1re heure), instruction, audience. CJIP : alternative au procès (corruption, fraude fiscale) : aveu des faits, amende, programme de conformité, réparation.",
+    "Cartographie des risques : identifier, analyser, planifier, améliorer. Assurances : RC exploitation, RC produits, D&O, cyber, rappel de produits."
+   ]
   ]
  ],
  "infos": [
@@ -247,7 +275,7 @@
   "fin": "D'après les slides de la séance 4",
   "contrat": "D'après les slides de la séance 5",
   "conc": "Contenu de référence · slides pas encore publiées",
-  "resp": "Contenu de référence · slides pas encore publiées",
+  "resp": "D'après les slides de la séance 8 (Moodle)",
   "litige": "Contenu de référence · slides pas encore publiées"
  },
  "badge": "Supports Moodle",
@@ -1943,11 +1971,166 @@
    ],
    0,
    "Art. 1221 : exécution en nature sauf impossibilité ou disproportion manifeste ; résolution : clause résolutoire, juge ou notification unilatérale (art. 1224-1230)."
+  ],
+  [
+   "resp",
+   "Un éditeur SaaS subit une panne de 48 h ; le client réclame 50 000 €. Le contrat plafonne la responsabilité à 10 000 € et exclut les pertes indirectes. Quelle indemnisation peut-il en principe obtenir ?",
+   [
+    "50 000 €, car le plafond est toujours inopposable",
+    "Au plus 10 000 €, la clause de plafonnement jouant sauf dol ou faute lourde",
+    "Rien, car une panne est un cas de force majeure",
+    "Le double du plafond, par application de la clause pénale"
+   ],
+   1,
+   "Cap et exclusion des pertes indirectes limitent l'indemnisation ; elles tombent seulement en cas de dol ou de faute lourde."
+  ],
+  [
+   "resp",
+   "Quelle liste correspond aux trois conditions de la responsabilité civile ?",
+   [
+    "Infraction, intention, sanction",
+    "Contrat, faute, preuve",
+    "Dommage, assurance, mise en demeure",
+    "Dommage, faute (fait générateur), lien de causalité"
+   ],
+   3,
+   "Réparation intégrale : dommage réel, certain et évaluable, fait générateur et lien direct et certain."
+  ],
+  [
+   "resp",
+   "Une grève des transporteurs empêche un fournisseur de livrer. Peut-il invoquer la force majeure ?",
+   [
+    "Non, une simple grève ou un fournisseur défaillant ne remplit pas les critères",
+    "Oui, toute grève est irrésistible",
+    "Oui, mais seulement si le contrat est verbal",
+    "Non, la force majeure n'existe qu'en droit pénal"
+   ],
+   0,
+   "Force majeure : événement extérieur, irrésistible et imprévisible ; une simple grève ou un fournisseur défaillant ne suffit pas."
+  ],
+  [
+   "resp",
+   "Un salarié blesse un tiers dans l'exercice de ses fonctions. Qui répond du dommage, même sans faute personnelle ?",
+   [
+    "Uniquement le tiers victime",
+    "Le tribunal de commerce",
+    "L'employeur (commettant)",
+    "Personne, faute de contrat"
+   ],
+   2,
+   "Responsabilité du commettant du fait de son préposé."
+  ],
+  [
+   "resp",
+   "Un produit défectueux cause un incendie chez un client. Que doit prouver la victime contre le fabricant ?",
+   [
+    "La faute intentionnelle du fabricant",
+    "L'existence d'un contrat signé",
+    "Rien : le fabricant paie toujours",
+    "Le défaut de sécurité, le dommage et le lien de causalité, sans avoir à prouver la faute"
+   ],
+   3,
+   "Produits défectueux : responsabilité stricte, sans nécessité de prouver la faute."
+  ],
+  [
+   "resp",
+   "Copier le look and feel d'un concurrent pour profiter de ses investissements marketing constitue :",
+   [
+    "Du dénigrement",
+    "Du parasitisme",
+    "De la désorganisation",
+    "Une clause pénale"
+   ],
+   1,
+   "Parasitisme ; dénigrement = informations négatives, désorganisation = débauchage massif ou rupture brutale."
+  ],
+  [
+   "resp",
+   "Quels éléments faut-il cumuler pour engager la responsabilité pénale ?",
+   [
+    "Dommage, faute, lien de causalité",
+    "Mise en demeure, preuve, expertise",
+    "Élément légal, élément matériel, élément moral",
+    "Élément légal et préjudice financier uniquement"
+   ],
+   2,
+   "Texte d'incrimination, actes matériels, intention ou négligence."
+  ],
+  [
+   "resp",
+   "Depuis quand les personnes morales sont-elles pénalement responsables en droit français, d'après la séance ?",
+   [
+    "1994",
+    "1804",
+    "2008",
+    "1958"
+   ],
+   0,
+   "Depuis 1994, pour les infractions commises pour leur compte par leurs organes ou représentants."
+  ],
+  [
+   "resp",
+   "Quelle sanction est prévue pour une personne morale ?",
+   [
+    "Garde à vue de 48 h",
+    "Prison de 10 ans",
+    "Retrait du permis de conduire",
+    "Amende jusqu'à 5 fois le montant prévu pour les personnes physiques"
+   ],
+   3,
+   "Amende x5, dissolution, fermeture d'établissements, exclusion des marchés publics (5 ans max), publication de la condamnation."
+  ],
+  [
+   "resp",
+   "Quelle est la durée de la garde à vue indiquée dans la séance (avant prolongation) ?",
+   [
+    "Jusqu'à 6 h, sans avocat",
+    "Jusqu'à 48 h, avec un avocat dès la première heure",
+    "Jusqu'à 7 jours",
+    "Jusqu'à 24 h, avocat au bout de 12 h"
+   ],
+   1,
+   "Garde à vue : jusqu'à 48 h (prolongeable), avocat dès la première heure."
+  ],
+  [
+   "resp",
+   "Quelle affirmation décrit la CJIP ?",
+   [
+    "Une condamnation publique avec fermeture de l'établissement",
+    "Une assurance couvrant les dirigeants",
+    "Une alternative au procès : l'entreprise reconnaît les faits, paie une amende, met en place un programme de conformité et répare le préjudice",
+    "Un recours devant la Cour de cassation"
+   ],
+   2,
+   "CJIP : pour corruption ou fraude fiscale ; évite la condamnation publique."
+  ],
+  [
+   "resp",
+   "Quelle assurance couvre la responsabilité personnelle des dirigeants pour fautes de gestion ?",
+   [
+    "D&O (Directors and Officers)",
+    "RC Produits",
+    "Rappel de produits",
+    "RC Exploitation"
+   ],
+   0,
+   "D&O ; RC exploitation = dommages aux tiers dans l'activité quotidienne ; RC produits = produits défectueux livrés."
+  ],
+  [
+   "resp",
+   "Dans quel ordre se déroule la démarche de cartographie des risques ?",
+   [
+    "Planifier, identifier, assurer, sanctionner",
+    "Identifier, analyser, planifier, améliorer",
+    "Analyser, condamner, indemniser, améliorer",
+    "Assurer, identifier, analyser, plaider"
+   ],
+   1,
+   "Quatre temps : identifier, analyser, planifier, améliorer."
   ]
  ],
  "cards": [],
  "pending": [
-  "Responsabilité civile et pénale",
   "Règlement des litiges"
  ],
  "exams": [],
