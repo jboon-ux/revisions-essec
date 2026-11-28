@@ -428,7 +428,7 @@ const allErr=()=>SUBJ.reduce((n,s)=>n+errIds(s.id).length,0);
 async function load(id){
   if(DATA[id])return DATA[id];
   if(window.__PRE&&window.__PRE[id])return DATA[id]=window.__PRE[id];
-  const r=await fetch(`data/${id}.json?v=20261127-str3`);if(!r.ok)throw new Error("Chargement impossible");return DATA[id]=await r.json();
+  const r=await fetch(`data/${id}.json?v=20261128-str4`);if(!r.ok)throw new Error("Chargement impossible");return DATA[id]=await r.json();
 }
 
 const courseQIds=s=>s.qcm.map((q,i)=>i).filter(i=>s.chapters.some(c=>c[0]===s.qcm[i][0]));
@@ -519,12 +519,13 @@ function bindHome(){document.querySelectorAll("tr[data-go]").forEach(tr=>tr.oncl
 /* ---------- Matière ---------- */
 function subject(s,tab,arg){
   const b=BY[s.id];const p=mastered(s.id)/Math.max(1,b.nq);
-  const tabs=[["cours","Cours"],["essentiel","Essentiel"],["qcm","QCM"],...(s.exercises?.length?[["exercices","Exercices"]]:[]),["infos","Infos"]];
+  const tabs=[["cours","Cours"],["essentiel","Essentiel"],["qcm","QCM"],...(s.exercises?.length?[["exercices","Exercices"]]:[]),...(s.cases?.length?[["cases","Cases"]]:[]),["infos","Infos"]];
   let body="";
   if(tab==="cours")body=arg!==undefined?reader(s,+arg):chapters(s);
   else if(tab==="essentiel")body=essentiel(s);
   else if(tab==="qcm")body=`<div id="qz"></div>`;
   else if(tab==="exercices")body=exercisePage(s,arg);
+  else if(tab==="cases")body=casesPage(s,arg);
   else body=infos(s);
   const nx=SESS.find(e=>e.sub===s.id&&fut(e)),ex=BOOT.events.find(e=>e.sub===s.id&&e.type==="exam"&&fut(e));
   return `<div class="pgh"><div class="t"><div class="eyebrow"><a href="#/">Tableau de bord</a><span>/</span><span>Cours</span></div><h1>${esc(s.name)}</h1>
@@ -550,6 +551,13 @@ function exercisePage(s,id){
  if(e){const x=e[lang]||e.fr;return `<div class="rtop"><a class="btn ghost sm" href="#/${s.id}/exercices">← Tous les exercices</a><span class="seg"><button data-lang="fr" class="${lang==="fr"?"on":""}">FR</button><button data-lang="en" class="${lang==="en"?"on":""}">EN</button></span></div><article class="doc"><h2>${esc(x[0])}</h2>${x[1]}</article>`}
  const avail=s.exerciseAvailability||[],quizzes=s.exerciseQuizLinks||[];
  return `<section class="panel"><div class="ph"><h2>Exercices ${esc(BY[s.id].short)}</h2><span class="muted">${list.length} supports</span></div><p style="padding:0 20px">${esc(s.exercisesDesc||"Exercices des séances, énoncés Moodle intégraux, Workbook et grilles Excel. Les corrigés proposés et officiels sont distingués.")}</p><ul class="chl">${list.map((x,i)=>`<li><a href="#/${s.id}/exercices/${x.id}"><span class="n">${i+1}</span><b>${esc(x.title)}</b><span>→</span></a></li>`).join("")}</ul></section>${avail.length?`<section class="es"><h3>Corrigés officiels non encore accessibles</h3><ul>${avail.map(([t,d,u])=>`<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a> · ${esc(d)}</li>`).join("")}</ul></section>`:""}${quizzes.length?`<section class="es"><h3>Auto-évaluations Moodle</h3><p>À faire directement sur Moodle, sans tentative lancée depuis ce site.</p><ul>${quizzes.map(([t,u])=>`<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)} ↗</a></li>`).join("")}</ul></section>`:""}`;
+}
+
+function casesPage(s,id){
+ const list=s.cases||[],e=list.find(x=>x.id===id);
+ if(e){const x=e.fr;return `<div class="rtop"><a class="btn ghost sm" href="#/${s.id}/cases">← Tous les cases</a></div><article class="doc"><h2>${esc(x[0])}</h2>${x[1]}</article>`}
+ const groups=[...new Set(list.map(x=>x.group))];
+ return `<section class="panel"><div class="ph"><h2>Cases ${esc(BY[s.id].short)}</h2><span class="muted">${list.length} séries</span></div>${groups.map(g=>`<h3 style="padding:0 20px;margin:14px 0 4px">${esc(g)}</h3><ul class="chl">${list.filter(x=>x.group===g).map(x=>`<li><a href="#/${s.id}/cases/${x.id}"><span class="n">${list.indexOf(x)+1}</span><b>${esc(x.title)}</b><span>→</span></a></li>`).join("")}</ul>`).join("")}</section>`;
 }
 
 function essentiel(s){
