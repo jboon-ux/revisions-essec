@@ -6,7 +6,7 @@
  "code": "IDSI31135",
  "lang": "EN",
  "src": true,
- "srcnote": "Programme officiel et slides publiées sur Moodle (séances 1-4, 6 et 7) ; consigne de l'exercice en classe sur la Digital Matrix. Les autres slides ne sont pas encore publiées : ces chapitres présentent les notions de référence du thème annoncé.",
+ "srcnote": "Programme officiel et slides publiées sur Moodle (séances 1-4, 6 et 7) ; consigne de l'exercice en classe sur la Digital Matrix ; slides de la séance 9 « IT & Sustainability » publiées sur Moodle le 1er décembre. La séance 5 (samedi) et la séance 8 présentent les notions de référence du thème annoncé.",
  "eval": "Examen final écrit, papier : 45 % (mardi 8 décembre, 16h30–17h30, horaire confirmé sur la page Moodle du cours ; format annoncé : 2 petits cases, 1 petit essay et 1 QCM ; cheat sheet de 2 pages autorisée). Travaux de groupe en classe : 30 %. Participation orale : 25 %. Présence obligatoire.",
  "chapters": [
   [
@@ -40,6 +40,10 @@
   [
    "reg",
    "Régulation du numérique"
+  ],
+  [
+   "sus",
+   "IT, IA et durabilité"
   ]
  ],
  "fr": [
@@ -222,6 +226,24 @@
     "Autres : directive Copyright (2019, article 17 : surveillance proactive, droit voisin de la presse) ; droit à la réparation (2024, USB-C, transparence des mises à jour, contre l'obsolescence programmée) ; eIDAS 2 (2024, portefeuille d'identité numérique européen d'ici fin 2026) ; en discussion en novembre 2026 : Digital Omnibus, Cybersecurity Act 2, Digital Networks Act, business wallets, règlement CSAM.",
     "États-Unis : USA PATRIOT Act (2001, élargit des pouvoirs d'enquête, pas un accès illimité aux données) ; FISA 702 (renseignement extérieur visant des non-Américains situés hors des États-Unis, sous conditions) ; CLOUD Act (2018, les fournisseurs américains peuvent devoir produire des données même stockées à l'étranger, sous procédure légale). Tension géopolitique : menaces de droits de douane de Trump (25 août 2025) contre les règles numériques.",
     "À retenir : (1) la cyber-régulation vise à encadrer le cyberespace dans toutes ses dimensions ; (2) l'UE a produit beaucoup de textes en 20 ans ; (3) ses limites sont géopolitiques, juridiques et liées à l'innovation. Cas en classe : note de 2 pages à un investisseur, qui identifie les textes UE/US applicables, explique pourquoi ils s'appliquent ou non, et conclut par une recommandation claire."
+   ]
+  ],
+  [
+   "sus",
+   [
+    "Le numérique n'est pas dématérialisé : il repose sur une infrastructure physique (data centers, cloud, réseaux) et des milliards d'appareils. L'IA consomme aussi de l'eau potable (refroidissement).",
+    "Quatre sources principales d'impact environnemental des SI : 1) data centers (électricité, refroidissement, eau, carbone) ; 2) matériel et appareils (extraction de métaux rares, fabrication, transport, cycles de remplacement courts) ; 3) réseaux et connectivité (mobile, fibre, infrastructure télécom, transmission) ; 4) déchets électroniques (fin de vie, recyclage, réemploi, économie circulaire).",
+    "Durabilité (ONU / rapport Brundtland 1989) : répondre aux besoins du présent sans compromettre la capacité des générations futures à répondre aux leurs. Cadres : ODD, « doughnut economics » et limites planétaires (Raworth 2017) ; lectures de Purvis et al. (2019) et Kotlarsky et al. (2023).",
+    "Pourquoi la durabilité compte : talents (67 % plus disposés à postuler, 68 % à accepter — IBM 2022 ; 89 % des Gen Z veulent du sens — Deloitte), investisseurs (plus de 30 000 Md$ d'actifs ESG, plus de 40 000 Md$ d'ici 2030 — Bloomberg 2024 ; fonds durables plus rentables : 12,5 % vs 9,2 % — Morgan Stanley 2025), consommateurs (49 % ont acheté un produit durable le mois passé — Globescan 2025 ; 90 % préfèrent les marques à emballage durable — Shorr 2025), régulation (CSRD : reporting ESG obligatoire pour ~50 000 entreprises en UE ; lignes directrices similaires en Chine dès 2026).",
+    "« Twin transformation » (Christmann et al., 2024) : transformation digitale et durable conjointes, où efficacité, innovation et impact s'alignent.",
+    "Face au changement climatique, il faut à la fois adaptation ET atténuation ; les SI (data analytics, IA) apportent des solutions dans les deux.",
+    "Exemples où l'IT est clé : agriculture (precision farming, réduction de l'eau), bâtiments (chauffage et éclairage intelligents, gestion de l'énergie), énergie (smart grids, optimisation des renouvelables), transport (optimisation d'itinéraires, mobilité intelligente, VE et réseau électrique).",
+    "Les 5 piliers du Green IT : 1) infrastructure verte (réduire énergie et eau) ; 2) matériel durable (réparer, réutiliser, allonger la durée de vie) ; 3) logiciel vert (applications plus efficaces) ; 4) cloud et IA responsables (optimiser les ressources de calcul et l'usage de l'IA) ; 5) gouvernance et mesure (mesurer l'empreinte, fixer des cibles, suivre les résultats).",
+    "Cinq bascules de l'ère de l'IA (Mikalef et al., 2025) : passive → agentique (l'IA comme acteur) ; contrôlable → autonome ; statique → dynamique ; explicable → inscrutable (processus opaques multicouches) ; légère → intensive en calcul (forte demande en énergie, data centers, refroidissement).",
+    "Triangle de la résilience de l'IA : IA durable (équilibre environnemental, social, économique), résilience par l'IA, IA responsable (assumer les conséquences), IA souveraine (contrôle indépendant de son système).",
+    "Changement de posture : passer d'un design centré humain (human centric) à un design centré planète (planet centric). Le Green UX Design intègre le climat dans chaque détail des solutions IT.",
+    "Le Green IT commence par les choix de conception : applications plus petites, données optimisées, durée de vie des appareils allongée, infrastructure efficace, IA responsable.",
+    "La durabilité est une responsabilité managériale : l'intégrer à la stratégie SI, aux achats, aux décisions d'investissement, à la gouvernance et aux indicateurs de performance."
    ]
   ]
  ],
@@ -1802,12 +1824,202 @@
    ],
    1,
    "La note devait identifier des textes pertinents, expliquer pourquoi ils s'appliquent ou non et conclure par une recommandation claire, sans survendre ni lister tous les problèmes possibles."
+  ],
+  [
+   "sus",
+   "Selon le cours, le numérique est « dématérialisé » : il n'a pas d'empreinte physique.",
+   [
+    "Vrai : le cloud est immatériel",
+    "Faux : il repose sur des data centers, des réseaux et des milliards d'appareils",
+    "Vrai, sauf pour l'IA",
+    "Faux, uniquement à cause des câbles sous-marins"
+   ],
+   1,
+   "Message central de la séance : le digital a une infrastructure physique (data centers, cloud, appareils) et consomme électricité et eau."
+  ],
+  [
+   "sus",
+   "Quelles sont les quatre sources principales d'impact environnemental des SI citées dans le cours ?",
+   [
+    "Data centers, matériel/appareils, réseaux, déchets électroniques",
+    "Data centers, logiciels, réseaux, salaires",
+    "Cloud, smartphones, e-mails, blockchain",
+    "Fabrication, marketing, transport, bureaux"
+   ],
+   0,
+   "1) data centers, 2) hardware et devices, 3) réseaux et connectivité, 4) e-waste."
+  ],
+  [
+   "sus",
+   "L'impact des data centers comprend notamment…",
+   [
+    "uniquement la consommation d'électricité",
+    "l'électricité, le refroidissement, la consommation d'eau et les émissions carbone",
+    "uniquement le bruit et la chaleur",
+    "uniquement l'occupation au sol"
+   ],
+   1,
+   "Électricité, systèmes de refroidissement, consommation d'eau et émissions carbone."
+  ],
+  [
+   "sus",
+   "Concernant le matériel (hardware), le cours souligne…",
+   [
+    "que les appareils sont neutres car recyclés à 100 %",
+    "l'extraction de métaux rares, la fabrication, le transport et des cycles de remplacement courts",
+    "que seul le transport compte",
+    "que la fabrication est sans impact"
+   ],
+   1,
+   "Extraction de métaux rares, manufacturing, transport et renouvellement rapide des appareils."
+  ],
+  [
+   "sus",
+   "La définition de la durabilité retenue dans le cours vient…",
+   [
+    "du protocole de Kyoto (1997)",
+    "du rapport Brundtland / ONU (1989)",
+    "de l'accord de Paris (2015)",
+    "du rapport Meadows (1972)"
+   ],
+   1,
+   "« Répondre aux besoins du présent sans compromettre la capacité des générations futures » (UN/Brundtland 1989)."
+  ],
+  [
+   "sus",
+   "Le modèle de la « doughnut economics » et des limites planétaires est associé à…",
+   [
+    "Raworth (2017)",
+    "Porter (1985)",
+    "Christensen (1997)",
+    "Nash (1950)"
+   ],
+   0,
+   "Kate Raworth, 2017."
+  ],
+  [
+   "sus",
+   "Selon les chiffres cités (IBM 2022, Deloitte), la durabilité influence les talents car…",
+   [
+    "elle n'a aucun effet mesurable",
+    "67 % sont plus disposés à postuler et 89 % des Gen Z veulent du sens dans leur travail",
+    "elle réduit les salaires proposés",
+    "elle ne concerne que les profils techniques"
+   ],
+   1,
+   "Talent & retention : 67 % (postuler), 68 % (accepter) — IBM 2022 ; 89 % des Gen Z — Deloitte."
+  ],
+  [
+   "sus",
+   "Côté investisseurs, le cours indique que…",
+   [
+    "les actifs ESG dépassent 30 000 Md$ et visent 40 000 Md$ en 2030, et les fonds durables ont de meilleurs rendements (12,5 % vs 9,2 %)",
+    "les actifs ESG stagnent sous 1 000 Md$",
+    "les fonds durables sous-performent toujours",
+    "la CSRD a supprimé les fonds ESG"
+   ],
+   0,
+   "Bloomberg 2024 (>30 000 Md$, >40 000 Md$ d'ici 2030) ; Morgan Stanley 2025 (12,5 % vs 9,2 %)."
+  ],
+  [
+   "sus",
+   "La CSRD (Corporate Sustainability Reporting Directive)…",
+   [
+    "interdit les data centers en Europe",
+    "impose un reporting ESG à environ 50 000 entreprises opérant dans l'UE",
+    "ne concerne que les banques",
+    "est une norme volontaire américaine"
+   ],
+   1,
+   "Pression réglementaire : reporting ESG obligatoire pour ~50 000 firmes en UE ; lignes directrices similaires en Chine dès 2026."
+  ],
+  [
+   "sus",
+   "La « twin transformation » (Christmann et al., 2024) désigne…",
+   [
+    "la transformation digitale et la transformation durable menées conjointement, là où efficacité, innovation et impact s'alignent",
+    "le passage du B2B au B2C",
+    "la double utilisation du cloud public et privé",
+    "la transformation des jumeaux numériques"
+   ],
+   0,
+   "Transformation digitale + durable : efficacité, innovation et impact alignés."
+  ],
+  [
+   "sus",
+   "Face au changement climatique, le cours rappelle qu'il faut…",
+   [
+    "uniquement l'atténuation",
+    "uniquement l'adaptation",
+    "à la fois l'adaptation et l'atténuation, et l'IT (data analytics, IA) peut contribuer aux deux",
+    "d'abord réguler, puis innover"
+   ],
+   2,
+   "Les effets du changement climatique exigent adaptation ET mitigation ; les SI apportent des solutions dans de nombreuses dimensions."
+  ],
+  [
+   "sus",
+   "Parmi les exemples où l'IT est clé pour la durabilité, le cours cite…",
+   [
+    "l'agriculture de précision, les bâtiments intelligents, les smart grids et l'optimisation des transports",
+    "uniquement les voitures électriques",
+    "uniquement le télétravail",
+    "la suppression des data centers"
+   ],
+   0,
+   "Agriculture (precision farming, eau), bâtiments (chauffage/éclairage/énergie), énergie (smart grids, renouvelables), transport (itinéraires, mobilité, VE)."
+  ],
+  [
+   "sus",
+   "Quels sont les 5 piliers du Green IT selon le cours ?",
+   [
+    "Infrastructure verte, matériel durable, logiciel vert, cloud et IA responsables, gouvernance et mesure",
+    "Énergie, eau, air, sol, biodiversité",
+    "Achat, vente, location, recyclage, réparation",
+    "Cloud, edge, IoT, IA, blockchain"
+   ],
+   0,
+   "1) green infrastructure, 2) sustainable hardware, 3) green software, 4) responsible cloud & AI, 5) governance & measurement."
+  ],
+  [
+   "sus",
+   "Le pilier « matériel durable » (sustainable hardware) consiste à…",
+   [
+    "jeter et racheter chaque année",
+    "réparer, réutiliser et allonger la durée de vie des équipements",
+    "interdire les ordinateurs portables",
+    "externaliser la fabrication"
+   ],
+   1,
+   "Repair, reuse, extend equipment lifespan."
+  ],
+  [
+   "sus",
+   "Dans les « cinq bascules de l'ère de l'IA » (Mikalef et al., 2025), on trouve notamment…",
+   [
+    "passive → agentique, explicable → inscrutable, légère → intensive en calcul",
+    "locale → mondiale, chère → gratuite",
+    "humaine → robotique, simple → double",
+    "ouverte → fermée, lente → rapide uniquement"
+   ],
+   0,
+   "Passive→agentic, contrôlable→autonome, statique→dynamique, explicable→inscrutable, légère→compute-intensive (forte demande en énergie et refroidissement)."
+  ],
+  [
+   "sus",
+   "Selon le cours, adopter une IA durable suppose de passer…",
+   [
+    "d'un design centré planète à un design centré humain",
+    "d'un design centré humain à un design centré planète, y compris via le Green UX Design",
+    "à un design centré actionnaire",
+    "à un design sans interface"
+   ],
+   1,
+   "Human centric → planet centric ; le Green UX intègre le climat dans chaque détail des solutions IT."
   ]
  ],
  "cards": [],
- "pending": [
-  "IT, IA et durabilité"
- ],
+ "pending": [],
  "exams": [
   {
    "id": "cheat",
@@ -1831,7 +2043,8 @@
   "proj": "2026-11-03",
   "cyber": "2026-11-10",
   "plat": "2026-11-17",
-  "data": "2026-11-07"
+  "data": "2026-11-07",
+  "sus": "2026-12-01"
  },
  "infoContent": [
   {
