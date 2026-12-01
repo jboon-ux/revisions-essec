@@ -6,7 +6,7 @@
  "code": "IDSI31135",
  "lang": "EN",
  "src": true,
- "srcnote": "Programme officiel et slides publiées sur Moodle (séances 1-4, 6 et 7) ; consigne de l'exercice en classe sur la Digital Matrix ; slides de la séance 9 « IT & Sustainability » publiées sur Moodle le 1er décembre. La séance 5 (samedi) et la séance 8 présentent les notions de référence du thème annoncé.",
+ "srcnote": "Programme officiel et slides publiées sur Moodle (séances 1-4, 6 et 7) ; consigne de l'exercice en classe sur la Digital Matrix ; slides de la séance 9 « IT & Sustainability » publiées sur Moodle le 1er décembre. Les slides des séances 5 (samedi) et 8 ne sont pas publiées : ces chapitres présentent les notions de référence du thème annoncé (séance 5 : contenu des vidéos 4 et 5 à préparer, disponibles sur Moodle).",
  "eval": "Examen final écrit, papier : 45 % (mardi 8 décembre, 16h30–17h30, horaire confirmé sur la page Moodle du cours ; format annoncé : 2 petits cases, 1 petit essay et 1 QCM ; cheat sheet de 2 pages autorisée). Travaux de groupe en classe : 30 %. Participation orale : 25 %. Présence obligatoire.",
  "chapters": [
   [
@@ -2026,6 +2026,174 @@
    ],
    1,
    "Human centric → planet centric ; le Green UX intègre le climat dans chaque détail des solutions IT."
+  ],
+  [
+   "data",
+   "Selon le cours (vidéo 4), « analytics » désigne…",
+   [
+    "la collecte de données personnelles à des fins publicitaires",
+    "l'analyse de données à l'aide de techniques mathématiques pour dégager des insights ou améliorer la décision",
+    "le stockage de données dans le cloud",
+    "la visualisation de données uniquement"
+   ],
+   1,
+   "Analytics = analysis of data using mathematical techniques, to enable insights or improve decision making."
+  ],
+  [
+   "data",
+   "Quels sont les trois types d'analytics présentés dans le cours ?",
+   [
+    "Descriptive, predictive, prescriptive",
+    "Passive, active, prédictive",
+    "Interne, externe, mixte",
+    "Simple, double, triple"
+   ],
+   0,
+   "Descriptive (ce qui s'est passé), predictive (ce qui va se passer), prescriptive (que faire)."
+  ],
+  [
+   "data",
+   "La descriptive analytics consiste à…",
+   [
+    "recommander la meilleure action",
+    "anticiper ce qui va se passer",
+    "décrire ce qui s'est passé, par agrégation de données et data mining",
+    "simuler des scénarios"
+   ],
+   2,
+   "Describe what has happened : data aggregation, data mining (avis clients, ventes, trafic web…)."
+  ],
+  [
+   "data",
+   "La predictive analytics s'appuie notamment sur…",
+   [
+    "des modèles statistiques et des algorithmes de prévision, à partir de données historiques (ex. CRM)",
+    "uniquement des sondages",
+    "des règles métier figées",
+    "des données temps réel exclusives"
+   ],
+   0,
+   "Statistical models, forecasting algorithm ; combine des données historiques (ex. CRM) pour identifier relations et patterns."
+  ],
+  [
+   "data",
+   "Quelle est l'application la plus célèbre de la predictive analytics citée dans le cours ?",
+   [
+    "les moteurs de recherche",
+    "les credit scores (prédire si un client paiera à temps)",
+    "les filtres anti-spam",
+    "la reconnaissance faciale"
+   ],
+   1,
+   "Credit scores : prédire si un client effectuera un paiement futur à temps."
+  ],
+  [
+   "data",
+   "La prescriptive analytics consiste à…",
+   [
+    "décrire le passé",
+    "prédire les ventes",
+    "fournir des recommandations sur ce qu'il faut faire pour atteindre un résultat, via optimisation et simulation de scénarios",
+    "interdire certaines décisions"
+   ],
+   2,
+   "Provide recommendations : algorithmes complexes d'optimisation et de simulation pour comparer des scénarios et prescrire la meilleure action."
+  ],
+  [
+   "data",
+   "Un algorithme qui compare quantitativement plusieurs scénarios pour prescrire la meilleure ligne d'action relève de…",
+   [
+    "la descriptive analytics",
+    "la predictive analytics",
+    "la prescriptive analytics",
+    "le data mining"
+   ],
+   2,
+   "Optimisation + simulation de scénarios = prescriptive."
+  ],
+  [
+   "data",
+   "Quels sont les « 3 Vs » du Big data (vidéo 5) ?",
+   [
+    "Vitesse, Valeur, Véracité",
+    "Volume, Velocity, Variety",
+    "Volume, Valeur, Vision",
+    "Variété, Véracité, Vision"
+   ],
+   1,
+   "Volume, Velocity, Variety."
+  ],
+  [
+   "data",
+   "Dans les 3 Vs, « Velocity » renvoie par exemple à…",
+   [
+    "la taille des fichiers en gigaoctets",
+    "la fréquence des données : real time, hourly, daily, monthly",
+    "la diversité texte/audio/vidéo",
+    "la vitesse du réseau uniquement"
+   ],
+   1,
+   "Velocity = real time, hourly, daily, monthly."
+  ],
+  [
+   "data",
+   "Dans les 3 Vs, « Variety » renvoie par exemple à…",
+   [
+    "text, click stream, audio, video",
+    "mégaoctets et gigaoctets",
+    "données journalières et mensuelles",
+    "bases SQL et NoSQL uniquement"
+   ],
+   0,
+   "Variety = text, click stream, audio, video."
+  ],
+  [
+   "data",
+   "Selon le cours, les bénéfices de l'analytics pour les entreprises se déclinent ainsi :",
+   [
+    "efficacité et productivité (opérationnel), décisions plus rapides et efficaces (tactique), meilleure performance financière (stratégique)",
+    "uniquement un gain de temps",
+    "réduction des coûts, des effectifs et des serveurs",
+    "image de marque, lobbying, notation"
+   ],
+   0,
+   "Operational (efficiency/productivity), tactical (faster, more effective decision making), strategic (better financial performance)."
+  ],
+  [
+   "data",
+   "« Faster, more effective decision making » est un bénéfice de l'analytics au niveau…",
+   [
+    "opérationnel",
+    "tactique",
+    "stratégique",
+    "réglementaire"
+   ],
+   1,
+   "Tactique."
+  ],
+  [
+   "data",
+   "« Better financial performance » est un bénéfice de l'analytics au niveau…",
+   [
+    "opérationnel",
+    "tactique",
+    "stratégique",
+    "technique"
+   ],
+   2,
+   "Stratégique."
+  ],
+  [
+   "data",
+   "Concernant la monétisation, le cours rappelle que…",
+   [
+    "les données n'ont aucune valeur marchande",
+    "les données peuvent être monétisées et vendues, comme dans le modèle « pay for attention »",
+    "seules les banques vendent des données",
+    "la vente de données est interdite dans l'UE"
+   ],
+   1,
+   "Data can be monetized and sold ; modèle « pay for attention »."
   ]
  ],
  "cards": [],
