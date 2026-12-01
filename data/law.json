@@ -2127,13 +2127,941 @@
    ],
    1,
    "Quatre temps : identifier, analyser, planifier, améliorer."
+  ],
+  [
+   "mock1",
+   "Une règle d'ordre public est une règle…",
+   [
+    "à laquelle les parties ne peuvent pas déroger par contrat",
+    "que les parties peuvent aménager librement",
+    "réservée au droit pénal",
+    "issue uniquement de la jurisprudence"
+   ],
+   0,
+   "Ordre public = impératif ; les règles supplétives, elles, sont modifiables par contrat."
+  ],
+  [
+   "mock1",
+   "Dans la hiérarchie des normes vue en séance 1, quelle norme occupe le sommet ?",
+   [
+    "La Constitution et le droit international",
+    "Le contrat entre les parties",
+    "La loi nationale",
+    "Les statuts de la société"
+   ],
+   0,
+   "Constitution et droit international > droit national > contrats."
+  ],
+  [
+   "mock1",
+   "Quel est le rôle des juridictions du fond (tribunal, cour d'appel) ?",
+   [
+    "Juger les faits et appliquer le droit",
+    "Dire le droit sans rejuger les faits",
+    "Sanctionner les manquements administratifs",
+    "Contrôler la constitutionnalité des lois"
+   ],
+   0,
+   "La Cour de cassation juge le droit ; les juridictions du fond jugent les faits et appliquent le droit."
+  ],
+  [
+   "mock1",
+   "SNC et SCS sont des sociétés…",
+   [
+    "de personnes",
+    "de capitaux",
+    "civiles par nature",
+    "nécessairement cotées"
+   ],
+   0,
+   "Sociétés de personnes : l'identité des associés prime (SARL, SAS, SA = sociétés de capitaux)."
+  ],
+  [
+   "mock1",
+   "Lequel de ces éléments n'est PAS une condition du contrat de société ?",
+   [
+    "Une clause d'exclusivité",
+    "Des apports",
+    "Le partage des bénéfices et des pertes",
+    "L'affectio societatis"
+   ],
+   0,
+   "Conditions du contrat de société : apports, partage bénéfices/pertes, affectio societatis."
+  ],
+  [
+   "mock1",
+   "Une succursale, contrairement à une filiale,…",
+   [
+    "n'a pas de personnalité morale distincte",
+    "possède sa propre personnalité morale",
+    "est obligatoirement détenue à 100 %",
+    "est une holding pure"
+   ],
+   0,
+   "Filiale = personne morale distincte ; succursale = simple établissement de la société."
+  ],
+  [
+   "mock1",
+   "Dans le modèle de gouvernance vu en cours, qui contrôle les dirigeants ?",
+   [
+    "Les actionnaires",
+    "Le commissaire aux comptes",
+    "L'AMF",
+    "Le juge commercial"
+   ],
+   0,
+   "Gouvernance = diriger (direction), administrer (conseil), contrôler (actionnaires)."
+  ],
+  [
+   "mock1",
+   "Un pacte d'actionnaires ne lie que…",
+   [
+    "ses signataires",
+    "tous les actionnaires",
+    "la société en toute hypothèse",
+    "les tiers de bonne foi"
+   ],
+   0,
+   "Le pacte n'oblige que ses signataires ; les statuts prévalent toujours."
+  ],
+  [
+   "mock1",
+   "La vision « stakeholder » de l'entreprise…",
+   [
+    "intègre un rôle sociétal au-delà de la valeur pour l'actionnaire",
+    "vise uniquement le profit des actionnaires",
+    "est interdite en droit français",
+    "supprime la notion d'intérêt social"
+   ],
+   0,
+   "Shareholder value (Friedman) vs stakeholder : rôle sociétal de l'entreprise."
+  ],
+  [
+   "mock1",
+   "Pour l'investisseur, le financement par dette se caractérise par…",
+   [
+    "un rendement limité et un risque dépendant de la subordination",
+    "un gain illimité",
+    "un droit de vote en assemblée générale",
+    "l'absence totale de risque"
+   ],
+   0,
+   "Capital : risque max, gain illimité ; dette : rendement limité, focus solvabilité."
+  ],
+  [
+   "mock1",
+   "Quel signal envoie le versement d'un dividende annuel fixe, accompagné de rachats d'actions ?",
+   [
+    "Un signal positif sur la santé de la société",
+    "Un signal de détresse financière",
+    "Une obligation légale reconduite chaque année",
+    "Une situation de sous-capitalisation"
+   ],
+   0,
+   "Aucune obligation légale de dividendes, mais le dividende fixe est un signal positif."
+  ],
+  [
+   "mock1",
+   "Un covenant positif est…",
+   [
+    "un engagement de faire (ex. : fournir régulièrement des états financiers)",
+    "un engagement de ne pas faire",
+    "une sûreté réelle",
+    "une clause de garantie d'actif et de passif"
+   ],
+   0,
+   "Covenants positifs (faire) / négatifs (ne pas faire) : protection contractuelle du créancier."
+  ],
+  [
+   "mock1",
+   "Dans la structure d'un contrat, quelle partie crée l'essentiel des droits et obligations ?",
+   [
+    "Les clauses",
+    "Le préambule",
+    "Les annexes",
+    "La page de garde"
+   ],
+   0,
+   "Le préambule pose le contexte sans créer de droits ; les clauses priment sur les annexes."
+  ],
+  [
+   "mock1",
+   "Un seuil dette/EBITDA dans un contrat sert typiquement de…",
+   [
+    "déclencheur pour le contrôle de la performance",
+    "clause pénale",
+    "condition de validité du contrat",
+    "règle de conflit de lois"
+   ],
+   0,
+   "Contrôle de la performance : critères et déclencheurs clairs, reporting, audit."
+  ],
+  [
+   "mock1",
+   "Pourquoi choisir un droit applicable et des tribunaux « neutres » dans un contrat international ?",
+   [
+    "Pour la neutralité, la compétence et la prédictibilité",
+    "Parce que la loi l'impose",
+    "Pour échapper à toute juridiction",
+    "Pour réduire les impôts"
+   ],
+   0,
+   "Droit applicable ≠ tribunaux compétents : on cherche neutralité, compétence, prédictibilité."
+  ],
+  [
+   "mock1",
+   "Quels sont les trois vices du consentement ?",
+   [
+    "Erreur, dol, violence",
+    "Erreur, fraude, négligence",
+    "Dol, force majeure, lésion",
+    "Violence, dol, incapacité"
+   ],
+   0,
+   "Vices du consentement : erreur, dol, violence (conditions de validité : consentement, capacité, contenu licite et certain)."
+  ],
+  [
+   "mock1",
+   "Une clause de tag along protège…",
+   [
+    "les minoritaires, qui peuvent vendre en même temps que le majoritaire",
+    "le majoritaire, en forçant les minoritaires à vendre",
+    "la société contre une OPA hostile",
+    "les créanciers de la société"
+   ],
+   0,
+   "Tag along = sortie conjointe ; drag along = entraînement forcé des minoritaires."
+  ],
+  [
+   "mock1",
+   "Dans un SPA, entre le signing et le closing, on trouve typiquement…",
+   [
+    "des conditions suspensives (autorité de la concurrence, financements)",
+    "le transfert immédiat des titres",
+    "le paiement de l'earnout",
+    "la dissolution de la société cible"
+   ],
+   0,
+   "Signing = engagement juridique ; closing = transfert des titres après réalisation des conditions suspensives."
+  ],
+  [
+   "mock1",
+   "L'interprétation d'un contrat recherche d'abord…",
+   [
+    "la commune intention des parties",
+    "le sens littéral des mots",
+    "l'intérêt du créancier",
+    "l'usage de la profession"
+   ],
+   0,
+   "Art. 1188 C. civ. : commune intention des parties, à défaut le sens qu'y donnerait une personne raisonnable."
+  ],
+  [
+   "mock1",
+   "Selon la doctrine et la jurisprudence, l'objectif central du droit de la concurrence est de…",
+   [
+    "protéger l'intérêt des consommateurs",
+    "protéger les petites entreprises des grandes",
+    "garantir les profits des entreprises",
+    "fixer les prix sur le marché"
+   ],
+   0,
+   "Objectif débattu mais central : l'intérêt des consommateurs (le marché ne s'auto-régule pas)."
+  ],
+  [
+   "mock1",
+   "Pour être exempté au titre de l'article 101(3) TFUE, un accord restrictif doit…",
+   [
+    "remplir quatre conditions cumulatives",
+    "être notifié à l'AMF",
+    "porter sur des produits de première nécessité",
+    "réunir au moins cinq entreprises"
+   ],
+   0,
+   "Amélioration, part équitable pour les utilisateurs, restrictions indispensables, pas d'élimination de la concurrence."
+  ],
+  [
+   "mock1",
+   "Avant d'apprécier l'existence d'une position dominante, il faut d'abord…",
+   [
+    "définir le marché pertinent",
+    "calculer le montant de l'amende",
+    "notifier l'opération à la DG COMP",
+    "consulter les consommateurs"
+   ],
+   0,
+   "Dominance : d'abord le marché pertinent, puis la position (présomption > 50 % de PDM)."
+  ],
+  [
+   "mock1",
+   "Une clause limitative de responsabilité contractuelle est invalide en cas de…",
+   [
+    "dol ou de faute lourde",
+    "faute simple",
+    "force majeure",
+    "simple retard de paiement"
+   ],
+   0,
+   "Clauses de limitation ou d'exclusion invalides en cas de dol ou faute lourde."
+  ],
+  [
+   "mock1",
+   "La responsabilité civile vise…",
+   [
+    "la réparation intégrale du dommage de la victime",
+    "la punition de l'auteur",
+    "la dissuasion par l'exemple",
+    "le versement d'une amende à l'État"
+   ],
+   0,
+   "Civil = indemniser (réparation intégrale) ; pénal = punir et dissuader."
+  ],
+  [
+   "mock1",
+   "La responsabilité pénale d'une personne morale est engagée pour les infractions commises…",
+   [
+    "pour son compte par ses organes ou représentants",
+    "par n'importe lequel de ses salariés, même à titre personnel",
+    "par ses clients",
+    "uniquement avant 1994"
+   ],
+   0,
+   "Personnes morales responsables depuis 1994, pour les infractions commises pour leur compte par organes ou représentants."
+  ],
+  [
+   "mock2",
+   "Dans les pays de civil law, le droit repose principalement sur…",
+   [
+    "des règles écrites (codes, lois)",
+    "la jurisprudence créatrice des juges",
+    "les coutumes non écrites",
+    "les contrats types"
+   ],
+   0,
+   "Civil law = règles écrites ; common law = jurisprudence créatrice."
+  ],
+  [
+   "mock2",
+   "La cour d'appel…",
+   [
+    "rejuge les faits et le droit",
+    "ne juge que le droit",
+    "est la juridiction suprême",
+    "ne connaît que des affaires pénales"
+   ],
+   0,
+   "L'appel rejuge l'affaire en plein ; la cassation ne juge que le droit."
+  ],
+  [
+   "mock2",
+   "Le mandat, les statuts et le pacte d'actionnaires sont juridiquement…",
+   [
+    "des contrats qui lient les parties",
+    "des actes unilatéraux",
+    "des règlements administratifs",
+    "des décisions de justice"
+   ],
+   0,
+   "Ce sont des contrats : un contrat est un accord qui lie les parties."
+  ],
+  [
+   "mock2",
+   "L'affectio societatis désigne…",
+   [
+    "la volonté des associés de collaborer au projet commun de la société",
+    "l'affectation des bénéfices aux réserves",
+    "la filiation entre sociétés",
+    "la solidarité des associés pour les dettes"
+   ],
+   0,
+   "Condition du contrat de société avec les apports et le partage bénéfices/pertes."
+  ],
+  [
+   "mock2",
+   "Une filiale est une société…",
+   [
+    "contrôlée par une société mère",
+    "dépourvue de personnalité morale",
+    "toujours cotée",
+    "une simple établissement secondaire"
+   ],
+   0,
+   "Groupe : société mère / holding / filiales (personnes morales distinctes), ≠ succursales."
+  ],
+  [
+   "mock2",
+   "Le guichet unique sert à…",
+   [
+    "accomplir les formalités de création des entreprises",
+    "déposer les plaintes contre les sociétés",
+    "contrôler les comptes annuels",
+    "immatriculer les dirigeants au casier judiciaire"
+   ],
+   0,
+   "Création : statuts, apports, publicité, guichet unique, puis immatriculation au RCS."
+  ],
+  [
+   "mock2",
+   "En SAS, les règles de gouvernance viennent principalement…",
+   [
+    "des statuts (liberté statutaire)",
+    "de la loi, de manière stricte",
+    "du code AFEP-MEDEF obligatoire",
+    "des conventions collectives"
+   ],
+   0,
+   "Loi stricte en SA, liberté en SAS ; soft law (AFEP-MEDEF) pour les sociétés cotées."
+  ],
+  [
+   "mock2",
+   "Pour proposer une résolution à l'ordre du jour d'une AG, un actionnaire doit détenir…",
+   [
+    "entre 0,5 % et 5 % du capital selon son montant",
+    "au moins 10 % du capital",
+    "au moins 5 % du capital",
+    "une seule action suffit"
+   ],
+   0,
+   "Droits d'initiative : convoquer une AG = 5 % ; proposer des résolutions = 0,5 à 5 %."
+  ],
+  [
+   "mock2",
+   "Le cumul des fonctions de président du conseil et de directeur général (PDG) présente comme inconvénient…",
+   [
+    "les conflits d'intérêts",
+    "une perte d'efficacité",
+    "l'impossibilité légale de révoquer le dirigeant",
+    "l'alourdissement obligatoire du conseil"
+   ],
+   0,
+   "PDG : efficacité de décision, mais conflits d'intérêts ; le CA désigne et contrôle les dirigeants."
+  ],
+  [
+   "mock2",
+   "Une société cotée est soumise à…",
+   [
+    "des obligations de transparence et au contrôle de l'AMF",
+    "une interdiction de verser des dividendes",
+    "un capital minimum de 10 millions d'euros",
+    "la présence obligatoire de l'État au capital"
+   ],
+   0,
+   "Société cotée = transparence + AMF ; prospectus obligatoire lors de l'IPO."
+  ],
+  [
+   "mock2",
+   "Le cautionnement est une sûreté…",
+   [
+    "personnelle",
+    "réelle",
+    "flottante",
+    "judiciaire"
+   ],
+   0,
+   "Sûretés personnelles (cautionnement) vs réelles (hypothèque) ; la floating charge UK est une sûreté flottante."
+  ],
+  [
+   "mock2",
+   "Une offre de titres en placement privé, sans prospectus complet, est limitée à…",
+   [
+    "un cercle restreint de 150 investisseurs maximum",
+    "500 investisseurs",
+    "10 investisseurs institutionnels seulement",
+    "aucune limite si les investisseurs sont français"
+   ],
+   0,
+   "Échappent au régime complet : placement privé (≤ 150 investisseurs) ou investisseurs qualifiés."
+  ],
+  [
+   "mock2",
+   "Les annexes d'un contrat contiennent typiquement…",
+   [
+    "les détails techniques et les modèles de documents",
+    "les clauses essentielles",
+    "la définition des parties",
+    "la clause de droit applicable"
+   ],
+   0,
+   "Clauses = l'essence du contrat et priment sur les annexes ; annexes = technique + templates."
+  ],
+  [
+   "mock2",
+   "Une clause d'indemnisation contractuelle sert à…",
+   [
+    "faire supporter à une partie le coût de certains préjudices définis",
+    "exclure toute responsabilité",
+    "fixer le prix du contrat",
+    "organiser la cession du contrat"
+   ],
+   0,
+   "Outil d'allocation du risque, comme les clauses MAC/MAE, de résiliation ou d'indexation."
+  ],
+  [
+   "mock2",
+   "En rédaction contractuelle, respecter la « logique économique » signifie…",
+   [
+    "que les clauses doivent refléter la réalité économique de l'accord",
+    "que le contrat doit être le plus court possible",
+    "qu'il faut toujours indexer les prix",
+    "que le préambule doit chiffrer le marché"
+   ],
+   0,
+   "Bonnes pratiques de rédaction : clarté des définitions et procédures, logique économique, templates adaptés."
+  ],
+  [
+   "mock2",
+   "Le consensualisme signifie qu'un contrat peut être conclu…",
+   [
+    "par le seul échange des consentements, même oralement",
+    "uniquement par écrit devant notaire",
+    "seulement par acte authentique",
+    "uniquement entre professionnels"
+   ],
+   0,
+   "Consensualisme : conclusion possible oralement ou par un acte (ex. : CGV acceptées en un clic)."
+  ],
+  [
+   "mock2",
+   "Avant tout échange d'informations sensibles en négociation, il faut signer…",
+   [
+    "un NDA (accord de confidentialité)",
+    "une lettre d'intention",
+    "le contrat définitif",
+    "un pacte d'actionnaires"
+   ],
+   0,
+   "NDA avant tout échange ; LOI / term sheet ensuite (art. 1112 C. civ.), non obligatoire en soi."
+  ],
+  [
+   "mock2",
+   "La résolution d'un contrat pour inexécution peut résulter de…",
+   [
+    "une clause résolutoire, du juge ou d'une notification unilatérale",
+    "uniquement du juge",
+    "uniquement d'une clause résolutoire",
+    "du seul silence de l'autre partie"
+   ],
+   0,
+   "Art. 1224-1230 C. civ. : trois voies de résolution ; exécution forcée d'abord si possible (art. 1221)."
+  ],
+  [
+   "mock2",
+   "La clause pénale…",
+   [
+    "peut être révisée par le juge si elle est excessive ou dérisoire",
+    "est toujours intangible",
+    "est interdite en droit français",
+    "remplace la mise en demeure"
+   ],
+   0,
+   "Clause pénale = liquidation forfaitaire du dommage, révisable par le juge."
+  ],
+  [
+   "mock2",
+   "Le droit de la concurrence est un droit d'ordre public, ce qui signifie…",
+   [
+    "qu'on ne peut pas y déroger par contrat",
+    "qu'il ne s'applique qu'aux entreprises publiques",
+    "qu'il est fixé par référendum",
+    "qu'il prime les traités européens"
+   ],
+   0,
+   "Droit d'ordre public : inécartable par contrat ; rôle central de la jurisprudence."
+  ],
+  [
+   "mock2",
+   "Selon le test des parts de marché, une concentration dont la part combinée est entre 25 % et 50 % est…",
+   [
+    "examinée au cas par cas",
+    "automatiquement interdite",
+    "automatiquement autorisée",
+    "soumise à référendum"
+   ],
+   0,
+   "> 50 % prohibée, 25-50 % cas par cas, < 25 % autorisée ; autorisation simple dans la grande majorité des cas."
+  ],
+  [
+   "mock2",
+   "Le modèle économique de référence du droit de la concurrence est…",
+   [
+    "la concurrence pure et parfaite",
+    "le monopole naturel",
+    "l'oligopole coopératif",
+    "l'économie administrée"
+   ],
+   0,
+   "Le droit de la concurrence entretient la concurrence entre entreprises ; référence : concurrence pure et parfaite."
+  ],
+  [
+   "mock2",
+   "Dans une obligation de moyens, le débiteur…",
+   [
+    "doit déployer les moyens raisonnables, sans garantir le résultat",
+    "garantit le résultat promis",
+    "ne s'oblige à rien de précis",
+    "répond même en cas de force majeure"
+   ],
+   0,
+   "Distinction clé : obligation de résultat vs de moyens (responsabilité contractuelle)."
+  ],
+  [
+   "mock2",
+   "Avant de pouvoir résoudre un contrat pour inexécution, il faut en général…",
+   [
+    "une mise en demeure restée sans réponse",
+    "une décision préalable du juge",
+    "l'accord des deux parties",
+    "un constat d'huissier"
+   ],
+   0,
+   "Remèdes : exécution forcée, réduction du prix, résolution après mise en demeure."
+  ],
+  [
+   "mock2",
+   "Quelle assurance couvre les dommages causés aux tiers dans l'activité courante de l'entreprise ?",
+   [
+    "La RC exploitation",
+    "La D&O",
+    "L'assurance rappel de produits",
+    "L'assurance cyber"
+   ],
+   0,
+   "RC exploitation = activité courante ; RC produits, D&O (dirigeants), cyber, rappel de produits = autres couvertures."
+  ],
+  [
+   "mock3",
+   "À défaut de juridiction spécialisée, les litiges civils relèvent en première instance du…",
+   [
+    "tribunal judiciaire",
+    "tribunal de commerce",
+    "conseil de prud'hommes",
+    "tribunal administratif"
+   ],
+   0,
+   "Tribunal judiciaire = juridiction de droit commun ; tribunal de commerce pour les litiges entre commerçants."
+  ],
+  [
+   "mock3",
+   "La distinction civil law / common law porte principalement sur…",
+   [
+    "le rôle de la règle écrite par rapport à la jurisprudence",
+    "la langue des jugements",
+    "l'existence ou non de tribunaux",
+    "le niveau des amendes"
+   ],
+   0,
+   "Civil law : règles écrites ; common law : jurisprudence créatrice de droit."
+  ],
+  [
+   "mock3",
+   "Un manquement pénal est sanctionné par…",
+   [
+    "des peines (amende, emprisonnement, sanctions complémentaires)",
+    "des sanctions administratives uniquement",
+    "des dommages-intérêts à la victime",
+    "une simple injonction de faire"
+   ],
+   0,
+   "Pénal = punir et dissuader ; administratif = sanctions des autorités de régulation ; civil = indemniser."
+  ],
+  [
+   "mock3",
+   "Une société mère est une société qui…",
+   [
+    "détient le contrôle d'une ou plusieurs filiales",
+    "n'a aucune activité propre par définition",
+    "est toujours une fondation",
+    "regroupe obligatoirement des salariés"
+   ],
+   0,
+   "Groupe : société mère (ou holding) contrôlant des filiales, personnes morales distinctes."
+  ],
+  [
+   "mock3",
+   "Le taux normal de l'impôt sur les sociétés en France, indiqué en séance, est de…",
+   [
+    "25 %",
+    "15 %",
+    "33 %",
+    "30 %"
+   ],
+   0,
+   "IS à 25 % ; dividendes exonérés sous conditions (5 %, 2 ans) ; intégration fiscale à 95 %."
+  ],
+  [
+   "mock3",
+   "L'article 1835 du Code civil, issu de la loi PACTE, permet à une société de…",
+   [
+    "préciser une raison d'être dans ses statuts",
+    "se passer de capital social",
+    "échapper à l'impôt sur les sociétés",
+    "ne pas publier ses comptes"
+   ],
+   0,
+   "Loi PACTE : intérêt social élargi (1833), raison d'être (1835), société à mission (L. 210-10)."
+  ],
+  [
+   "mock3",
+   "En SA, les règles de gouvernance sont…",
+   [
+    "fixées strictement par la loi",
+    "librement choisies par les statuts",
+    "fixées par les salariés",
+    "identiques à celles de la SAS"
+   ],
+   0,
+   "Loi stricte en SA ; liberté statutaire en SAS ; soft law (AFEP-MEDEF) pour les sociétés cotées."
+  ],
+  [
+   "mock3",
+   "L'organe d'administration (conseil d'administration)…",
+   [
+    "désigne et contrôle les dirigeants",
+    "exerce lui-même la direction générale au quotidien",
+    "représente les salariés",
+    "fixe les prix des produits"
+   ],
+   0,
+   "Diriger = organe de direction ; administrer = conseil (qui désigne et contrôle les dirigeants) ; contrôler = actionnaires."
+  ],
+  [
+   "mock3",
+   "En France, l'intérêt social est…",
+   [
+    "central en droit mais non défini par la loi",
+    "défini précisément par le Code de commerce",
+    "identique à l'intérêt des actionnaires",
+    "sans portée juridique"
+   ],
+   0,
+   "Intérêt social : notion centrale en France mais sans définition légale ; débat shareholder vs stakeholder."
+  ],
+  [
+   "mock3",
+   "Lequel de ces financements donne un contrôle aux investisseurs sur la société ?",
+   [
+    "Le capital (les actionnaires)",
+    "La dette bancaire simple",
+    "Le crédit fournisseur",
+    "Le leasing"
+   ],
+   0,
+   "Capital : les actionnaires contrôlent ; dette : protection contractuelle du créancier, pas de contrôle en AG."
+  ],
+  [
+   "mock3",
+   "Une offre de titres réservée aux investisseurs qualifiés…",
+   [
+    "échappe au prospectus complet de l'offre au public",
+    "est interdite en Europe",
+    "exige l'agrément préalable des actionnaires",
+    "concerne uniquement les obligations"
+   ],
+   0,
+   "Prospectus obligatoire sauf placement privé (≤ 150 investisseurs) ou investisseurs qualifiés."
+  ],
+  [
+   "mock3",
+   "L'effet de levier de la dette signifie que…",
+   [
+    "l'endettement peut amplifier la rentabilité des capitaux propres",
+    "la dette augmente toujours le capital",
+    "les intérêts ne sont jamais déductibles",
+    "la dette dilue les actionnaires"
+   ],
+   0,
+   "Dette : effet de levier, intérêts déductibles, pas de dilution ; risque selon la subordination."
+  ],
+  [
+   "mock3",
+   "Le contrat Albpetrol / Stream Oil & Gas, étudié en séance, lie…",
+   [
+    "l'État albanais et une société pétrolière",
+    "deux entreprises françaises",
+    "un syndicat et un employeur",
+    "un consommateur et un fournisseur"
+   ],
+   0,
+   "Contrat long terme en 3 phases (évaluation, exploration, développement-production) ménageant des sorties."
+  ],
+  [
+   "mock3",
+   "En cas de désaccord technique sur la performance d'un contrat, on peut prévoir le recours à…",
+   [
+    "un expert tiers",
+    "un jury populaire",
+    "un arbitre international obligatoirement",
+    "un notaire"
+   ],
+   0,
+   "Contrôle de la performance : critères clairs, reporting, audit, expertise."
+  ],
+  [
+   "mock3",
+   "La première étape d'une clause de résolution des litiges « en plusieurs étapes » est généralement…",
+   [
+    "la négociation de bonne foi entre les parties",
+    "la saisine immédiate des tribunaux",
+    "l'arbitrage",
+    "la publication du litige"
+   ],
+   0,
+   "Escalade typique : bonne foi → médiation → tribunaux ou arbitrage."
+  ],
+  [
+   "mock3",
+   "L'article 1112 du Code civil encadre…",
+   [
+    "la période précontractuelle (négociations)",
+    "la responsabilité pénale des sociétés",
+    "les concentrations entre entreprises",
+    "les droits de vote multiples"
+   ],
+   0,
+   "Période précontractuelle : liberté de rompre, mais responsabilité délictuelle en cas de rupture brutale ; LOI non obligatoire."
+  ],
+  [
+   "mock3",
+   "Une clause d'agrément…",
+   [
+    "soumet l'entrée d'un nouvel associé à l'accord des associés existants",
+    "oblige la société à racheter les parts",
+    "garantit un prix de vente minimal",
+    "interdit toute cession de titres"
+   ],
+   0,
+   "Clauses des pactes : préemption, agrément, tag along, drag along, rachat forcé, inaliénabilité."
+  ],
+  [
+   "mock3",
+   "Dans un SPA, la garantie d'actif et de passif (GAP)…",
+   [
+    "fait garantir par le vendeur l'état du bilan de la cible, souvent avec plancher et plafond",
+    "garantit le paiement du prix par l'acheteur",
+    "couvre les risques de change",
+    "remplace la due diligence"
+   ],
+   0,
+   "Clauses clés du SPA : GAP (plancher/plafond), earnout, non-concurrence, conditions suspensives."
+  ],
+  [
+   "mock3",
+   "Une clause de préemption donne à son bénéficiaire…",
+   [
+    "un droit de priorité pour racheter les titres qu'un associé veut vendre",
+    "un droit de vote double",
+    "le droit de nommer le PDG",
+    "une exonération fiscale"
+   ],
+   0,
+   "Préemption = priorité de rachat ; agrément = contrôle de l'entrée ; tag/drag along = sorties."
+  ],
+  [
+   "mock3",
+   "L'analyse économique en droit de la concurrence consiste à…",
+   [
+    "peser les effets pro- et anti-compétitifs de chaque pratique",
+    "maximiser le chiffre d'affaires des entreprises",
+    "fixer les tarifs réglementés",
+    "comptabiliser les emplois créés"
+   ],
+   0,
+   "Analyse économique centrale, plus que dans toute autre branche du droit."
+  ],
+  [
+   "mock3",
+   "Un accord dont l'effet (et non l'objet) est de restreindre la concurrence…",
+   [
+    "est également interdit, sauf exemption",
+    "est toujours licite",
+    "relève seulement de la consommation",
+    "doit juste être déclaré"
+   ],
+   0,
+   "Cartel = accord dont l'objet OU l'effet est d'empêcher, restreindre ou fausser la concurrence."
+  ],
+  [
+   "mock3",
+   "Contre une décision de la Commission européenne en matière de concurrence, le recours s'exerce devant…",
+   [
+    "le Tribunal de l'UE, puis la CJUE",
+    "la Cour de cassation",
+    "le Conseil d'État",
+    "la cour d'appel de Paris"
+   ],
+   0,
+   "Contrôle : DG COMP et autorités nationales ; recours : Tribunal de l'UE puis CJUE."
+  ],
+  [
+   "mock3",
+   "La responsabilité du fait des choses…",
+   [
+    "peut être engagée sans faute prouvée",
+    "exige toujours un dol",
+    "ne concerne que les animaux",
+    "suppose un contrat préalable"
+   ],
+   0,
+   "Responsabilité délictuelle : fait personnel, commettant-préposé, fait des choses, produits défectueux (stricte)."
+  ],
+  [
+   "mock3",
+   "Pour les produits défectueux, la responsabilité du fabricant est…",
+   [
+    "stricte : la victime n'a pas de faute à prouver",
+    "toujours exclue en cas de mauvaise utilisation",
+    "limitée à 10 % du prix du produit",
+    "seulement contractuelle"
+   ],
+   0,
+   "Produits défectueux = responsabilité stricte ; restent le dommage et le lien de causalité."
+  ],
+  [
+   "mock3",
+   "Une clause excluant les pertes indirectes de la réparation vise à…",
+   [
+    "limiter l'étendue du dommage indemnisable",
+    "supprimer toute responsabilité en cas de dol",
+    "couvrir la force majeure",
+    "augmenter le plafond de garantie"
+   ],
+   0,
+   "Outils usuels : cap de responsabilité, clause pénale, exclusion des pertes indirectes, SLA ; invalides en cas de dol ou faute lourde."
   ]
  ],
  "cards": [],
  "pending": [
   "Règlement des litiges"
  ],
- "exams": [],
+ "exams": [
+  {
+   "id": "mock1",
+   "title": "Examen blanc n°1 · 30 min",
+   "mins": 30,
+   "fr": [
+    "Examen blanc n°1 · 30 minutes",
+    "<p>25 questions couvrant l'ensemble du cours (S1 à S8) : droit de l'entreprise, création et structure, gouvernance, financement, pratique contractuelle, concurrence, responsabilité civile et pénale. 30 minutes chronométrées, dans l'esprit du QCM final du 9/12.</p>"
+   ]
+  },
+  {
+   "id": "mock2",
+   "title": "Examen blanc n°2 · 30 min",
+   "mins": 30,
+   "fr": [
+    "Examen blanc n°2 · 30 minutes",
+    "<p>25 questions couvrant l'ensemble du cours (S1 à S8) : droit de l'entreprise, création et structure, gouvernance, financement, pratique contractuelle, concurrence, responsabilité civile et pénale. 30 minutes chronométrées, dans l'esprit du QCM final du 9/12.</p>"
+   ]
+  },
+  {
+   "id": "mock3",
+   "title": "Examen blanc n°3 · 30 min",
+   "mins": 30,
+   "fr": [
+    "Examen blanc n°3 · 30 minutes",
+    "<p>25 questions couvrant l'ensemble du cours (S1 à S8) : droit de l'entreprise, création et structure, gouvernance, financement, pratique contractuelle, concurrence, responsabilité civile et pénale. 30 minutes chronométrées, dans l'esprit du QCM final du 9/12.</p>"
+   ]
+  }
+ ],
  "sessionDates": {
   "intro": "2026-10-07",
   "struct": "2026-10-14",
