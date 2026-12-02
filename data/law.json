@@ -6,7 +6,7 @@
  "code": "DEVD31118",
  "lang": "FR",
  "src": true,
- "srcnote": "Chapitres 1 à 5 et 8 rédigés à partir des supports des séances 1 à 5 et 8 publiés sur Moodle ; plan des séances et modalités tirés des supports et de la répartition des exposés. Les autres supports ne sont pas encore en ligne : ces chapitres présentent les notions de référence du thème annoncé (droit français), à compléter avec les slides harmonisées.",
+ "srcnote": "Chapitres 1 à 5, 8 et 9 rédigés à partir des supports des séances publiés sur Moodle ; plan des séances et modalités tirés des supports et des annonces du professeur sur Moodle. Les autres supports ne sont pas encore en ligne : ces chapitres présentent les notions de référence du thème annoncé (droit français), à compléter avec les slides harmonisées.",
  "eval": "Examen oral (exposé en groupe) : 40 %. Examen final : QCM pendant la dernière séance, 60 %, sur les slides harmonisées. Participation : jusqu'à +2 points, sans malus.",
  "chapters": [
   [
@@ -40,6 +40,10 @@
   [
    "resp",
    "Responsabilité civile et pénale"
+  ],
+  [
+   "litige",
+   "Règlement des litiges"
   ]
  ],
  "fr": [
@@ -82,6 +86,11 @@
    "resp",
    "S8 · Responsabilité civile et pénale",
    "\n<h4>Objectifs de la séance</h4>\n<p class=\"note\">Chaque décision quotidienne a des implications juridiques potentielles : un contrat signé trop vite, une négligence dans les processus de sécurité ou une validation budgétaire douteuse peuvent engager la responsabilité personnelle du décideur et celle de l'entreprise. Plan : responsabilité civile (principes, contrats, délits), responsabilité pénale (infractions, personnes morales), cartographie des risques, prévention et assurances.</p>\n<h4>I. Responsabilité civile : les fondamentaux</h4>\n<ul><li>Elle vise à <b>indemniser la victime</b> en restaurant sa situation antérieure : principe de la <b>réparation intégrale</b>.</li>\n<li>Trois conditions : le <b>dommage</b> (préjudice réel, certain et évaluable en argent : matériel, corporel, moral ou économique), la <b>faute ou fait générateur</b> (comportement fautif, négligence, manquement à une obligation) et le <b>lien de causalité</b> (direct et certain).</li>\n<li>La <b>preuve</b> est cruciale : conserver constats, emails, logs informatiques, photos, témoignages et expertises. Sans preuve solide, même un dommage réel est difficile à faire reconnaître.</li></ul>\n<h4>Responsabilité contractuelle</h4>\n<ul><li>Elle joue quand une obligation contractuelle n'est pas exécutée ou mal exécutée (retard de livraison, produit non conforme, service défaillant).</li>\n<li>Distinction fondamentale : <b>obligation de résultat</b> (garantir un résultat précis) vs <b>obligation de moyens</b> (mettre en œuvre tous les moyens nécessaires).</li>\n<li>Clauses essentielles : clauses de limitation ou d'exclusion de responsabilité (invalides en cas de dol ou de faute lourde), <b>plafonnement</b> (cap), <b>clause pénale</b> (indemnité forfaitaire prédéfinie), exclusions (pertes indirectes souvent exclues), <b>SLA</b> (engagements de performance mesurables).</li>\n<li><b>Force majeure</b> : exonère si l'événement est extérieur, irrésistible et imprévisible (catastrophe naturelle majeure, mais pas une simple grève ni un fournisseur défaillant).</li>\n<li>Exemple : un éditeur SaaS subit une panne de 48 h ; le client perd des ventes et réclame 50 000 €. Le contrat plafonne à 10 000 € et exclut les pertes indirectes : l'indemnisation est limitée.</li>\n<li>Remèdes possibles : exécution forcée, réduction du prix, résolution (annulation) après mise en demeure.</li></ul>\n<h4>Responsabilité délictuelle (hors contrat)</h4>\n<p>Elle s'applique en l'absence de lien contractuel entre l'auteur du dommage et la victime.</p>\n<table><tr><th>Fondement</th><th>Principe</th></tr>\n<tr><td><b>Fait personnel</b></td><td>Négligence ou imprudence causant un dommage à autrui (ex. : sol mouillé non signalé dans un magasin)</td></tr>\n<tr><td><b>Commettant-préposé</b></td><td>L'employeur répond des fautes de ses salariés commises dans le cadre de leurs fonctions, même sans faute de sa part</td></tr>\n<tr><td><b>Fait des choses</b></td><td>Responsabilité du gardien d'une chose qui a causé un dommage (véhicule, machine, animal)</td></tr>\n<tr><td><b>Produits défectueux</b></td><td>Responsabilité stricte du fabricant ou de l'importateur en cas de défaut de sécurité, sans preuve de faute</td></tr></table>\n<p><b>Concurrence déloyale</b> : <b>parasitisme</b> (copier le look and feel d'un concurrent, profiter de ses investissements marketing), <b>dénigrement</b> (diffuser des informations négatives sur un concurrent, vraies ou fausses), <b>désorganisation</b> (débauchage massif, rupture brutale de relations commerciales).</p>\n<h4>II. Responsabilité pénale : principes et infractions</h4>\n<ul><li>Elle vise à <b>punir et dissuader</b> (et non à réparer). Trois éléments cumulatifs : <b>élément légal</b> (un texte définit l'infraction), <b>élément matériel</b> (actes constitutifs) et <b>élément moral</b> (intention ou négligence).</li>\n<li><b>Personnes physiques</b> : dirigeants, cadres et salariés peuvent être poursuivis pour leurs actes. <b>Personnes morales</b> : responsables pénalement depuis 1994 des infractions commises pour leur compte par leurs organes ou représentants.</li>\n<li>Infractions fréquentes : <b>abus de biens sociaux</b> (usage des biens de l'entreprise à des fins personnelles, contraire à l'intérêt social et de mauvaise foi), <b>corruption et trafic d'influence</b>, <b>fraude et blanchiment</b> (fraude fiscale, dissimulation de l'origine de fonds illicites, manipulation comptable), <b>travail dissimulé</b>, atteintes à la santé, la sécurité et l'environnement.</li></ul>\n<h4>Sanctions et procédure pénale</h4>\n<table><tr><th>Personnes physiques</th><th>Personnes morales</th></tr>\n<tr><td>Amendes pouvant atteindre plusieurs millions d'euros ; prison de quelques mois à 10 ans pour les infractions graves ; interdictions (gérer une entreprise, exercer une profession, droits civiques) ; confiscation des biens ayant servi à l'infraction</td><td>Amendes jusqu'à 5 fois le montant prévu pour les personnes physiques ; dissolution dans les cas les plus graves ; fermeture temporaire ou définitive d'établissements ; exclusion des marchés publics (5 ans maximum) ; publication de la condamnation</td></tr></table>\n<ul><li>Procédure : <b>enquête</b> (investigations, auditions, perquisitions) &rarr; <b>garde à vue</b> (jusqu'à 48 h, prolongeable ; avocat dès la première heure) &rarr; <b>instruction</b> (juge d'instruction) &rarr; <b>audience</b> (tribunal correctionnel).</li>\n<li><b>CJIP</b> (convention judiciaire d'intérêt public) : alternative au procès pour corruption ou fraude fiscale. L'entreprise reconnaît les faits, paie une amende, met en place un programme de conformité et répare le préjudice, ce qui évite la condamnation publique.</li></ul>\n<h4>III. Cartographie des risques et assurances</h4>\n<ul><li>Démarche en 4 temps : <b>identifier</b> (activités sensibles, textes applicables), <b>analyser</b> (contrôles existants, failles), <b>planifier</b> (priorités, responsables, indicateurs), <b>améliorer</b> (actions, amélioration continue).</li>\n<li>Assurances : <b>RC Exploitation</b> (dommages aux tiers dans l'activité quotidienne), <b>RC Produits</b> (produits défectueux après livraison), <b>D&amp;O</b> (responsabilité personnelle des dirigeants pour fautes de gestion), <b>cyber-risques</b> (cyberattaques, violations de données, interruptions de service), <b>rappel de produits</b> (coûts de retrait du marché).</li>\n<li>À négocier dans les contrats : notification d'incident (délais, modalités), étendue des assurances obligatoires, caps d'indemnisation, pénalités de retard, conformité réglementaire.</li></ul>\n<h4>À retenir</h4>\n<ul><li>Civil : comprendre et négocier les clauses, constituer et préserver les preuves, vérifier régulièrement les couvertures d'assurance.</li>\n<li>Pénal : former les équipes aux risques pénaux, mettre en place des contrôles internes solides, envisager la CJIP si une procédure est engagée.</li></ul>\n"
+  ],
+  [
+   "litige",
+   "S9 · Règlement des litiges",
+   "\n<h4>Le contentieux : concept et enjeux</h4>\n<ul><li><b>Contentieux</b> = litige entre plusieurs parties, qui peuvent s'en remettre à un tiers impartial (habituellement un tribunal) pour le résoudre, ou <b>transiger</b>.</li>\n<li><b>Enjeux ex ante</b> : le risque de contentieux détermine comment les parties interagissent ; <b>ex post</b> : coûts (ou bénéfices) potentiellement très élevés.</li>\n<li><b>Règles applicables</b> : la forte majorité des litiges sont nationaux (tribunaux et droit locaux). Les litiges internationaux relèvent des règles de conflit (droit international privé). Les contrats peuvent choisir le droit applicable et la juridiction compétente — ex. : les emprunts « high yield » souvent soumis au droit new-yorkais et aux tribunaux de New York (expertise et qualité du droit).</li></ul>\n<h4>La période précontentieuse</h4>\n<ul><li>Les contentieux sont coûteux, risqués, chronophages et souvent aléatoires : incitation à <b>transiger plutôt qu'assigner</b>, surtout pour préserver la relation commerciale.</li>\n<li><b>Collecte de preuves</b> : preuves des manquements et de sa propre bonne foi, correspondance soignée dès qu'un risque apparaît — position de force même en cas de transaction.</li>\n<li><b>Clauses clés</b> en matière contractuelle : <b>notifications</b> (forme et délais des courriers formalisant un manquement) et <b>clause de résolution des litiges</b> (procédure de résolution précoce).</li>\n<li><b>Investigations internes</b> : savoir ce qui se passe dans sa propre organisation, préserver les éléments de preuve. <b>Analyse de risque</b> : force des arguments, coûts d'un contentieux, couverture par l'assurance.</li>\n<li><b>Avocat</b> : utile très en amont (emails, stratégie, négociations). Si les négociations échouent, les avocats échangent de manière <b>confidentielle</b> (correspondance non productible devant le tribunal) ou <b>officielle</b> (mention expresse « officiel », courriers publics et productibles).</li></ul>\n<h4>Mesures préventives</h4>\n<ul><li><b>Mesures conservatoires</b> : préserver le patrimoine du débiteur (ex. : saisies).</li>\n<li><b>Mesures probatoires</b> : obtenir des informations utilisables pour un litige futur. <b>Expertise in futurum</b> : mesures (désignation d'un expert, production de documents) avant tout litige au fond. <b>Expertise de gestion</b> : similaire, mais réservée aux sociétés et plus restrictive.</li></ul>\n<h4>Le financement de litiges</h4>\n<ul><li>Des demandeurs n'ont pas les moyens ou l'envie de financer une action en justice : elle n'aboutit que si un tiers la finance.</li>\n<li><b>Fonds de financement</b> : couvre tout ou partie des frais d'avocat contre une fraction de l'indemnité en cas de succès (souvent <b>20 à 30 %</b>).</li>\n<li><b>Demandeurs</b> : souvent un groupe important de particuliers victimes d'un préjudice collectif (pratiques anticoncurrentielles, fraude financière, produit défectueux). <b>Avocats</b> : travaillent pour les demandeurs, pas pour les financeurs.</li>\n<li>Enjeu : des demandeurs qui n'auraient pas agi obtiennent une indemnité ; le fonds dégage un rendement ; les avocats sont payés par une seule entité.</li></ul>\n<h4>L'arbitrage</h4>\n<ul><li>Les parties s'en remettent à un <b>arbitre</b> (≠ juges). <b>Autonomie des parties</b> : choix des arbitres, de la procédure, du droit applicable.</li>\n<li>La <b>sentence arbitrale est définitive et obligatoire</b> : les juridictions étatiques ne peuvent pas rejuger l'affaire. Mais l'intervention du juge est nécessaire pour la rendre <b>exécutoire</b> — engagement de 172 États (Convention de New York).</li>\n<li><b>Avantages</b> : audience rapide (arbitres experts, moins encombrés que les tribunaux) et <b>confidentialité</b> (sentences non publiques). <b>Inconvénient</b> : coût élevé — adapté aux affaires complexes, à forts enjeux et/ou internationales.</li>\n<li><b>Institutions</b> : chambre de commerce internationale (Paris), LCIA (Londres), HKIAC (Hong Kong) — fournissent arbitres et règles, garantissent indépendance et impartialité.</li>\n<li><b>Clause arbitrale</b> : indique au moins le siège de l'arbitrage (dont les règles de procédure s'appliquent). Validité (droit français) : montrer la volonté des parties de recourir à l'arbitrage. Le droit français est particulièrement libéral : l'absence de siège ou de mode de désignation ne remet pas en cause la validité — le <b>juge d'appui</b> français désigne alors l'arbitre sans trancher l'affaire.</li>\n<li><b>Compétence-compétence</b> : les arbitres tranchent le champ de leur propre compétence. Rôle limité des tribunaux nationaux (validité de la clause, constitution du tribunal arbitral).</li></ul>\n<h4>Le contentieux actionnarial</h4>\n<ul><li>Actions intentées par les <b>actionnaires</b> contre la société et/ou les administrateurs et dirigeants (réparation d'un préjudice, mise en œuvre d'une mesure).</li>\n<li><b>Enjeux</b> : pas de culture de la protection des investisseurs (faibles chances de succès) ; difficulté probatoire (causalité faute → préjudice, un peu plus facile pour les sociétés cotées : chute du cours).</li>\n<li><b>Coûts</b> : les honoraires de résultat ne peuvent être qu'une fraction des honoraires totaux (~30 %) ; l'<b>article 700</b> permet au tribunal de faire indemniser par le perdant une partie des frais du gagnant (montant discrétionnaire — de très lourdes condamnations ont frappé des actionnaires attaquant leur société).</li></ul>\n<h4>Actions en responsabilité</h4>\n<ul><li><b>Actions personnelles</b> (pour leur propre compte) : contre la société, ses mandataires sociaux, voire d'autres parties (commissaires aux comptes). Fondement : <b>préjudice personnel distinct du préjudice social</b> — cas le plus fréquent : information trompeuse (états financiers, déclarations publiques).</li>\n<li>En cas de succès : indemnisation d'une <b>perte de chance</b> de ne pas investir/vendre, seulement une fraction de la chute du cours (10 €, 30 € sur 100 €) — économiquement incohérent, la chute du cours étant le reflet le plus fidèle du préjudice.</li>\n<li><b>Pas d'action de groupe</b> possible : coordination difficile entre investisseurs.</li>\n<li><b>Actions « ut singuli »</b> (pour le compte de la société) : seule voie pour réparer le <b>préjudice social</b> ; l'indemnité est versée à la société, pas aux actionnaires. Ceux-ci paient les avocats sans être remboursés, même en cas de succès — seul intérêt : actionnaire détenant une participation importante, qui profite indirectement de l'indemnisation.</li>\n<li><b>Autres actions</b> : convocation d'une assemblée générale (urgence : « tout intéressé » ; sinon ≥ 5 % du capital + conformité à l'intérêt social, appréciée restrictivement) ; contestation de certaines décisions du conseil ou des dirigeants (difficile).</li>\n<li><b>Articulation pénal / administratif</b> : la responsabilité peut être engagée en parallèle d'une procédure pénale ou d'une autorité administrative (AMF) — utile pour les demandeurs civils, mais <b>seules les décisions pénales lient le juge civil</b> (pas les sanctions de l'AMF).</li></ul>\n"
   ]
  ],
  "en": [
@@ -124,6 +133,11 @@
    "resp",
    "S8 · Civil and criminal liability",
    "\n<h4>Session goals</h4>\n<p class=\"note\">Every day-to-day decision can carry legal implications: a contract signed too quickly, a lapse in safety processes or a doubtful budget approval can engage both the decision-maker's personal liability and the company's. Outline: civil liability (principles, contracts, torts), criminal liability (offences, legal entities), risk mapping, prevention and insurance.</p>\n<h4>I. Civil liability: the basics</h4>\n<ul><li>Its purpose is to <b>compensate the victim</b> by restoring the earlier situation: the principle of <b>full compensation</b>.</li>\n<li>Three conditions: the <b>damage</b> (real, certain and measurable in money: material, bodily, moral or economic), the <b>fault or triggering event</b> (wrongful conduct, negligence, breach of an obligation) and the <b>causal link</b> (direct and certain).</li>\n<li><b>Evidence</b> is crucial: keep reports, emails, IT logs, photos, witness statements and expert reports. Without solid evidence, even real damage is hard to get recognised.</li></ul>\n<h4>Contractual liability</h4>\n<ul><li>It applies when a contractual obligation is not performed or badly performed (late delivery, non-conforming goods, failing service).</li>\n<li>Key distinction: <b>obligation of result</b> (guarantee a specific result) vs <b>obligation of means</b> (use all necessary means).</li>\n<li>Essential clauses: limitation or exclusion of liability clauses (void for wilful misconduct or gross negligence), <b>cap</b> on compensation, <b>penalty clause</b> (predefined lump-sum compensation), exclusions (indirect losses often excluded), <b>SLA</b> (measurable performance commitments).</li>\n<li><b>Force majeure</b> exonerates if the event is external, irresistible and unforeseeable (a major natural disaster, but not a simple strike or a failing supplier).</li>\n<li>Example: a SaaS provider has a 48-hour outage; the customer loses sales and claims &euro;50,000. The contract caps liability at &euro;10,000 and excludes indirect losses: compensation is limited.</li>\n<li>Possible remedies: specific performance, price reduction, termination after formal notice.</li></ul>\n<h4>Tort liability (outside contract)</h4>\n<p>It applies where there is no contract between the person who caused the damage and the victim.</p>\n<table><tr><th>Basis</th><th>Principle</th></tr>\n<tr><td><b>Personal act</b></td><td>Negligence or carelessness causing damage to another (e.g. an unmarked wet floor in a shop)</td></tr>\n<tr><td><b>Employer-employee</b></td><td>The employer answers for employees' faults committed in the course of their duties, even without fault of its own</td></tr>\n<tr><td><b>Things in one's custody</b></td><td>Liability of the keeper of a thing that caused damage (vehicle, machine, animal)</td></tr>\n<tr><td><b>Defective products</b></td><td>Strict liability of the manufacturer or importer for a safety defect, with no need to prove fault</td></tr></table>\n<p><b>Unfair competition</b>: <b>free-riding</b> (copying a competitor's look and feel, profiting from its marketing investment), <b>disparagement</b> (spreading negative information about a competitor, true or false), <b>disorganisation</b> (mass poaching of staff, abrupt termination of commercial relationships).</p>\n<h4>II. Criminal liability: principles and offences</h4>\n<ul><li>Its purpose is to <b>punish and deter</b> (not to compensate). Three cumulative elements: <b>legal element</b> (a text defines the offence), <b>material element</b> (the acts) and <b>moral element</b> (intent or negligence).</li>\n<li><b>Individuals</b>: managers, executives and employees can be prosecuted for their acts. <b>Legal entities</b>: criminally liable since 1994 for offences committed on their behalf by their organs or representatives.</li>\n<li>Frequent offences: <b>misuse of company assets</b> (using company property for personal ends, against the company's interest and in bad faith), <b>corruption and influence peddling</b>, <b>fraud and money laundering</b> (tax fraud, concealing the origin of illicit funds, accounting manipulation), <b>undeclared work</b>, health, safety and environmental offences.</li></ul>\n<h4>Sanctions and criminal procedure</h4>\n<table><tr><th>Individuals</th><th>Legal entities</th></tr>\n<tr><td>Fines of up to several million euros; prison from a few months to 10 years for serious offences; bans (managing a company, practising a profession, civic rights); confiscation of property used in the offence</td><td>Fines up to 5 times the amount applicable to individuals; dissolution in the most serious cases; temporary or permanent closure of premises; exclusion from public procurement (5 years maximum); publication of the conviction</td></tr></table>\n<ul><li>Procedure: <b>investigation</b> (inquiries, interviews, searches) &rarr; <b>police custody</b> (up to 48 h, extendable; lawyer from the first hour) &rarr; <b>judicial investigation</b> (investigating judge) &rarr; <b>hearing</b> (criminal court).</li>\n<li><b>CJIP</b> (judicial public-interest agreement): an alternative to trial for corruption or tax fraud. The company admits the facts, pays a fine, sets up a compliance programme and repairs the harm, which avoids a public conviction.</li></ul>\n<h4>III. Risk mapping and insurance</h4>\n<ul><li>Four steps: <b>identify</b> (sensitive activities, applicable texts), <b>analyse</b> (existing controls, gaps), <b>plan</b> (priorities, owners, indicators), <b>improve</b> (actions, continuous improvement).</li>\n<li>Insurance: <b>public liability</b> (damage to third parties in daily business), <b>product liability</b> (defective products after delivery), <b>D&amp;O</b> (directors' personal liability for management faults), <b>cyber risks</b> (cyberattacks, data breaches, service interruptions), <b>product recall</b> (cost of withdrawing a product from the market).</li>\n<li>To negotiate in contracts: incident notification (deadlines, procedure), scope of mandatory insurance, compensation caps, late-delivery penalties, regulatory compliance.</li></ul>\n<h4>Key takeaways</h4>\n<ul><li>Civil: understand and negotiate clauses, build and preserve evidence, check insurance cover regularly.</li>\n<li>Criminal: train teams on criminal risks, set up solid internal controls, consider a CJIP if proceedings begin.</li></ul>\n"
+  ],
+  [
+   "litige",
+   "S9 · Dispute resolution",
+   "\n<h4>Litigation: concept and stakes</h4>\n<ul><li><b>Litigation (contentieux)</b> = a dispute between several parties, who can refer it to an impartial third party (usually a court) to resolve it, or <b>settle</b>.</li>\n<li><b>Ex ante stakes</b>: litigation risk shapes how parties interact; <b>ex post</b>: potentially very high costs (or benefits).</li>\n<li><b>Applicable rules</b>: the vast majority of disputes are national (local courts and law). International disputes follow conflict-of-law rules (private international law). Contracts can choose the applicable law and competent jurisdiction — e.g. high-yield bonds often governed by New York law and New York courts (expertise and quality of the law).</li></ul>\n<h4>The pre-litigation phase</h4>\n<ul><li>Litigation is costly, risky, time-consuming and often unpredictable: incentive to <b>settle rather than sue</b>, especially to preserve the business relationship.</li>\n<li><b>Evidence gathering</b>: evidence of breaches and of one's own good faith, careful correspondence as soon as a risk emerges — a position of strength even when settling.</li>\n<li><b>Key clauses</b> in contracts: <b>notices</b> (form and deadlines for letters formalising a breach) and <b>dispute resolution clauses</b> (early resolution procedure).</li>\n<li><b>Internal investigations</b>: know what is happening inside your own organisation, preserve evidence. <b>Risk analysis</b>: strength of legal arguments, cost of litigation, insurance cover.</li>\n<li><b>Lawyers</b>: useful very early (emails, strategy, negotiations). If negotiations fail, lawyers exchange on a <b>confidential</b> basis (correspondence cannot be produced in court) or an <b>official</b> one (express \"official\" mention, letters made public and producible).</li></ul>\n<h4>Preventive measures</h4>\n<ul><li><b>Conservatory measures</b>: preserve the debtor's assets (e.g. attachments/seizures).</li>\n<li><b>Evidentiary measures</b>: obtain information usable in a future dispute. <b>Expertise in futurum</b>: measures (appointment of an expert, production of documents) before any trial on the merits. <b>Expertise de gestion</b>: similar, but reserved to companies and more restrictive.</li></ul>\n<h4>Litigation funding</h4>\n<ul><li>Some claimants lack the means or the will to fund a lawsuit: it only proceeds if someone else funds it.</li>\n<li><b>Funding funds</b>: cover all or part of legal fees in exchange for a share of the damages if successful (often <b>20 to 30%</b>).</li>\n<li><b>Claimants</b>: often a large group of individuals suffering a collective harm (anti-competitive practices, financial fraud, defective product). <b>Lawyers</b> work for the claimants, not the funders.</li>\n<li>Stake: claimants who would not have sued get something; the fund earns a return; lawyers are paid by a single entity.</li></ul>\n<h4>Arbitration</h4>\n<ul><li>Parties refer their case to an <b>arbitrator</b> (≠ judges). <b>Party autonomy</b>: choice of arbitrators, procedure, applicable law.</li>\n<li>The <b>arbitral award is final and binding</b>: state courts cannot retry the case. But judicial intervention is needed to make it <b>enforceable</b> — 172 states committed to this (New York Convention).</li>\n<li><b>Advantages</b>: fast hearing (expert arbitrators, less congested than courts) and <b>confidentiality</b> (awards not public). <b>Drawback</b>: high cost — best for complex, high-stakes and/or international cases.</li>\n<li><b>Institutions</b>: International Chamber of Commerce (Paris), LCIA (London), HKIAC (Hong Kong) — provide arbitrators and rules, ensure independence and impartiality.</li>\n<li><b>Arbitration clause</b>: states at least the seat of arbitration (whose procedural rules apply). Validity (French law): showing the parties' will to arbitrate. French law is particularly liberal: no seat or appointment mechanism does not void the clause — the French <b>juge d'appui</b> appoints the arbitrator without ruling on the case.</li>\n<li><b>Kompetenz-Kompetenz</b>: arbitrators rule on the scope of their own jurisdiction. Limited role for national courts (clause validity, constitution of the arbitral tribunal).</li></ul>\n<h4>Shareholder litigation</h4>\n<ul><li>Actions brought by <b>shareholders</b> against the company and/or its directors and officers (compensation, specific measures).</li>\n<li><b>Stakes</b>: no investor-protection culture (low success odds); evidentiary difficulty (causation, slightly easier for listed companies: share price drop).</li>\n<li><b>Costs</b>: success fees can only be a fraction of total fees (~30%); <b>Article 700</b> lets the court order the losing party to cover part of the winner's legal costs (discretionary amount — very heavy awards have hit shareholders suing their own company).</li></ul>\n<h4>Liability actions</h4>\n<ul><li><b>Personal actions</b> (on their own behalf): against the company, its corporate officers, even other parties (statutory auditors). Basis: a <b>personal loss distinct from the corporate loss</b> — most common case: misleading information (financial statements, public statements).</li>\n<li>If successful: compensation for a <b>loss of opportunity</b> not to invest/sell, only a fraction of the price drop (€10, €30 out of €100) — economically inconsistent, since the price drop best reflects the harm.</li>\n<li><b>No class action</b> available: hard to coordinate many investors.</li>\n<li><b>\"Ut singuli\" actions</b> (on behalf of the company): the only way to repair the <b>corporate loss</b>; damages go to the company, not the shareholders. Shareholders pay the lawyers and are not reimbursed, even if they win — only worthwhile for a large shareholder who benefits indirectly.</li>\n<li><b>Other actions</b>: calling a general meeting (urgency: \"any interested party\"; otherwise ≥ 5% of capital + consistency with the corporate interest, restrictively assessed); challenging certain board or officer decisions (difficult).</li>\n<li><b>Criminal / administrative interplay</b>: liability can be pursued alongside criminal proceedings or an administrative authority (AMF) — useful for civil claimants, but <b>only criminal decisions bind the civil judge</b> (AMF sanctions do not).</li></ul>\n"
   ]
  ],
  "ess": [
@@ -229,6 +243,22 @@
     "Procédure : enquête, garde à vue (48 h prolongeable, avocat dès la 1re heure), instruction, audience. CJIP : alternative au procès (corruption, fraude fiscale) : aveu des faits, amende, programme de conformité, réparation.",
     "Cartographie des risques : identifier, analyser, planifier, améliorer. Assurances : RC exploitation, RC produits, D&O, cyber, rappel de produits."
    ]
+  ],
+  [
+   "litige",
+   [
+    "Contentieux = litige résolu par un tiers impartial (tribunal) ou par transaction.",
+    "Le contrat peut choisir le droit applicable et la juridiction compétente (ex. : emprunts high yield → droit new-yorkais).",
+    "Précontentieux : preuves et correspondance soignées dès le risque ; transiger plutôt qu'assigner pour préserver la relation.",
+    "Courriers d'avocats confidentiels (non productibles) ou « officiels » (productibles devant le tribunal).",
+    "Mesures conservatoires (saisies) = geler le patrimoine du débiteur ; mesures probatoires (expertise in futurum) = réunir des preuves avant le procès.",
+    "Fonds de financement : paie les frais d'avocat contre 20 à 30 % de l'indemnité ; les avocats défendent les demandeurs, pas le fonds.",
+    "Arbitrage : sentence définitive et confidentielle, exécutoire via le juge (Convention de New York, 172 États) ; coûteux → affaires complexes/internationales.",
+    "Clause arbitrale valide dès que la volonté d'arbitrer est claire (droit français libéral ; à défaut de siège, le juge d'appui désigne l'arbitre).",
+    "Action personnelle = préjudice propre à l'actionnaire (information trompeuse) → indemnisation d'une perte de chance seulement ; ut singuli = préjudice social → indemnité versée à la société.",
+    "Article 700 : le perdant peut devoir indemniser une partie des frais d'avocat du gagnant (montant discrétionnaire).",
+    "Seules les décisions pénales lient le juge civil ; les sanctions de l'AMF ne le lient pas."
+   ]
   ]
  ],
  "infos": [
@@ -236,10 +266,11 @@
    "Évaluation",
    [
     "Examen oral (exposé en groupe) : 40 %.",
-    "Examen final : QCM, 60 % — le mercredi 9 décembre, pendant le créneau du cours S9 (16h30-19h30), d'après toi ; salle et durée non confirmées ; initialement prévu le 16 décembre.",
-    "Le QCM porte sur les slides harmonisées, pas sur les slides supplémentaires.",
-    "Participation : jusqu'à +2 points, pas de malus.",
-    "Quiz « Installation et test de Safe Exam Browser » (Moodle, 24/11) : fait (SEB installé, test effectué, d'après toi). Le format du QCM final n'est pas indiqué ; ce quiz suggère seulement un passage sous Safe Exam Browser."
+    "Examen final : QCM, 60 % — mercredi 9 décembre à 16h30, salle A.030, durée 1h30 (annonce du prof sur Moodle, 2/12) ; initialement prévu le 16 décembre.",
+    "Format : 30 QCM de 4 réponses (une seule correcte), souvent à partir d'une courte situation d'entreprise — appliquer les notions, pas seulement les restituer. Notation : +1 bonne réponse, −1/3 mauvaise réponse, 0 sans réponse.",
+    "Sur Safe Exam Browser ; en cas de problème technique, sur papier (apporter un stylo, indiquer nom, prénom et numéro B00 sur la copie). Conseil du prof : éliminer deux réponses rend la réponse avantageuse malgré le malus.",
+    "Le QCM porte sur les slides harmonisées des séances 1 à 9, pas sur les slides supplémentaires utilisés en cours.",
+    "Participation : jusqu'à +2 points, pas de malus."
    ]
   ],
   [
@@ -262,8 +293,8 @@
     "S5–S6 (4 et 18 nov.) : pratique contractuelle.",
     "S7 (25 nov.) : concurrence et droit économique.",
     "S8 (2 déc.) : responsabilité civile et pénale.",
-    "S9 (9 déc.) : règlement des litiges.",
-    "S9 (mer. 9 déc., 16h30-19h30) : le QCM final a lieu pendant ce créneau (d'après toi ; salle et durée non confirmées).",
+    "S9 (9 déc.) : contentieux des affaires (règlement des litiges) — slides harmonisées publiées sur Moodle.",
+    "S9 (mer. 9 déc.) : QCM final à 16h30, salle A.030, 1h30 (annonce du prof sur Moodle, 2/12).",
     "Séance de cours déplacée du mer. 16 déc. : sam. 28 nov., 13h-16h."
    ]
   ]
@@ -276,7 +307,7 @@
   "contrat": "D'après les slides de la séance 5",
   "conc": "Contenu de référence · slides pas encore publiées",
   "resp": "D'après les slides de la séance 8 (Moodle)",
-  "litige": "Contenu de référence · slides pas encore publiées"
+  "litige": "D'après les slides de la séance 9 (Moodle)"
  },
  "badge": "Supports Moodle",
  "qcm": [
@@ -3027,12 +3058,178 @@
    ],
    0,
    "Outils usuels : cap de responsabilité, clause pénale, exclusion des pertes indirectes, SLA ; invalides en cas de dol ou faute lourde."
+  ],
+  [
+   "litige",
+   "Deux sociétés françaises signent un contrat d'approvisionnement qui prévoit l'application du droit new-yorkais et la compétence des tribunaux de New York. Un litige éclate. Ce choix de droit et de juridiction est…",
+   [
+    "valable : les contrats peuvent déterminer le droit applicable et la juridiction compétente",
+    "nul : deux sociétés françaises relèvent toujours des tribunaux français",
+    "nul : seul un contrat international peut contenir une telle clause",
+    "valable seulement si un juge l'approuve avant la signature"
+   ],
+   0,
+   "Les contrats peuvent déterminer le droit applicable et la juridiction compétente (ex. des slides : emprunts « high yield » soumis au droit new-yorkais)."
+  ],
+  [
+   "litige",
+   "Un fournisseur menace de rompre un contrat stratégique. Votre entreprise veut préserver la relation. D'après le cours, la conduite la plus judicieuse en période précontentieuse est…",
+   [
+    "d'assigner immédiatement pour marquer le coup",
+    "de collecter les preuves (manquements, bonne foi) et soigner la correspondance, tout en privilégiant la transaction",
+    "de cesser toute communication écrite avec le fournisseur",
+    "de saisir le juge d'appui pour désigner un arbitre"
+   ],
+   1,
+   "Le contentieux est coûteux et aléatoire : on transige plutôt qu'on n'assigne, mais en se mettant en position de force grâce aux preuves et à une correspondance soignée."
+  ],
+  [
+   "litige",
+   "Dans un contrat, une clause de notification impose forme et délais pour formaliser un manquement. Son utilité principale est…",
+   [
+    "d'empêcher toute résiliation du contrat",
+    "de rendre le contrat exécutoire devant les tribunaux",
+    "de cadrer la preuve et la gestion du manquement dès la période précontentieuse",
+    "de transférer le litige à un arbitre"
+   ],
+   2,
+   "Les clauses de notification (forme et délais des courriers formalisant un manquement) font partie des clauses importantes pour les contentieux contractuels."
+  ],
+  [
+   "litige",
+   "Une PME craint qu'un débiteur ne fasse disparaître ses actifs avant un éventuel procès. Quelle mesure demander ?",
+   [
+    "une expertise in futurum",
+    "une mesure conservatoire (saisie)",
+    "une expertise de gestion",
+    "une clause compromissoire"
+   ],
+   1,
+   "Les mesures conservatoires (ex. : saisies) préservent le patrimoine du débiteur ; les mesures probatoires servent à obtenir des informations."
+  ],
+  [
+   "litige",
+   "Avant tout procès, une société veut faire constater par un expert des dégradations dans un entrepôt loué. L'outil adapté est…",
+   [
+    "l'expertise in futurum",
+    "la saisie conservatoire",
+    "le juge d'appui",
+    "l'article 700"
+   ],
+   0,
+   "L'expertise in futurum permet d'obtenir des mesures (désignation d'un expert, production de documents) avant qu'un litige au fond soit engagé."
+  ],
+  [
+   "litige",
+   "Un groupe de consommateurs lésés par une entente sur les prix ne peut pas financer seul une action. Un fonds accepte de payer les avocats. En contrepartie typique, il percevra…",
+   [
+    "des honoraires fixes facturés aux demandeurs",
+    "20 à 30 % de l'indemnité obtenue en cas de succès",
+    "la totalité de l'indemnité",
+    "50 % du capital des entreprises attaquées"
+   ],
+   1,
+   "Le fonds de financement couvre tout ou partie des frais d'avocat contre une fraction de l'indemnité, souvent de 20 à 30 %."
+  ],
+  [
+   "litige",
+   "Dans un financement de litige par un fonds, les avocats qui plaident travaillent pour…",
+   [
+    "le fonds de financement",
+    "les demandeurs",
+    "le tribunal",
+    "les deux à parts égales"
+   ],
+   1,
+   "Distinction clé du cours : les avocats travaillent pour les demandeurs, pas pour les financeurs."
+  ],
+  [
+   "litige",
+   "Après une sentence arbitrale défavorable, une partie mécontente saisit le tribunal d'État compétent pour faire rejuger l'affaire au fond. Ce tribunal…",
+   [
+    "peut rejuger l'affaire, comme en appel",
+    "ne peut pas rejuger l'affaire : la sentence est définitive et obligatoire",
+    "peut rejuger seulement si la clause ne précisait pas le siège",
+    "peut rejuger si le montant dépasse un seuil"
+   ],
+   1,
+   "La sentence arbitrale est définitive et obligatoire ; les juridictions étatiques ne peuvent pas rejuger l'affaire."
+  ],
+  [
+   "litige",
+   "Une sentence arbitrale rendue à Londres doit être exécutée en France. Ce qui la rend exécutoire, c'est…",
+   [
+    "rien : elle s'exécute d'elle-même partout",
+    "l'intervention du juge, facilitée par la Convention de New York (172 États)",
+    "un nouvel arbitrage en France",
+    "une validation par l'AMF"
+   ],
+   1,
+   "L'intervention du juge est nécessaire pour que la sentence soit exécutoire ; 172 États se sont engagés à cet effet (Convention de New York)."
+  ],
+  [
+   "litige",
+   "Une clause compromissoire indique la volonté d'arbitrer mais ne précise ni le siège ni le mode de désignation des arbitres. En droit français, elle est…",
+   [
+    "nulle",
+    "valable : le juge d'appui français peut désigner l'arbitre, sans trancher l'affaire",
+    "valable seulement entre sociétés cotées",
+    "nulle sauf ratification devant notaire"
+   ],
+   1,
+   "Le droit français est particulièrement libéral : l'absence de référence au siège ou à la désignation ne remet pas en cause la validité de la clause ; le juge d'appui intervient."
+  ],
+  [
+   "litige",
+   "Le principe « compétence-compétence » signifie que…",
+   [
+    "les arbitres tranchent eux-mêmes le champ de leur compétence",
+    "les tribunaux nationaux vérifient chaque sentence au fond",
+    "seuls les juges d'État peuvent désigner un arbitre",
+    "les deux parties doivent avoir le même avocat"
+   ],
+   0,
+   "Compétence-compétence : les arbitres tranchent le champ de leur propre compétence ; rôle limité des tribunaux nationaux."
+  ],
+  [
+   "litige",
+   "Le cours d'une société cotée chute de 100 € après la révélation d'états financiers trompeurs. Un actionnaire qui gagne une action personnelle sera en pratique indemnisé…",
+   [
+    "de la totalité des 100 €",
+    "d'une fraction seulement, au titre d'une perte de chance de ne pas investir ou vendre",
+    "de rien : l'action personnelle n'existe pas",
+    "de 100 € plus les honoraires d'avocat intégraux"
+   ],
+   1,
+   "En cas de succès, indemnisation d'une perte de chance : une fraction de la chute (10 €, 30 €…) — jugé économiquement incohérent dans le cours."
+  ],
+  [
+   "litige",
+   "Des actionnaires veulent faire réparer le préjudice subi par la société elle-même (perte de valeur de l'actif social) du fait des dirigeants. L'action adaptée et son résultat :",
+   [
+    "action personnelle ; l'indemnité leur est versée",
+    "action ut singuli ; l'indemnité est versée à la société",
+    "action personnelle ; l'indemnité va à la société",
+    "action de groupe ; l'indemnité est partagée entre actionnaires"
+   ],
+   1,
+   "Le préjudice social ne peut être réparé que via une action ut singuli (pour le compte de la société) ; l'indemnisation est versée à la société, et les actionnaires supportent les frais sans remboursement."
+  ],
+  [
+   "litige",
+   "L'AMF sanctionne des dirigeants pour manquements d'information financière. Dans l'action civile engagée ensuite par des actionnaires, cette sanction…",
+   [
+    "lie le juge civil, qui doit la suivre",
+    "ne lie pas le juge civil — seules les décisions pénales le lient",
+    "empêche toute action civile",
+    "vaut condamnation automatique au civil"
+   ],
+   1,
+   "Les sanctions administratives (AMF) donnent des arguments mais ne lient pas le juge civil ; seules les décisions pénales le lient."
   ]
  ],
  "cards": [],
- "pending": [
-  "Règlement des litiges"
- ],
+ "pending": [],
  "exams": [
   {
    "id": "mock1",
@@ -3069,13 +3266,14 @@
   "fin": "2026-10-28",
   "contrat": "2026-11-04",
   "conc": "2026-11-25",
-  "contrat2": "2026-11-18"
+  "contrat2": "2026-11-18",
+  "litige": "2026-12-09"
  },
  "infoContent": [
   {
    "title": "Supports et préparation",
-   "fr": "<h4>S2 · Créer et structurer une entreprise</h4><p class=\"note\">Séance en deux parties : les slides harmonisées (seules évaluées au QCM final) et un focus sur la fiscalité des entreprises (« Corporate tax primer », en anglais).</p><h4>S3 · Gouvernance</h4><p class=\"note\">Séance 3, support « Gouvernance » publié sur Moodle. Seuls les slides harmonisés sont évalués au QCM final.</p><h4>S4 · Financement et développement</h4><p class=\"note\">Séance des exposés, dont le tien (ESG et KYC). Support d'un autre groupe publié sur Moodle : <a href=\"https://moodle.essec.fr/mod/resource/view.php?id=821230\" target=\"_blank\" rel=\"noopener\">« Comment lever des fonds sans perdre le contrôle » ↗</a>.</p><h4>S5 · Pratique contractuelle</h4><p class=\"note\">Document brut publié sur Moodle : <a href=\"https://moodle.essec.fr/mod/resource/view.php?id=824504\" target=\"_blank\" rel=\"noopener\">« Petroleum Agreement between Albpetrol and Stream Oil &amp; Gas Limited » ↗</a> (en anglais).</p>",
-   "en": "<h4>S2 · Creating and structuring a business</h4><p class=\"note\">Two parts: the harmonised slides (the only ones tested in the final MCQ) and a focus on business taxation (\"Corporate tax primer\", in English).</p><h4>S3 · Corporate governance</h4><p class=\"note\">Session 3, \"Gouvernance\" deck published on Moodle. Only the harmonised slides are tested in the final MCQ.</p><h4>S4 · Financing and development</h4><p class=\"note\">Presentation session, including yours (ESG and KYC). Another group's deck published on Moodle: <a href=\"https://moodle.essec.fr/mod/resource/view.php?id=821230\" target=\"_blank\" rel=\"noopener\">\"Comment lever des fonds sans perdre le contrôle\" ↗</a>.</p><h4>S5 · Contract practice</h4><p class=\"note\">Raw document published on Moodle: <a href=\"https://moodle.essec.fr/mod/resource/view.php?id=824504\" target=\"_blank\" rel=\"noopener\">\"Petroleum Agreement between Albpetrol and Stream Oil &amp; Gas Limited\" ↗</a> (in English).</p>"
+   "fr": "<h4>S2 · Créer et structurer une entreprise</h4><p class=\"note\">Séance en deux parties : les slides harmonisées (seules évaluées au QCM final) et un focus sur la fiscalité des entreprises (« Corporate tax primer », en anglais).</p><h4>S3 · Gouvernance</h4><p class=\"note\">Séance 3, support « Gouvernance » publié sur Moodle. Seuls les slides harmonisés sont évalués au QCM final.</p><h4>S4 · Financement et développement</h4><p class=\"note\">Séance des exposés, dont le tien (ESG et KYC). Support d'un autre groupe publié sur Moodle : <a href=\"https://moodle.essec.fr/mod/resource/view.php?id=821230\" target=\"_blank\" rel=\"noopener\">« Comment lever des fonds sans perdre le contrôle » ↗</a>.</p><h4>S5 · Pratique contractuelle</h4><p class=\"note\">Document brut publié sur Moodle : <a href=\"https://moodle.essec.fr/mod/resource/view.php?id=824504\" target=\"_blank\" rel=\"noopener\">« Petroleum Agreement between Albpetrol and Stream Oil &amp; Gas Limited » ↗</a> (en anglais).</p><h4>S9 · Règlement des litiges</h4><p class=\"note\">Slides harmonisées « Contentieux des affaires » publiées sur Moodle : <a href=\"https://moodle.essec.fr/mod/resource/view.php?id=834615\" target=\"_blank\" rel=\"noopener\">séance 9 ↗</a>. Annale d'examen (12 questions, sujet de décembre 2025) : <a href=\"https://moodle.essec.fr/mod/resource/view.php?id=834462\" target=\"_blank\" rel=\"noopener\">« Exemples de questions d'examen » ↗</a>.</p>",
+   "en": "<h4>S2 · Creating and structuring a business</h4><p class=\"note\">Two parts: the harmonised slides (the only ones tested in the final MCQ) and a focus on business taxation (\"Corporate tax primer\", in English).</p><h4>S3 · Corporate governance</h4><p class=\"note\">Session 3, \"Gouvernance\" deck published on Moodle. Only the harmonised slides are tested in the final MCQ.</p><h4>S4 · Financing and development</h4><p class=\"note\">Presentation session, including yours (ESG and KYC). Another group's deck published on Moodle: <a href=\"https://moodle.essec.fr/mod/resource/view.php?id=821230\" target=\"_blank\" rel=\"noopener\">\"Comment lever des fonds sans perdre le contrôle\" ↗</a>.</p><h4>S5 · Contract practice</h4><p class=\"note\">Raw document published on Moodle: <a href=\"https://moodle.essec.fr/mod/resource/view.php?id=824504\" target=\"_blank\" rel=\"noopener\">\"Petroleum Agreement between Albpetrol and Stream Oil &amp; Gas Limited\" ↗</a> (in English).</p><h4>S9 · Dispute resolution</h4><p class=\"note\">Harmonised slides \"Contentieux des affaires\" published on Moodle: <a href=\"https://moodle.essec.fr/mod/resource/view.php?id=834615\" target=\"_blank\" rel=\"noopener\">session 9 ↗</a>. Past exam paper (12 questions, December 2025 paper): <a href=\"https://moodle.essec.fr/mod/resource/view.php?id=834462\" target=\"_blank\" rel=\"noopener\">\"Exemples de questions d'examen\" ↗</a>.</p>"
   }
  ]
 }
