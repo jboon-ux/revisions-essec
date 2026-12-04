@@ -2161,7 +2161,7 @@
   ],
   [
    "mock1",
-   "Une règle d'ordre public est une règle…",
+   "Deux associés rédigent un pacte et veulent écarter une règle de droit des sociétés qualifiée d'« ordre public ». Juridiquement, cette règle est…",
    [
     "à laquelle les parties ne peuvent pas déroger par contrat",
     "que les parties peuvent aménager librement",
@@ -2185,7 +2185,7 @@
   ],
   [
    "mock1",
-   "Quel est le rôle des juridictions du fond (tribunal, cour d'appel) ?",
+   "Une société perd son procès en première instance et fait appel. Tant le tribunal que la cour d'appel, juridictions du fond, vont…",
    [
     "Juger les faits et appliquer le droit",
     "Dire le droit sans rejuger les faits",
@@ -2197,7 +2197,7 @@
   ],
   [
    "mock1",
-   "SNC et SCS sont des sociétés…",
+   "Trois artisans s'associent : l'identité de chacun est décisive et tous répondent indéfiniment des dettes sociales. SNC et SCS sont des sociétés…",
    [
     "de personnes",
     "de capitaux",
@@ -2221,7 +2221,7 @@
   ],
   [
    "mock1",
-   "Une succursale, contrairement à une filiale,…",
+   "Un groupe français veut s'implanter en Espagne sans créer de personne morale sur place. Il ouvre une succursale qui, contrairement à une filiale,…",
    [
     "n'a pas de personnalité morale distincte",
     "possède sa propre personnalité morale",
@@ -2293,7 +2293,7 @@
   ],
   [
    "mock1",
-   "Un covenant positif est…",
+   "Un contrat de prêt impose à l'emprunteur de transmettre chaque trimestre ses états financiers à la banque. Ce covenant « positif » est…",
    [
     "un engagement de faire (ex. : fournir régulièrement des états financiers)",
     "un engagement de ne pas faire",
@@ -2329,7 +2329,7 @@
   ],
   [
    "mock1",
-   "Pourquoi choisir un droit applicable et des tribunaux « neutres » dans un contrat international ?",
+   "Un groupe français et un groupe brésilien créent une coentreprise et choisissent le droit suisse et les tribunaux de Zurich pour leur contrat. Pourquoi ?",
    [
     "Pour la neutralité, la compétence et la prédictibilité",
     "Parce que la loi l'impose",
@@ -2377,7 +2377,7 @@
   ],
   [
    "mock1",
-   "L'interprétation d'un contrat recherche d'abord…",
+   "Un juge doit trancher le sens d'une clause ambiguë d'un contrat de distribution. L'interprétation recherche d'abord…",
    [
     "la commune intention des parties",
     "le sens littéral des mots",
@@ -2425,7 +2425,7 @@
   ],
   [
    "mock1",
-   "Une clause limitative de responsabilité contractuelle est invalide en cas de…",
+   "Un prestataire informatique invoque sa clause limitative de responsabilité après avoir sciemment dissimulé une faille. La clause est invalide en cas de…",
    [
     "dol ou de faute lourde",
     "faute simple",
@@ -2461,7 +2461,7 @@
   ],
   [
    "mock2",
-   "Dans les pays de civil law, le droit repose principalement sur…",
+   "Un litige naît en France entre deux sociétés. Le juge tranchera d'abord à partir des codes et des lois car, dans les pays de civil law, le droit repose principalement sur…",
    [
     "des règles écrites (codes, lois)",
     "la jurisprudence créatrice des juges",
@@ -2509,7 +2509,7 @@
   ],
   [
    "mock2",
-   "Une filiale est une société…",
+   "Le groupe Alpha détient 70 % du capital de la société Beta et en oriente les décisions. Beta est une société…",
    [
     "contrôlée par une société mère",
     "dépourvue de personnalité morale",
@@ -2533,7 +2533,7 @@
   ],
   [
    "mock2",
-   "En SAS, les règles de gouvernance viennent principalement…",
+   "Les associés d'une SAS veulent organiser librement la direction et les pouvoirs de chacun. En SAS, les règles de gouvernance viennent principalement…",
    [
     "des statuts (liberté statutaire)",
     "de la loi, de manière stricte",
@@ -2641,7 +2641,7 @@
   ],
   [
    "mock2",
-   "Le consensualisme signifie qu'un contrat peut être conclu…",
+   "Deux chefs d'entreprise concluent par échange d'emails un contrat de fourniture, sans document signé. Le contrat est valable car le consensualisme signifie qu'un contrat peut être conclu…",
    [
     "par le seul échange des consentements, même oralement",
     "uniquement par écrit devant notaire",
@@ -2725,7 +2725,7 @@
   ],
   [
    "mock2",
-   "Dans une obligation de moyens, le débiteur…",
+   "Un consultant promet à son client de déployer tous les moyens raisonnables pour mener une mission, sans promettre le résultat. Dans cette obligation de moyens, le débiteur…",
    [
     "doit déployer les moyens raisonnables, sans garantir le résultat",
     "garantit le résultat promis",
@@ -2761,7 +2761,7 @@
   ],
   [
    "mock3",
-   "À défaut de juridiction spécialisée, les litiges civils relèvent en première instance du…",
+   "Deux particuliers se disputent une somme d'argent, sans lien avec une activité commerciale. À défaut de juridiction spécialisée, ce litige civil relève en première instance du…",
    [
     "tribunal judiciaire",
     "tribunal de commerce",
@@ -2797,7 +2797,7 @@
   ],
   [
    "mock3",
-   "Une société mère est une société qui…",
+   "La société Hold détient le contrôle de trois sociétés d'exploitation. Hold est une société…",
    [
     "détient le contrôle d'une ou plusieurs filiales",
     "n'a aucune activité propre par définition",
@@ -2893,7 +2893,7 @@
   ],
   [
    "mock3",
-   "L'effet de levier de la dette signifie que…",
+   "Une PME emprunte pour financer un projet dont la rentabilité dépasse le coût de la dette : la rentabilité des capitaux propres s'en trouve amplifiée. L'effet de levier de la dette signifie que…",
    [
     "l'endettement peut amplifier la rentabilité des capitaux propres",
     "la dette augmente toujours le capital",
@@ -2977,7 +2977,7 @@
   ],
   [
    "mock3",
-   "Une clause de préemption donne à son bénéficiaire…",
+   "Un associé d'une SAS veut vendre ses titres à un tiers. Les autres associés invoquent leur clause de préemption, qui donne à son bénéficiaire…",
    [
     "un droit de priorité pour racheter les titres qu'un associé veut vendre",
     "un droit de vote double",
@@ -3025,7 +3025,7 @@
   ],
   [
    "mock3",
-   "La responsabilité du fait des choses…",
+   "Un portail automatique d'une entreprise blesse un livreur sans qu'aucune faute ne soit établie. La responsabilité du fait des choses…",
    [
     "peut être engagée sans faute prouvée",
     "exige toujours un dol",
@@ -3226,6 +3226,186 @@
    ],
    1,
    "Les sanctions administratives (AMF) donnent des arguments mais ne lient pas le juge civil ; seules les décisions pénales le lient."
+  ],
+  [
+   "mock1",
+   "Une société française et son fournisseur allemand ont inséré dans leur contrat une clause soumettant leurs litiges au droit new-yorkais et aux tribunaux de New York. Le fournisseur conteste ce choix au motif qu'aucune partie n'est établie à New York. Que dire ?",
+   [
+    "La clause est valable : les contrats peuvent déterminer le droit applicable et la juridiction compétente",
+    "La clause est nulle : seuls les tribunaux français sont compétents",
+    "La clause est nulle sans validation préalable d'un juge",
+    "La clause vaut seulement pour les contrats de plus d'un million d'euros"
+   ],
+   0,
+   "Les contrats peuvent choisir le droit applicable et la juridiction compétente (ex. du cours : emprunts « high yield » sous droit new-yorkais)."
+  ],
+  [
+   "mock1",
+   "Un client accuse des retards de paiement. Avant toute assignation, votre entreprise veut préserver la relation commerciale. D'après le cours, la période précontentieuse doit servir à…",
+   [
+    "collecter les preuves (manquements, bonne foi) et soigner la correspondance, tout en privilégiant la transaction",
+    "cesser immédiatement toute relation avec le client",
+    "assigner dès le premier retard pour faire pression",
+    "publier un communiqué pour alerter le marché"
+   ],
+   0,
+   "Contentieux coûteux et aléatoire : on transige plutôt qu'on n'assigne, en se mettant en position de force grâce aux preuves."
+  ],
+  [
+   "mock1",
+   "Un créancier découvre que son débiteur revend ses actifs pour se rendre insolvable avant le procès. Il demande au juge de figer ces actifs. Cette mesure est…",
+   [
+    "une mesure conservatoire (saisie)",
+    "une expertise in futurum",
+    "une expertise de gestion",
+    "une mesure d'instruction au fond"
+   ],
+   0,
+   "Les mesures conservatoires (ex. : saisies) préservent le patrimoine du débiteur ; les mesures probatoires servent à réunir des preuves."
+  ],
+  [
+   "mock1",
+   "Des milliers de consommateurs ont subi un préjudice identique lié à une entente sur les prix, mais aucun ne peut financer seul un procès. Un fonds propose de payer les avocats contre une fraction de l'indemnité. Cette fraction typique est de…",
+   [
+    "20 à 30 %",
+    "50 à 60 %",
+    "5 %",
+    "la totalité"
+   ],
+   0,
+   "Le fonds de financement couvre tout ou partie des frais d'avocat contre une fraction de l'indemnité, souvent 20 à 30 %."
+  ],
+  [
+   "mock1",
+   "Deux associés d'une SAS veulent empêcher l'entrée d'un tiers au capital sans leur accord. D'après le cours, la clause qui rend directement illicite toute cession pendant une durée donnée est…",
+   [
+    "la clause d'inaliénabilité",
+    "le droit de préemption",
+    "la clause d'agrément",
+    "le tag along"
+   ],
+   0,
+   "L'inaliénabilité interdit la cession ; préemption et agrément la filtrent ou la retardent sans l'interdire absolument."
+  ],
+  [
+   "mock2",
+   "Un fonds finance le procès d'un groupe d'actionnaires floués et prélèvera 25 % de l'indemnité en cas de succès. Pendant le procès, les avocats qui plaident travaillent pour…",
+   [
+    "les demandeurs",
+    "le fonds de financement",
+    "le tribunal",
+    "le fonds et les demandeurs à parts égales"
+   ],
+   0,
+   "Distinction clé du cours : les avocats travaillent pour les demandeurs, pas pour les financeurs."
+  ],
+  [
+   "mock2",
+   "Après une sentence arbitrale défavorable, la société Delta saisit le tribunal d'État pour faire rejuger l'affaire au fond. Le tribunal…",
+   [
+    "refuse : la sentence arbitrale est définitive et obligatoire",
+    "accepte, comme en appel",
+    "accepte si la clause ne précisait pas le siège",
+    "accepte si le montant dépasse un seuil"
+   ],
+   0,
+   "La sentence arbitrale est définitive et obligatoire ; les juridictions étatiques ne peuvent pas rejuger l'affaire."
+  ],
+  [
+   "mock2",
+   "Une clause compromissoire exprime clairement la volonté d'arbitrer mais ne précise ni le siège ni le mode de désignation des arbitres. En droit français, elle est…",
+   [
+    "valable : le juge d'appui peut désigner l'arbitre, sans trancher l'affaire",
+    "nulle",
+    "valable seulement entre sociétés cotées",
+    "nulle sauf ratification notariée"
+   ],
+   0,
+   "Droit français libéral : l'absence de siège ou de mode de désignation ne remet pas en cause la validité de la clause."
+  ],
+  [
+   "mock2",
+   "Le cours de la société Z chute après la révélation d'états financiers trompeurs. La société elle-même a perdu de la valeur. Pour faire réparer ce préjudice social, un actionnaire doit intenter…",
+   [
+    "une action ut singuli, dont l'indemnité sera versée à la société",
+    "une action personnelle, dont il touchera l'indemnité",
+    "une action de groupe entre tous les actionnaires",
+    "une action en responsabilité contractuelle"
+   ],
+   0,
+   "Le préjudice social ne peut être réparé que via une action ut singuli (pour le compte de la société) ; l'indemnité va à la société."
+  ],
+  [
+   "mock2",
+   "Une banque prête un million d'euros à une société et veut être sûre que l'actionnaire A (51 %) garde le contrôle pendant toute la durée du prêt. L'outil contractuel adapté est…",
+   [
+    "une clause de changement de contrôle rendant le prêt immédiatement exigible en cas de perte de contrôle",
+    "une clause d'agrément",
+    "un tag along",
+    "une garantie d'actif et de passif"
+   ],
+   0,
+   "La clause de changement de contrôle (cas concret de l'annale) définit le contrôle à conserver et rend le prêt exigible en cas de changement."
+  ],
+  [
+   "mock3",
+   "Après une cyberattaque et avant tout procès, une entreprise veut faire constater l'étendue des dégâts par un expert désigné judiciairement. L'outil du cours est…",
+   [
+    "l'expertise in futurum",
+    "la saisie conservatoire",
+    "le juge d'appui",
+    "l'article 700"
+   ],
+   0,
+   "L'expertise in futurum permet d'obtenir des mesures (expert, production de documents) avant qu'un litige au fond soit engagé."
+  ],
+  [
+   "mock3",
+   "L'AMF a sanctionné des dirigeants pour manquements d'information financière. Dans l'action civile engagée ensuite par des actionnaires, cette sanction administrative…",
+   [
+    "ne lie pas le juge civil ; seules les décisions pénales le lient",
+    "lie le juge civil, qui doit la suivre",
+    "empêche toute action civile",
+    "vaut condamnation automatique au civil"
+   ],
+   0,
+   "Les sanctions de l'AMF donnent des arguments mais ne lient pas le juge civil ; seules les décisions pénales le lient."
+  ],
+  [
+   "mock3",
+   "Des actionnaires détenant ensemble 6 % du capital d'une société veulent faire convoquer une assemblée générale sans motif d'urgence. D'après le cours, la convocation exige en outre qu'elle soit conforme à…",
+   [
+    "l'intérêt social, apprécié de manière restrictive",
+    "l'accord du président",
+    "la loi PACTE",
+    "une autorisation préalable de l'AMF"
+   ],
+   0,
+   "Convocation d'une AG : urgence (tout intéressé) ou ≥ 5 % du capital + conformité à l'intérêt social."
+  ],
+  [
+   "mock3",
+   "Une société A a signé une lettre d'intention (avec clause de confidentialité) pour racheter la société S1, puis rompt les négociations sans motif légitime et rachète une concurrente. Parmi les actions de V1, celle qui a des chances de succès est…",
+   [
+    "une action en responsabilité pour rupture brutale des négociations",
+    "une action en exécution forcée de la vente de S1",
+    "une action ut singuli",
+    "une action en nullité de la clause de confidentialité"
+   ],
+   0,
+   "Cas tiré de l'annale : la LOI n'oblige pas à conclure, mais la rupture brutale des négociations engage la responsabilité."
+  ],
+  [
+   "mock3",
+   "Un client est brûlé lorsqu'un employé renverse une soupe bouillante pendant un déjeuner d'affaires. D'après la logique de l'annale, qui peut être tenu responsable ?",
+   [
+    "L'employeur (et l'employé peut aussi voir sa responsabilité engagée)",
+    "L'employé seul, toujours",
+    "Le client, victime de sa propre imprudence",
+    "Personne : c'est un accident"
+   ],
+   0,
+   "Question de l'annale : l'employeur répond de ses employés, et la responsabilité de l'employé peut également être engagée."
   ]
  ],
  "cards": [],
@@ -3233,30 +3413,33 @@
  "exams": [
   {
    "id": "mock1",
-   "title": "Examen blanc n°1 · 30 min",
-   "mins": 30,
+   "title": "Examen blanc n°1 · 1h30",
+   "mins": 90,
    "fr": [
-    "Examen blanc n°1 · 30 minutes",
-    "<p>25 questions couvrant l'ensemble du cours (S1 à S8) : droit de l'entreprise, création et structure, gouvernance, financement, pratique contractuelle, concurrence, responsabilité civile et pénale. 30 minutes chronométrées, dans l'esprit du QCM final du 9/12.</p>"
-   ]
+    "Examen blanc n°1 · 1h30",
+    "<p>30 questions couvrant l'ensemble du programme officiel (slides harmonisées S1 à S9) : droit de l'entreprise, création et structure, gouvernance, financement, pratique contractuelle, concurrence, responsabilité civile et pénale, règlement des litiges. Format du vrai examen : 4 réponses par question, une seule correcte, souvent à partir d'une courte situation d'entreprise. Durée 1h30. Barème officiel : +1 bonne réponse, −1/3 mauvaise réponse, 0 sans réponse.</p>"
+   ],
+   "neg": true
   },
   {
    "id": "mock2",
-   "title": "Examen blanc n°2 · 30 min",
-   "mins": 30,
+   "title": "Examen blanc n°2 · 1h30",
+   "mins": 90,
    "fr": [
-    "Examen blanc n°2 · 30 minutes",
-    "<p>25 questions couvrant l'ensemble du cours (S1 à S8) : droit de l'entreprise, création et structure, gouvernance, financement, pratique contractuelle, concurrence, responsabilité civile et pénale. 30 minutes chronométrées, dans l'esprit du QCM final du 9/12.</p>"
-   ]
+    "Examen blanc n°2 · 1h30",
+    "<p>30 questions couvrant l'ensemble du programme officiel (slides harmonisées S1 à S9) : droit de l'entreprise, création et structure, gouvernance, financement, pratique contractuelle, concurrence, responsabilité civile et pénale, règlement des litiges. Format du vrai examen : 4 réponses par question, une seule correcte, souvent à partir d'une courte situation d'entreprise. Durée 1h30. Barème officiel : +1 bonne réponse, −1/3 mauvaise réponse, 0 sans réponse.</p>"
+   ],
+   "neg": true
   },
   {
    "id": "mock3",
-   "title": "Examen blanc n°3 · 30 min",
-   "mins": 30,
+   "title": "Examen blanc n°3 · 1h30",
+   "mins": 90,
    "fr": [
-    "Examen blanc n°3 · 30 minutes",
-    "<p>25 questions couvrant l'ensemble du cours (S1 à S8) : droit de l'entreprise, création et structure, gouvernance, financement, pratique contractuelle, concurrence, responsabilité civile et pénale. 30 minutes chronométrées, dans l'esprit du QCM final du 9/12.</p>"
-   ]
+    "Examen blanc n°3 · 1h30",
+    "<p>30 questions couvrant l'ensemble du programme officiel (slides harmonisées S1 à S9) : droit de l'entreprise, création et structure, gouvernance, financement, pratique contractuelle, concurrence, responsabilité civile et pénale, règlement des litiges. Format du vrai examen : 4 réponses par question, une seule correcte, souvent à partir d'une courte situation d'entreprise. Durée 1h30. Barème officiel : +1 bonne réponse, −1/3 mauvaise réponse, 0 sans réponse.</p>"
+   ],
+   "neg": true
   }
  ],
  "sessionDates": {
