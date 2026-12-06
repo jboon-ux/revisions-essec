@@ -6,7 +6,7 @@
  "code": "IDSI31135",
  "lang": "EN",
  "src": true,
- "srcnote": "Programme officiel et slides publiées sur Moodle (séances 1-4, 6 et 7) ; consigne de l'exercice en classe sur la Digital Matrix ; slides de la séance 9 « IT & Sustainability » publiées sur Moodle le 1er décembre. Les slides des séances 5 (samedi) et 8 ne sont pas publiées : ces chapitres présentent les notions de référence du thème annoncé (séance 5 : contenu des vidéos 4 et 5 à préparer, disponibles sur Moodle).",
+ "srcnote": "Programme officiel et slides publiées sur Moodle (séances 1-7 et 9) ; slides de la séance 5 « Data Analytics and AI » publiées sur Moodle le 6 décembre (annonce du professeur) ; consigne de l'exercice en classe sur la Digital Matrix. Les slides de la séance 8 ne sont toujours pas publiées : ce chapitre présente les notions de référence du thème annoncé.",
  "eval": "Examen final écrit, papier : 45 % (mardi 8 décembre, 16h30–17h30, horaire confirmé sur la page Moodle du cours ; format annoncé : 2 petits cases, 1 petit essay et 1 QCM ; cheat sheet de 2 pages autorisée). Travaux de groupe en classe : 30 %. Participation orale : 25 %. Présence obligatoire.",
  "chapters": [
   [
@@ -70,7 +70,7 @@
   [
    "data",
    "S5 · Data analytics et IA",
-   "\n<h4>Vidéo 4 · Analytics — trends, technologies, types</h4>\n<p>Analytics refers to the analysis of data using different mathematical techniques, to enable insights or improve decision making. Three different types of analytics:</p>\n<ul><li><b>Descriptive analytics</b> : describe what has happened (data aggregation, data mining). The data can include customer feedback, sales numbers, website traffic.</li>\n<li><b>Predictive analytics</b> : anticipate what will happen (statistical models, forecasting algorithm). It combines historical data found in CRM for instance to identify relationships and patterns. The most famous application of predictive analytics is credit scores, to predict if a customer will make a future payment on time.</li>\n<li><b>Prescriptive analytics</b> : provide recommendations of what to do to achieve a certain outcome. Complex optimization and simulation algorithm to assess and quantitatively compare different scenarios to then prescribe the course of action that leads to the best outcome.</li></ul>\n<h4>Vidéo 5 · Analytics — business models and business opportunities</h4>\n<p>3 Vs of Big data :</p>\n<ul><li><b>Volume</b> : megabyte, gigabyte,…</li>\n<li><b>Velocity</b> : real time, hourly, daily, monthly</li>\n<li><b>Variety</b> : text, click stream, audio, video</li></ul>\n<p>Analytics is of strategic importance. Top benefits that companies realize through analytics worldwide :</p>\n<ul><li>Improves efficiency and productivity (operational)</li>\n<li>Faster, more effective decision making (tactical)</li>\n<li>Better financial performance (strategic)</li></ul>\n<p>Data can also be monetized and sold. « Pay for attention » model.</p>\n"
+   "<h4>Objectifs de la séance</h4>\n<ul><li>Définir IA, machine learning, deep learning et IA générative.</li><li>Expliquer comment fonctionne un LLM comme ChatGPT.</li><li>Identifier comment l'IA transforme les business models, les processus et les relations clients.</li><li>Comprendre l'économie de l'IA : marché, acteurs majeurs, investissements et valorisations.</li><li>Évaluer les implications managériales : emplois, compétences, organisations, relation humain-machine.</li></ul>\n<h4>Quatre types de business analytics</h4>\n<p>De la compréhension du passé à la recommandation de la meilleure action (« from insight to action and value ») :</p>\n<table><tr><th>Type</th><th>Question</th><th>Définition (exemple du cours)</th></tr>\n<tr><td><b>Descriptive</b></td><td>What happened?</td><td>Résume et visualise la performance passée et présente (ex. ventes du dernier trimestre).</td></tr>\n<tr><td><b>Diagnostic</b></td><td>Why did it happen?</td><td>Identifie les causes et les facteurs (ex. baisse des ventes liée à la demande et aux prix).</td></tr>\n<tr><td><b>Predictive</b></td><td>What is likely to happen?</td><td>Prévoit des résultats futurs avec des données et des modèles (ex. ventes attendues +8 % au prochain trimestre).</td></tr>\n<tr><td><b>Prescriptive</b></td><td>What should we do?</td><td>Recommande les meilleures actions pour atteindre un objectif (ex. augmenter le budget marketing de 10 % pour maximiser les ventes).</td></tr></table>\n<h4>Business analytics et Enterprise IS</h4>\n<ul><li><b>ERP</b> : génère les données opérationnelles. <b>CRM</b> : génère les données clients. <b>Cloud computing</b> : fournit le stockage et la capacité de calcul.</li><li>Ces systèmes d'information d'entreprise (Enterprise IS) alimentent la <b>data analytics</b>, qui transforme ces informations en <b>business intelligence</b> — la valeur business.</li></ul>\n<h4>Une technologie à la longue histoire</h4>\n<ul><li><b>1950</b> : Alan Turing pose la question « Can machines think? ». <b>1956</b> : la conférence de Dartmouth marque la naissance de l'IA comme discipline. <b>Années 1960-1980</b> : « hivers de l'IA » (progrès ralentis). <b>Fin des années 1990 puis années 2000 à aujourd'hui</b> : révolution du deep learning et IA appliquée au monde réel.</li><li>Déjà imaginé il y a 15 ans (film Microsoft) : interfaces vocales, assistants personnels intelligents, traduction automatique, objets connectés, accès fluide à l'information, services personnalisés, collaboration humain-machine.</li><li><b>Obstacles levés avant la percée actuelle</b> : puissance de calcul insuffisante ou trop chère ; quantité et disponibilité des données limitées ; algorithmes et architectures pas encore assez avancés.</li></ul>\n<h4>Qu'est-ce que l'intelligence artificielle ?</h4>\n<ul><li><b>Définition (Russel et Norvig, 2021)</b> : science de la création de systèmes qui perçoivent, raisonnent, apprennent et agissent pour atteindre des objectifs (souvent dans l'incertitude) d'une manière que l'on peut considérer comme intelligente.</li><li>Quatre approches (pensée et action) : <b>thinking humanly</b> (modéliser la pensée humaine — peut-elle passer le test de Turing ?) ; <b>thinking rationally</b> (raisonnement correct et logique, sous incertitude) ; <b>acting rationally</b> (un agent qui agit pour le meilleur résultat attendu — des systèmes à règles aux systèmes probabilistes et apprenants) ; <b>acting beneficially</b> (le « value alignment problem » : pas seulement maximiser des objectifs, mais des comportements démontrablement bénéfiques).</li></ul>\n<table><tr><th>Niveau</th><th>Définition (slides)</th><th>Exemple</th></tr>\n<tr><td><b>Artificial Intelligence (AI)</b></td><td>Champ académique et professionnel : concevoir des systèmes qui apprennent, raisonnent et exécutent des tâches cognitives de type humain. But : résoudre des problèmes, décider, automatiser.</td><td>—</td></tr>\n<tr><td><b>Machine Learning (ML)</b></td><td>Algorithmes qui apprennent des données pour détecter des motifs et faire des prédictions ou des décisions.</td><td>Prédire la demande, détecter la fraude, classer des documents.</td></tr>\n<tr><td><b>Deep Learning (DL)</b></td><td>Famille de techniques de ML utilisant des réseaux de neurones pour apprendre des représentations complexes à partir de grandes quantités de données.</td><td>Reconnaissance d'images, compréhension de la parole, traduction.</td></tr>\n<tr><td><b>Generative AI</b></td><td>Modèles d'IA qui apprennent de données existantes pour créer du contenu nouveau (texte, images, audio, vidéo, code).</td><td>Générer un texte, une image, une vidéo, une présentation ou du code depuis un simple prompt.</td></tr></table>\n<h4>Machine learning</h4>\n<ul><li><b>Définition (iso.org, 2025)</b> : branche de l'IA où des systèmes apprennent des motifs à partir de données et améliorent leurs performances sans être explicitement programmés. <b>Supervised ML</b> : apprend d'exemples étiquetés. <b>Unsupervised ML</b> : découvre des structures dans des données non étiquetées. <b>Deep learning</b> : réseaux de neurones multi-couches pour des signaux complexes et de grande dimension.</li><li><b>Trois paradigmes comparés</b> : supervised (entraîné sur des paires étiquetées — « on lui dit exactement ce qui est correct ») ; unsupervised (données brutes sans étiquettes, trouve des structures — clusters) ; reinforcement (pas d'étiquettes, seulement un feedback : un agent agit sur un environnement et reçoit une récompense).</li><li>Exemples simples : reconnaissance d'image (« Cat »), traduction automatique, reconnaissance vocale, agent conversationnel. Idée clé : le ML permet aux ordinateurs d'<b>apprendre des motifs à partir de données</b> et de les appliquer à des situations nouvelles.</li><li><b>Workflow ML (Google Cloud)</b> : data preparation → model training → model evaluation and iteration → model deployment and serving → model monitoring (cycle).</li></ul>\n<h4>IA générative et LLM</h4>\n<ul><li><b>Définition (Banh et Strobel, 2023 ; Feuerriegel et al., 2024)</b> : techniques computationnelles, typiquement des modèles de ML comme les LLM, capables de générer un contenu apparemment nouveau et signifiant — texte, images, audio ou code — en « apprenant » des motifs des données d'entraînement.</li><li><b>Quatre capacités</b> : génération de texte (rapports, e-mails, résumés, propositions), d'images (graphiques, designs, visuels marketing), d'audio et vidéo (voix off, vidéos, transcriptions) et de code (programmation, scripting, débogage).</li><li><b>Comment ChatGPT fonctionne</b> : données d'entraînement massives (des milliards de mots : livres, pages web, articles de recherche) → tokenisation (le texte est découpé en unités significatives, les tokens) → couches de réseau de neurones (deep learning, reconnaissance de motifs, modélisation du langage, compréhension contextuelle) → génération de texte conversationnel. Le modèle prédit le mot suivant par probabilités : « The cat sat on the… » → [mat] 85 %, [chair] 10 %, [lap] 3 %, [floor] 2 %.</li><li><b>Comment les LLM choisissent les mots</b> : le modèle génère des probabilités pour tous les mots suivants possibles ; la <b>temperature</b> contrôle l'aléatoire (basse, ex. 0,2 = choix sûrs et prévisibles ; haute, ex. 1,2 = choix diversifiés et créatifs) ; le <b>top-p (nucleus sampling)</b> ne considère que les mots les plus probables dont la probabilité cumulée dépasse p ; enfin un mot est échantillonné parmi les candidats restants.</li></ul>\n<table><tr><th>Terme</th><th>Définition (slides)</th></tr>\n<tr><td><b>Dataset</b></td><td>Les informations utilisées pour entraîner un modèle.</td></tr>\n<tr><td><b>Features</b></td><td>Les variables utilisées par le modèle.</td></tr>\n<tr><td><b>Training</b></td><td>Le processus par lequel le modèle apprend.</td></tr>\n<tr><td><b>Model</b></td><td>La représentation mathématique des motifs appris.</td></tr>\n<tr><td><b>Parameters</b></td><td>Les valeurs numériques ajustées pendant l'entraînement.</td></tr>\n<tr><td><b>Inference</b></td><td>L'utilisation d'un modèle entraîné pour produire un résultat.</td></tr>\n<tr><td><b>Prediction</b></td><td>L'estimation ou la classification produite par le modèle.</td></tr></table>\n<h4>L'économie de l'IA : qui la contrôle et où est la valeur ?</h4>\n<ul><li><b>Chaîne de valeur IA</b> — hardware infrastructure (semi-conducteurs : fabs comme TSMC, co-designers et networking comme Broadcom et Marvell, mémoire comme SK hynix et Samsung ; « data center kit » : NVIDIA, AMD, Intel, Dell, Cisco ; infrastructure des data centers : énergie, développeurs comme Equinix, électrique comme Schneider Electric et ABB, refroidissement comme Vertiv) ; software infrastructure (modèles : OpenAI, Anthropic, Meta, Mistral AI, Cohere, Runway ; cloud : Azure, Google Cloud, AWS, Oracle, CoreWeave ; data infrastructure : Databricks, Snowflake, MongoDB) ; applications (grand public : ChatGPT, Perplexity, Midjourney ; entreprise : Copilot, Glean, Sierra ; verticales : Harvey, Abridge, Hebbia).</li></ul>\n<table><tr><th>Investissement IA en 2025 (source : Stanford HAI)</th><th>Montant</th></tr>\n<tr><td>Investissement corporate mondial (dont investissement privé et M&amp;A)</td><td><b>581,7 Md$</b></td></tr>\n<tr><td>Investissement privé dans l'IA, monde</td><td><b>344,7 Md$</b></td></tr>\n<tr><td>Investissement privé dans l'IA, États-Unis</td><td><b>285,9 Md$</b></td></tr>\n<tr><td>Croissance de l'investissement privé IA sur un an</td><td><b>+127,5 %</b></td></tr></table>\n<ul><li><b>L'iceberg de l'IA</b> : on ne voit que les applications (ChatGPT, DeepSeek) — faciles à utiliser mais dépendantes de toutes les couches sous-jacentes : les LLM (des milliers de GPU et des centaines de millions de dollars pour entraîner ; seule une poignée d'entreprises peut le faire), l'infrastructure (data centers, électricité, refroidissement, réseau), l'approvisionnement (contrôle des exportations de GPU avancés comme le H100 de Nvidia), la production (fabs à des dizaines de milliards de dollars, machines de lithographie EUV à ~250 M$) et le design (Nvidia, AMD). « La vraie guerre de l'IA se joue dans cette fondation cachée. »</li><li><b>McKinsey, The State of AI 2026 (août 2026)</b> : 88 % des répondants disent que leur organisation utilise l'IA dans au moins une fonction ; 44 % disent l'IA déployée à l'échelle de l'entreprise ; 40 % des grandes entreprises déclarent déployer des agents IA. Passage des pilotes à l'échelle ; objectif : transformer l'adoption en valeur mesurable (productivité, croissance, efficacité).</li><li><b>L'ère agentique</b> : gérer les agents IA devient clé. Exemple de système multi-agents : un « supervisor agent » décompose la tâche, l'assigne et collecte ; des agents spécialisés (research, analysis, writer) produisent ensemble un livrable complet.</li><li><b>Stanford AI Index 2026 — quatre signaux</b> : 285,9 Md$ d'investissement privé IA aux États-Unis en 2025 ; 88 % des organisations interrogées utilisaient l'IA en 2025 ; performance SWE-bench Verified passée de 60 % à presque 100 % en un an ; −20 % d'emploi pour les développeurs de 22-25 ans depuis 2024 (déclin concentré sur les jeunes dans les métiers exposés ; le rapport n'établit pas que l'IA seule en est la cause).</li><li><b>ILO, AI and the Future of Work (juin 2026)</b> : les gains de productivité sont réels mais inégaux ; le déplacement d'emplois à grande échelle reste limité — les preuves pointent plutôt une transformation des tâches ; les gains de temps ne se sont pas encore traduits en production mesurable. Le défi managérial : convertir les gains locaux en valeur mesurable et en résultats plus équitables.</li><li><b>Compétences clés pour les diplômés ESSEC 2027+</b> : critical thinking, creativity, communication, leadership, data literacy, AI literacy, domain expertise, ability to work with AI agents.</li></ul>\n<h4>Cas · Le choc de l'IA et l'adaptation du Cned</h4>\n<ul><li>Cned (Centre national d'enseignement à distance), né en 1940 ; 136 000 apprenants, de la maternelle à la formation continue. Modèle 100 % à distance et asynchrone, fondé sur le « flipped learning » : pas de cours en présentiel ni en synchrone.</li><li>IA dès 2020, avant la GenAI : Stellia (EdTech/DeepTech fondée en 2019, LLM et NLP) fournit des assistants virtuels qui transforment les contenus (texte, vidéo, audio) en bases de connaissances, intégrés au LMS via API ou extensions navigateur.</li><li>Novembre 2022 : ChatGPT devient public ; la disruption touche immédiatement l'éducation. Défi clé pour le modèle Cned : pas de surveillance « en classe » possible, pas de présentiel.</li><li>Réponses possibles : retour aux épreuves en présentiel et aux oraux pour les devoirs ; tests synchrones avec détection en temps réel ; technologie comme <b>TestWe</b> (solution autorisée par la CNIL, utilisée dans les secteurs public — concours de la Commission européenne — et privé, tout en étant contestée : litige en 2024).</li><li>Décision : prendre l'initiative et communiquer largement auprès des publics professionnels, des équipes et des cibles du Cned — présentation au salon Educatech (novembre 2023).</li></ul>\n<h4>Cas · Sacem, plateforme URights avec IBM</h4>\n<ul><li>Sacem : CMO (société de gestion collective des droits). Ses redevances de licence ont augmenté de 50 % en moins de 3 ans ; elle licencie son répertoire et celui de ses partenaires dans plus de 200 territoires et a attiré plus de 30 mandats d'éditeurs.</li><li><b>2018 : alliance stratégique avec IBM</b> pour développer <b>URights</b>. Chaîne de services : ingestion CWR et DSR → identification automatique et manuelle des œuvres → claiming → facturation et CCID → encaissement → distribution → back-claims et traitement des non-appariés.</li><li>Volumes : <b>170 000 milliards de téléchargements et streams traités par l'IT de la Sacem</b> (chiffres 2021).</li><li><b>Le matching est le « biggest challenge »</b> : mashups, covers, playlists, audiovisuel, contenus générés par les utilisateurs (UGC), live. Solutions : le <b>fingerprinting</b> (BMAT, Soundmouse…) et le <b>Melody ID</b> (reconnaissance d'une mélodie dans une vidéo).</li><li>URights : recherche avancée sur tous les rapports d'usage des 5 dernières années, rapports « top » par pays/DSP/période, exports ; plus de 60 000 rapports d'usage disponibles.</li><li>Technologie : la Sacem est la <b>première CMO à implémenter une blockchain</b>, et la première à déployer des API pour l'enregistrement des contrats d'édition et de sous-édition, l'enregistrement des œuvres et de leur propriété, et les charts quotidiens/mensuels.</li></ul>\n<h4>Rappel · vidéos à préparer (4 et 5)</h4>\n<p><b>Vidéo 4 · Analytics — trends, technologies, types.</b> L'analytics désigne l'analyse de données par différentes techniques mathématiques, pour dégager des insights ou améliorer la décision. Les vidéos présentent trois types d'analytics (les slides en ajoutent un quatrième, la diagnostic) : <b>descriptive</b> (ce qui s'est passé ; agrégation, data mining — avis clients, ventes, trafic web), <b>predictive</b> (ce qui va se passer ; modèles statistiques et algorithmes de prévision — l'application la plus connue est le credit score), <b>prescriptive</b> (que faire ; optimisation et simulation de scénarios pour recommander la meilleure action).</p>\n<p><b>Vidéo 5 · Analytics — business models and business opportunities.</b> Les <b>3 Vs du Big data</b> : Volume (mégaoctets, gigaoctets…), Velocity (temps réel, horaire, quotidien, mensuel), Variety (texte, click stream, audio, vidéo). Bénéfices de l'analytics : efficacité et productivité (opérationnel), décisions plus rapides et efficaces (tactique), meilleure performance financière (stratégique). Les données peuvent aussi être monétisées et vendues (modèle « pay for attention »).</p>"
   ],
   [
    "cyber",
@@ -117,7 +117,7 @@
   [
    "data",
    "S5 · Data analytics and AI",
-   "\n<h4>Video 4 · Analytics — trends, technologies, types</h4>\n<p>Analytics refers to the analysis of data using different mathematical techniques, to enable insights or improve decision making. Three different types of analytics:</p>\n<ul><li><b>Descriptive analytics</b>: describe what has happened (data aggregation, data mining). The data can include customer feedback, sales numbers, website traffic.</li>\n<li><b>Predictive analytics</b>: anticipate what will happen (statistical models, forecasting algorithm). It combines historical data found in CRM for instance to identify relationships and patterns. The most famous application of predictive analytics is credit scores, to predict if a customer will make a future payment on time.</li>\n<li><b>Prescriptive analytics</b>: provide recommendations of what to do to achieve a certain outcome. Complex optimization and simulation algorithm to assess and quantitatively compare different scenarios to then prescribe the course of action that leads to the best outcome.</li></ul>\n<h4>Video 5 · Analytics — business models and business opportunities</h4>\n<p>3 Vs of Big data:</p>\n<ul><li><b>Volume</b>: megabyte, gigabyte,…</li>\n<li><b>Velocity</b>: real time, hourly, daily, monthly</li>\n<li><b>Variety</b>: text, click stream, audio, video</li></ul>\n<p>Analytics is of strategic importance. Top benefits that companies realize through analytics worldwide:</p>\n<ul><li>Improves efficiency and productivity (operational)</li>\n<li>Faster, more effective decision making (tactical)</li>\n<li>Better financial performance (strategic)</li></ul>\n<p>Data can also be monetized and sold. \"Pay for attention\" model.</p>\n"
+   "<h4>Session learning goals</h4>\n<ul><li>Define AI, machine learning, deep learning and generative AI.</li><li>Explain how an LLM such as ChatGPT works.</li><li>Identify how AI transforms business models, processes and customer relationships.</li><li>Understand the AI market: major players, investments and financial valuations.</li><li>Assess the managerial implications: jobs, skills, organisations and the human-machine relationship.</li></ul>\n<h4>Four types of business analytics</h4>\n<p>From understanding the past to recommending the best action (\"from insight to action and value\"):</p>\n<table><tr><th>Type</th><th>Question</th><th>Definition (course example)</th></tr>\n<tr><td><b>Descriptive</b></td><td>What happened?</td><td>Summarizes and visualizes past and current performance (e.g. sales last quarter).</td></tr>\n<tr><td><b>Diagnostic</b></td><td>Why did it happen?</td><td>Identifies the drivers and root causes (e.g. sales fell due to lower demand and higher prices).</td></tr>\n<tr><td><b>Predictive</b></td><td>What is likely to happen?</td><td>Forecasts future outcomes using data and models (e.g. sales expected to grow by 8% next quarter).</td></tr>\n<tr><td><b>Prescriptive</b></td><td>What should we do?</td><td>Recommends the best actions to achieve a goal (e.g. increase marketing spend by 10% to maximize sales).</td></tr></table>\n<h4>Business analytics and Enterprise IS</h4>\n<ul><li><b>ERP</b> systems generate operational data. <b>CRM</b> systems generate customer data. <b>Cloud computing</b> provides storage and computing capacity.</li><li>These enterprise information systems (Enterprise IS) feed <b>data analytics</b>, which turns this information into <b>business intelligence</b> — business value.</li></ul>\n<h4>A technology with a long history</h4>\n<ul><li><b>1950</b>: Alan Turing asks \"Can machines think?\". <b>1956</b>: the Dartmouth Conference marks the birth of AI as a discipline. <b>1960s-1980s</b>: \"AI winters\" of slowed progress. <b>Late 1990s, then 2000s to today</b>: deep learning revolution and real-world AI.</li><li>Already imagined 15 years ago (Microsoft movie): voice-controlled interfaces, intelligent personal assistants, automatic translation, connected objects and environments, seamless access to information, personalized services, human-machine collaboration.</li><li><b>Obstacles crossed before today's breakthrough</b>: computing power was insufficient or too expensive; the amount and availability of data were more limited; algorithms and architectures were not yet sufficiently advanced.</li></ul>\n<h4>What is artificial intelligence?</h4>\n<ul><li><b>Definition (Russel and Norvig, 2021)</b>: AI is the science of creating systems that perceive, reason, learn, and act to achieve goals (often under uncertainty) in ways that can be considered intelligent.</li><li>Four approaches (thought and action): <b>thinking humanly</b> (models how humans think — can it pass the Turing test?); <b>thinking rationally</b> (correct reasoning and logic under uncertainty); <b>acting rationally</b> (an agent that acts to achieve the best expected outcome — from rule-based to probabilistic and learning systems); <b>acting beneficially</b> (the \"value alignment problem\": not only maximizing objectives but provably beneficial behaviors).</li></ul>\n<table><tr><th>Level</th><th>Definition (slides)</th><th>Example</th></tr>\n<tr><td><b>Artificial Intelligence (AI)</b></td><td>An academic and professional field: designing systems that learn, reason and perform human-like cognitive tasks. Goal: solve problems, make decisions, automate tasks.</td><td>—</td></tr>\n<tr><td><b>Machine Learning (ML)</b></td><td>A set of algorithms that learn from data to detect patterns and make predictions or decisions.</td><td>Predict demand, detect fraud, classify documents.</td></tr>\n<tr><td><b>Deep Learning (DL)</b></td><td>A family of ML techniques using neural networks to learn complex representations from large amounts of data.</td><td>Image recognition, speech understanding, language translation.</td></tr>\n<tr><td><b>Generative AI</b></td><td>AI models that learn from existing data to create new content (text, images, audio, video, code).</td><td>Generate a text, an image, a video, a presentation or computer code from a simple prompt.</td></tr></table>\n<h4>Machine learning</h4>\n<ul><li><b>Definition (iso.org, 2025)</b>: a branch of AI in which systems learn patterns from data and improve their performance without being explicitly programmed. <b>Supervised ML</b> learns from labelled examples, <b>unsupervised ML</b> uncovers structure in unlabelled data, and <b>deep learning</b> uses multi-layer neural networks to model complex, high-dimensional signals at scale.</li><li><b>Three paradigms compared</b>: supervised (trained on labelled pairs — \"told exactly what's correct\"); unsupervised (raw data, no labels — finds structure, clusters); reinforcement (no labels, just feedback: an agent acts on an environment and receives a reward).</li><li>Simple examples: image recognition (\"Cat\"), machine translation, speech recognition, conversational agent. Key takeaway: ML allows computers to <b>learn patterns from data</b> and apply them to new situations.</li><li><b>ML workflow (Google Cloud)</b>: data preparation → model training → model evaluation and iteration → model deployment and serving → model monitoring (a cycle).</li></ul>\n<h4>Generative AI and LLMs</h4>\n<ul><li><b>Definition (Banh and Strobel, 2023; Feuerriegel et al., 2024)</b>: computational techniques, typically ML models such as large language models (LLMs), capable of generating seemingly new, meaningful content — text, images, audio or code — by \"learning\" from patterns in training data.</li><li><b>Four capabilities</b>: text generation (reports, emails, summaries, proposals), image generation (graphics, designs, marketing visuals), audio and video generation (voiceovers, videos, transcriptions) and code generation (programming, scripting, debugging).</li><li><b>How ChatGPT works</b>: massive training data (billions of words: books, web pages, research papers) → tokenization (text split into meaningful units, tokens) → neural network layers (deep learning processing, pattern recognition, language modeling, contextual understanding) → conversational text generation. The model predicts the next word with probabilities: \"The cat sat on the…\" → [mat] 85%, [chair] 10%, [lap] 3%, [floor] 2%.</li><li><b>How LLMs choose words</b>: the model generates probabilities for all possible next words; <b>temperature</b> controls randomness (low, e.g. 0.2 = more confident, predictable choices; high, e.g. 1.2 = more diverse, creative choices); <b>top-p (nucleus sampling)</b> considers only the most probable words whose cumulative probability exceeds p; finally one word is sampled from the remaining candidates.</li></ul>\n<table><tr><th>Term</th><th>Definition (slides)</th></tr>\n<tr><td><b>Dataset</b></td><td>The information used to train a model.</td></tr>\n<tr><td><b>Features</b></td><td>The variables used by the model.</td></tr>\n<tr><td><b>Training</b></td><td>The process through which the model learns.</td></tr>\n<tr><td><b>Model</b></td><td>The mathematical representation of learned patterns.</td></tr>\n<tr><td><b>Parameters</b></td><td>Numerical values adjusted during training.</td></tr>\n<tr><td><b>Inference</b></td><td>Using a trained model to produce an output.</td></tr>\n<tr><td><b>Prediction</b></td><td>The model's estimate or classification.</td></tr></table>\n<h4>The AI economy: who controls it and where the value lies</h4>\n<ul><li><b>AI value chain</b> — hardware infrastructure (semiconductors: fabs such as TSMC, co-designers and networking such as Broadcom and Marvell, memory such as SK hynix and Samsung; \"data center kit\": NVIDIA, AMD, Intel, Dell, Cisco; data center infrastructure: energy, developers such as Equinix, electrical such as Schneider Electric and ABB, cooling such as Vertiv); software infrastructure (models: OpenAI, Anthropic, Meta, Mistral AI, Cohere, Runway; cloud: Azure, Google Cloud, AWS, Oracle, CoreWeave; data infrastructure: Databricks, Snowflake, MongoDB); applications (consumer: ChatGPT, Perplexity, Midjourney; enterprise: Copilot, Glean, Sierra; vertical: Harvey, Abridge, Hebbia).</li></ul>\n<table><tr><th>AI investment in 2025 (source: Stanford HAI)</th><th>Amount</th></tr>\n<tr><td>Global corporate AI investment (incl. private investment and M&amp;A)</td><td><b>$581.7bn</b></td></tr>\n<tr><td>Private AI investment, worldwide</td><td><b>$344.7bn</b></td></tr>\n<tr><td>Private AI investment, US</td><td><b>$285.9bn</b></td></tr>\n<tr><td>Growth in private AI investment, year-on-year</td><td><b>+127.5%</b></td></tr></table>\n<ul><li><b>The AI iceberg</b>: people only see the applications (ChatGPT, DeepSeek) — easy to use but dependent on every layer below: LLMs (thousands of GPUs and hundreds of millions of dollars to train; only a handful of companies can do it), infrastructure (data centers: electricity, cooling, networking), supply (US export controls on advanced GPUs such as Nvidia's H100), production (fabs costing tens of billions, ~$250M EUV lithography scanners) and design (Nvidia, AMD). \"This hidden foundation is where the real AI war is being fought.\"</li><li><b>McKinsey, The State of AI 2026 (August 2026)</b>: 88% of respondents say their organization uses AI in at least one business function; 44% say AI is deployed at enterprise scale; 40% of large enterprises report deploying AI agents across their organization. A new phase from pilots to organization-wide scale; the focus: turning AI adoption into measurable business value (productivity, growth, efficiency).</li><li><b>The agentic era</b>: managing AI agents becomes key. Multi-agent system example: a \"supervisor agent\" decomposes the task, assigns and collects; specialized agents (research, analysis, writer) together produce a complete deliverable.</li><li><b>Stanford AI Index 2026 — four signals</b>: $285.9bn US private AI investment in 2025; 88% of surveyed organizations used AI in 2025; SWE-bench Verified performance from 60% to nearly 100% in one year; −20% employment for software developers aged 22-25 since 2024 (decline concentrated in younger workers in exposed occupations; the report does not establish that AI alone caused it).</li><li><b>ILO, AI and the Future of Work (June 2026)</b>: productivity gains are real but uneven; large-scale job displacement remains limited — evidence points more to task transformation than mass job losses; time savings have not yet become measurable output. The key management challenge: turn local productivity gains into better work, measurable value and fairer outcomes.</li><li><b>Key skills for ESSEC graduates 2027 and after</b>: critical thinking, creativity, communication, leadership, data literacy, AI literacy, domain expertise, ability to work with AI agents.</li></ul>\n<h4>Case · The AI shock and business adaptation at Cned</h4>\n<ul><li>Cned (National Center for Distance Learning), founded in 1940; 136,000 trainees from K12 to lifelong learning. A fully remote, asynchronous model based on \"flipped learning\": no in-person or synchronous classes.</li><li>AI since 2020, before generative AI: Stellia (an EdTech/DeepTech company founded in 2019, LLMs and NLP) provides intelligent virtual assistants that turn educational content (text, video, audio) into structured knowledge bases, integrated with the LMS via APIs or browser extensions.</li><li>November 2022: ChatGPT goes public; the disruption immediately impacts education. Key challenge for the Cned model: no \"in class\" surveillance possible, no face-to-face.</li><li>Possible responses: returning to in-person tests and oral quizzes for assignments; synchronous testing for real-time detection; technology such as <b>TestWe</b> (a solution authorized by the CNIL, used in both the public sector — European Commission competitive exams — and the private sector, while being challenged: litigation in 2024).</li><li>Decision: take the initiative and communicate extensively with professional audiences, staff and the Cned's target audiences — a presentation at the Educatech Fair (November 2023).</li></ul>\n<h4>Case · Sacem, the URights platform with IBM</h4>\n<ul><li>Sacem: a CMO (collective management organization). Its licensing fees increased by 50% in less than 3 years; it licenses its repertoire and its partners' in more than 200 territories and has attracted more than 30 mandates from publishers.</li><li><b>2018: strategic alliance with IBM</b> to develop <b>URights</b>. Service chain: CWR and DSR ingestion → automatic and manual identification of works → claiming → invoicing and CCID → collecting payment → distributing → back-claims and unmatched/residual process.</li><li>Volumes: <b>170 trillion downloads and streams processed by Sacem IT</b> (2021 figures).</li><li><b>Matching is the \"biggest challenge\"</b>: mashups, covers, playlists, audio-visual, user generated content, live. Solutions: <b>fingerprinting</b> (BMAT, Soundmouse…) and <b>Melody ID</b> (technology recognizing a melody within a video).</li><li>URights: advanced search across all usage reports of the past 5 years, top reports per country/DSP/period, data exports; more than 60,000 usage reports available.</li><li>Technology: Sacem was the <b>first CMO to implement a blockchain system</b>, and the first to implement APIs for the registration of publishing and sub-publishing agreements, the registration of works and associated ownership, and daily/monthly charts.</li></ul>\n<h4>Reminder · videos to prepare (4 and 5)</h4>\n<p><b>Video 4 · Analytics — trends, technologies, types.</b> Analytics refers to the analysis of data using different mathematical techniques, to enable insights or improve decision making. The videos present three types of analytics (the slides add a fourth, diagnostic): <b>descriptive</b> (what has happened; data aggregation, data mining — customer feedback, sales numbers, website traffic), <b>predictive</b> (what will happen; statistical models and forecasting algorithms — the most famous application is credit scores), <b>prescriptive</b> (what to do; complex optimization and simulation to assess scenarios and prescribe the best course of action).</p>\n<p><b>Video 5 · Analytics — business models and business opportunities.</b> The <b>3 Vs of big data</b>: Volume (megabytes, gigabytes…), Velocity (real time, hourly, daily, monthly), Variety (text, click stream, audio, video). Top benefits of analytics: improved efficiency and productivity (operational), faster and more effective decision making (tactical), better financial performance (strategic). Data can also be monetized and sold (\"pay for attention\" model).</p>"
   ],
   [
    "cyber",
@@ -193,9 +193,17 @@
   [
    "data",
    [
-    "Analytics = analyse de données par techniques mathématiques pour éclairer ou améliorer la décision. 3 types : descriptive (ce qui s'est passé ; agrégation, data mining), predictive (ce qui va se passer ; modèles statistiques, ex. credit scores), prescriptive (que faire ; optimisation et simulation de scénarios).",
-    "3 Vs du Big data : Volume (méga/giga-octets), Velocity (real time, hourly, daily, monthly), Variety (text, click stream, audio, video).",
-    "Bénéfices de l'analytics : efficacité et productivité (opérationnel), décisions plus rapides et efficaces (tactique), meilleure performance financière (stratégique). Les données peuvent aussi être monétisées et vendues (modèle « pay for attention »)."
+    "Quatre types de business analytics : descriptive (what happened), diagnostic (why did it happen), predictive (what is likely to happen), prescriptive (what should we do) — « from insight to action and value ».",
+    "ERP (données opérationnelles) + CRM (données clients) + cloud (stockage et calcul) : la data analytics transforme ces informations en business intelligence.",
+    "Histoire de l'IA : 1950 question de Turing, 1956 conférence de Dartmouth (naissance de la discipline), hivers de l'IA (1960s-80s), révolution du deep learning depuis les années 2000. Obstacles levés : puissance de calcul, données disponibles, algorithmes.",
+    "IA (Russel et Norvig, 2021) : systèmes qui perçoivent, raisonnent, apprennent et agissent. 4 approches : thinking humanly (test de Turing), thinking rationally, acting rationally, acting beneficially (value alignment). Imbrication : IA ⊃ ML ⊃ deep learning ⊃ IA générative.",
+    "ML : supervised (exemples étiquetés), unsupervised (structure cachée), reinforcement (récompenses, pas d'étiquettes). Workflow : data preparation → training → evaluation/iteration → deployment/serving → monitoring.",
+    "IA générative : modèles (LLM) qui créent du contenu nouveau (texte, image, audio/vidéo, code). ChatGPT : tokenisation puis prédiction du mot suivant par probabilités ; temperature (aléatoire) et top-p (nucleus sampling) règlent le choix des mots.",
+    "Définitions : dataset (données d'entraînement), features (variables), training, model (représentation mathématique), parameters (valeurs ajustées), inference (produire un output), prediction (estimation du modèle).",
+    "Chaîne de valeur IA : hardware (fabs, data centers), software (modèles, cloud, data infra), apps. Investissement privé IA 2025 : 344,7 Md$ monde (+127,5 % sur un an), 285,9 Md$ US ; corporate mondial 581,7 Md$ (Stanford HAI).",
+    "Adoption : 88 % des organisations utilisent l'IA, 44 % à l'échelle de l'entreprise, 40 % des grandes entreprises déploient des agents (McKinsey 2026). ILO 2026 : transformation des tâches plutôt que suppressions massives ; gains de productivité réels mais inégaux. Emploi des développeurs 22-25 ans : −20 % depuis 2024 (Stanford).",
+    "Cas Cned : 100 % à distance (flipped learning), IA dès 2020 (Stellia), choc ChatGPT nov. 2022, antifraude TestWe (autorisé CNIL). Cas Sacem : URights avec IBM (2018), 170 000 milliards de téléchargements/streams (2021), matching = défi n°1 (fingerprinting, Melody ID), 1re CMO avec blockchain et API.",
+    "Vidéos 4-5 : 3 Vs du Big data (Volume, Velocity, Variety) ; bénéfices de l'analytics (opérationnel, tactique, stratégique) ; données monétisables (« pay for attention »)."
    ]
   ],
   [
@@ -303,7 +311,7 @@
   "dm": "D'après les slides de la séance 2",
   "cloud": "D'après les slides de la séance 3",
   "proj": "D'après les slides de la séance 4",
-  "ai": "Contenu de référence · slides pas encore publiées",
+  "ai": "D'après les slides de la séance 5 (publiées le 6 déc.)",
   "sec": "Contenu de référence · slides pas encore publiées",
   "plat": "Contenu de référence · slides pas encore publiées",
   "reg": "D'après les slides de la séance 8",
@@ -2194,6 +2202,222 @@
    ],
    1,
    "Data can be monetized and sold ; modèle « pay for attention »."
+  ],
+  [
+   "data",
+   "Selon les slides, quels sont les quatre types de business analytics ?",
+   [
+    "Descriptive, diagnostic, predictive, prescriptive",
+    "Descriptive, predictive, prescriptive, normative",
+    "Passive, active, predictive, prescriptive",
+    "Descriptive, exploratory, causal, prescriptive"
+   ],
+   0,
+   "De « what happened » à « what should we do » : descriptive, diagnostic, predictive, prescriptive."
+  ],
+  [
+   "data",
+   "La diagnostic analytics répond à la question…",
+   [
+    "What happened?",
+    "What should we do?",
+    "Why did it happen?",
+    "What is likely to happen?"
+   ],
+   2,
+   "Diagnostic = identifier les causes et les facteurs (pourquoi c'est arrivé)."
+  ],
+  [
+   "data",
+   "Selon le cours, quels systèmes alimentent la data analytics, qui les transforme en business intelligence ?",
+   [
+    "ERP (données opérationnelles), CRM (données clients) et cloud (stockage et calcul)",
+    "Uniquement le CRM et les réseaux sociaux",
+    "Les objets connectés et la blockchain",
+    "Les logiciels de bureautique et les e-mails"
+   ],
+   0,
+   "Slide « Business analytics and Enterprise IS » : ERP + CRM + cloud → data analytics → business value."
+  ],
+  [
+   "data",
+   "Quel événement de 1956 marque la naissance de l'IA comme discipline ?",
+   [
+    "Le test de Turing",
+    "La conférence de Dartmouth",
+    "La victoire de Deep Blue",
+    "La création du premier réseau de neurones"
+   ],
+   1,
+   "1950 : question de Turing ; 1956 : conférence de Dartmouth ; puis hivers de l'IA et révolution du deep learning."
+  ],
+  [
+   "data",
+   "Selon les slides, quels obstacles ont longtemps freiné la percée de l'IA ?",
+   [
+    "Puissance de calcul insuffisante ou trop chère, données limitées, algorithmes pas assez avancés",
+    "L'absence totale de recherches et l'interdiction légale",
+    "Uniquement le manque d'investisseurs",
+    "Le refus du public d'utiliser des machines"
+   ],
+   0,
+   "Les trois obstacles listés dans le cours."
+  ],
+  [
+   "data",
+   "Dans la grille de Russel et Norvig, « acting beneficially » renvoie…",
+   [
+    "à la maximisation du profit de l'entreprise",
+    "au problème de l'alignement de valeur (value alignment problem)",
+    "à la vitesse d'exécution du système",
+    "à l'imitation des émotions humaines"
+   ],
+   1,
+   "Pas seulement maximiser des objectifs : des comportements démontrablement bénéfiques."
+  ],
+  [
+   "data",
+   "Un modèle entraîné sur des paires étiquetées (image, « chat ») relève…",
+   [
+    "de l'unsupervised learning",
+    "du reinforcement learning",
+    "du supervised learning",
+    "du deep learning uniquement"
+   ],
+   2,
+   "Supervised : on lui dit exactement ce qui est correct, avec des exemples étiquetés."
+  ],
+  [
+   "data",
+   "Le reinforcement learning se distingue par…",
+   [
+    "l'absence d'étiquettes : un agent apprend en recevant des récompenses de son environnement",
+    "l'utilisation exclusive de textes traduits",
+    "l'impossibilité de s'améliorer avec l'expérience",
+    "la supervision humaine permanente"
+   ],
+   0,
+   "« No labels, just feedback » : agent → action sur l'environnement → récompense."
+  ],
+  [
+   "data",
+   "Quel est l'ordre du machine learning workflow présenté dans le cours ?",
+   [
+    "Model training → data preparation → monitoring → evaluation",
+    "Data preparation → model training → evaluation and iteration → deployment and serving → monitoring",
+    "Deployment → training → data preparation → evaluation",
+    "Monitoring → evaluation → training → data preparation"
+   ],
+   1,
+   "Cycle en cinq étapes (illustration Google Cloud), la dernière bouclant vers la première."
+  ],
+  [
+   "data",
+   "Comment ChatGPT génère-t-il du texte, selon les slides ?",
+   [
+    "En recopiant des phrases entières de sa base de données",
+    "En prédisant le mot suivant, choisi selon des probabilités apprises sur des milliards de mots",
+    "En traduisant d'abord tout en anglais",
+    "En interrogeant des humains en temps réel"
+   ],
+   1,
+   "Ex. « The cat sat on the… » → [mat] 85 %, [chair] 10 %, [lap] 3 %, [floor] 2 %."
+  ],
+  [
+   "data",
+   "Avec une temperature élevée (ex. 1,2), les réponses d'un LLM sont…",
+   [
+    "plus sûres et plus prévisibles",
+    "plus diverses et plus créatives",
+    "toujours fausses",
+    "plus courtes"
+   ],
+   1,
+   "La temperature contrôle l'aléatoire : basse = focused, haute = creative."
+  ],
+  [
+   "data",
+   "Le top-p (nucleus sampling) consiste à…",
+   [
+    "ne considérer que les mots les plus probables dont la probabilité cumulée dépasse p",
+    "choisir toujours le mot le plus probable",
+    "supprimer les p premiers mots du prompt",
+    "limiter la réponse à p tokens"
+   ],
+   0,
+   "Ex. top-p = 0,9 : seule la masse de probabilité des 90 % les plus probables est considérée."
+  ],
+  [
+   "data",
+   "Dans le vocabulaire du cours, les « parameters » sont…",
+   [
+    "les variables utilisées par le modèle",
+    "les valeurs numériques ajustées pendant l'entraînement",
+    "les données d'entraînement elles-mêmes",
+    "les estimations produites par le modèle"
+   ],
+   1,
+   "Features = variables ; parameters = valeurs ajustées pendant le training ; prediction = estimation du modèle."
+  ],
+  [
+   "data",
+   "Selon Stanford HAI (slides), l'investissement privé mondial dans l'IA en 2025 s'élève à…",
+   [
+    "285,9 Md$",
+    "344,7 Md$",
+    "581,7 Md$",
+    "127,5 Md$"
+   ],
+   1,
+   "344,7 Md$ dans le monde (+127,5 % sur un an) ; 285,9 Md$ rien qu'aux États-Unis ; 581,7 Md$ pour l'investissement corporate mondial total."
+  ],
+  [
+   "data",
+   "Selon McKinsey (The State of AI 2026), quelle part des organisations utilise l'IA dans au moins une fonction ?",
+   [
+    "40 %",
+    "44 %",
+    "60 %",
+    "88 %"
+   ],
+   3,
+   "88 % dans au moins une fonction ; 44 % à l'échelle de l'entreprise ; 40 % des grandes entreprises déploient des agents IA."
+  ],
+  [
+   "data",
+   "Selon l'ILO (2026), l'effet le mieux documenté de la GenAI sur l'emploi est…",
+   [
+    "une transformation des tâches plutôt que des suppressions massives d'emplois",
+    "la disparition déjà effective de la moitié des métiers",
+    "l'absence totale d'effet sur le travail",
+    "une baisse générale des salaires"
+   ],
+   0,
+   "Déplacement à grande échelle limité ; gains de productivité réels mais inégaux et pas encore mesurables en output."
+  ],
+  [
+   "data",
+   "Dans le cas Cned, quelle solution antifraude à distance, autorisée par la CNIL, est évoquée ?",
+   [
+    "ProctorU",
+    "TestWe",
+    "Examity",
+    "Moodle Proctoring"
+   ],
+   1,
+   "Utilisée dans le public (concours de la Commission européenne) et le privé ; contestée en justice en 2024."
+  ],
+  [
+   "data",
+   "Dans le cas Sacem, quel est présenté comme le « biggest challenge » ?",
+   [
+    "La facturation des éditeurs",
+    "Le matching entre les usages et les œuvres",
+    "La collecte des paiements",
+    "La traduction des rapports"
+   ],
+   1,
+   "Mashups, covers, playlists, UGC, live… Solutions : fingerprinting (BMAT, Soundmouse) et Melody ID."
   ]
  ],
  "cards": [],

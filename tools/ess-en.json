@@ -280,7 +280,8 @@
    "data": "Data analytics and AI",
    "cyber": "Data and cybersecurity",
    "plat": "Platforms and digital economy",
-   "reg": "Digital regulation"
+   "reg": "Digital regulation",
+   "sus": "S9 · IT, AI and sustainability"
   },
   "eval": "Written paper final exam: 45% (Tuesday 8 December, 16:30-17:30, time confirmed on the course Moodle page; true/false, MCQ and open questions; 2-page cheat sheet allowed). In-class group work: 30%. Oral participation: 25%. Attendance compulsory.",
   "pending": [
@@ -323,9 +324,17 @@
     "5 recommendations for an ERP: management sponsorship, external experts, user training, multidisciplinary approach, incremental implementation."
    ],
    "data": [
-    "Analytics = analysis of data with mathematical techniques to inform or improve decisions. 3 types: descriptive (what happened; aggregation, data mining), predictive (what will happen; statistical models, e.g. credit scores), prescriptive (what to do; optimisation and scenario simulation).",
-    "3 Vs of big data: Volume (mega/gigabytes), Velocity (real time, hourly, daily, monthly), Variety (text, click stream, audio, video).",
-    "Benefits of analytics: efficiency and productivity (operational), faster and better decisions (tactical), better financial performance (strategic). Data can also be monetised and sold (\"pay for attention\" model)."
+    "Four types of business analytics: descriptive (what happened), diagnostic (why did it happen), predictive (what is likely to happen), prescriptive (what should we do) — from insight to action and value.",
+    "ERP (operational data) + CRM (customer data) + cloud (storage and computing): data analytics turns this information into business intelligence.",
+    "History of AI: 1950 Turing's question, 1956 Dartmouth Conference (birth of the discipline), AI winters (1960s-80s), deep learning revolution from the 2000s. Obstacles crossed: computing power, data availability, algorithms.",
+    "AI (Russel and Norvig, 2021): systems that perceive, reason, learn and act. 4 approaches: thinking humanly (Turing test), thinking rationally, acting rationally, acting beneficially (value alignment). Nesting: AI ⊃ ML ⊃ deep learning ⊃ generative AI.",
+    "ML: supervised (labelled examples), unsupervised (hidden structure), reinforcement (rewards, no labels). Workflow: data preparation → training → evaluation/iteration → deployment/serving → monitoring.",
+    "Generative AI: models (LLMs) that create new content (text, image, audio/video, code). ChatGPT: tokenization, then next-word prediction with probabilities; temperature (randomness) and top-p (nucleus sampling) tune word choice.",
+    "Definitions: dataset (training information), features (variables), training, model (mathematical representation), parameters (adjusted values), inference (producing an output), prediction (the model's estimate).",
+    "AI value chain: hardware (fabs, data centers), software (models, cloud, data infra), apps. Private AI investment 2025: $344.7bn worldwide (+127.5% YoY), $285.9bn US; $581.7bn global corporate (Stanford HAI).",
+    "Adoption: 88% of organizations use AI, 44% at enterprise scale, 40% of large enterprises deploy AI agents (McKinsey 2026). ILO 2026: task transformation rather than mass job losses; real but uneven productivity gains. Employment of developers aged 22-25: −20% since 2024 (Stanford).",
+    "Cned case: fully remote (flipped learning), AI since 2020 (Stellia), ChatGPT shock Nov. 2022, TestWe anti-cheating (CNIL-authorized). Sacem case: URights with IBM (2018), 170 trillion downloads/streams (2021), matching = biggest challenge (fingerprinting, Melody ID), first CMO with blockchain and APIs.",
+    "Videos 4-5: 3 Vs of big data (Volume, Velocity, Variety); analytics benefits (operational, tactical, strategic); data can be monetized (\"pay for attention\")."
    ],
    "cyber": [
     "Cyber-resilience: anticipate, resist, recover, adapt, beyond prevention alone, which is never perfect.",
@@ -357,6 +366,21 @@
     "Others: Copyright directive (2019, article 17: proactive monitoring, press neighbouring right); right to repair (2024, USB-C, update transparency, against planned obsolescence); eIDAS 2 (2024, European digital identity wallet by end 2026); under discussion in November 2026: Digital Omnibus, Cybersecurity Act 2, Digital Networks Act, business wallets, CSAM regulation.",
     "United States: USA PATRIOT Act (2001, expands investigative powers, not unlimited access to data); FISA 702 (foreign intelligence targeting non-Americans located outside the US, under conditions); CLOUD Act (2018, US providers may have to produce data even if stored abroad, under legal process). Geopolitical tension: Trump tariff threats (25 August 2025) against digital rules.",
     "Takeaways: (1) cyber-regulation aims to frame cyberspace in all its dimensions; (2) the EU has produced many texts in 20 years; (3) its limits are geopolitical, legal and linked to innovation. In-class case: 2-page memo to an investor, identifying the EU/US texts that apply, explaining why they apply or not, and ending with a clear recommendation."
+   ],
+   "sus": [
+    "Digital is not immaterial: it rests on physical infrastructure (data centers, cloud, networks) and billions of devices. AI also consumes drinking water (cooling).",
+    "Four main sources of IS environmental impact: 1) data centers (electricity, cooling, water, carbon); 2) hardware and devices (rare metal extraction, manufacturing, transport, short replacement cycles); 3) networks and connectivity (mobile, fiber, telecom infrastructure, transmission); 4) e-waste (end of life, recycling, reuse, circular economy).",
+    "Sustainability (UN / Brundtland report 1989): meeting present needs without compromising future generations' ability to meet theirs. Frameworks: SDGs, 'doughnut economics' and planetary boundaries (Raworth 2017); readings by Purvis et al. (2019) and Kotlarsky et al. (2023).",
+    "Why sustainability matters: talent (67% more willing to apply, 68% to accept - IBM 2022; 89% of Gen Z want purpose - Deloitte), investors (over $30tn ESG assets, over $40tn by 2030 - Bloomberg 2024; sustainable funds more profitable: 12.5% vs 9.2% - Morgan Stanley 2025), consumers (49% bought a sustainable product last month - Globescan 2025; 90% prefer brands with sustainable packaging - Shorr 2025), regulation (CSRD: mandatory ESG reporting for ~50,000 EU companies; similar guidelines in China from 2026).",
+    "'Twin transformation' (Christmann et al., 2024): digital and sustainable transformation together, aligning efficiency, innovation and impact.",
+    "Facing climate change requires both adaptation AND mitigation; IS (data analytics, AI) brings solutions to both.",
+    "Examples where IT is key: agriculture (precision farming, water reduction), buildings (smart heating and lighting, energy management), energy (smart grids, renewables optimisation), transport (route optimisation, smart mobility, EVs and the power grid).",
+    "The 5 pillars of Green IT: 1) green infrastructure (reduce energy and water); 2) sustainable hardware (repair, reuse, extend lifespan); 3) green software (more efficient applications); 4) responsible cloud and AI (optimise computing resources and AI usage); 5) governance and measurement (measure the footprint, set targets, track results).",
+    "Five shifts of the AI era (Mikalef et al., 2025): passive → agentic (AI as an actor); controllable → autonomous; static → dynamic; explainable → inscrutable (opaque multi-layer processes); lightweight → compute-intensive (high demand for energy, data centers, cooling).",
+    "AI resilience triangle: sustainable AI (environmental, social, economic balance), resilience through AI, responsible AI (owning the consequences), sovereign AI (independent control of one's system).",
+    "Posture shift: from human-centric design to planet-centric design. Green UX Design builds climate into every detail of IT solutions.",
+    "Green IT starts with design choices: smaller applications, optimised data, longer device lifespans, efficient infrastructure, responsible AI.",
+    "Sustainability is a managerial responsibility: embed it in IS strategy, procurement, investment decisions, governance and performance indicators."
    ]
   },
   "infos": [
