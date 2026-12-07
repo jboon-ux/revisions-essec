@@ -68,5 +68,7 @@ def build(sid, lang):
             out.append(f'<h4>{E(TT.get(x["title"], x["title"]) if lang == "en" else x["title"])}</h4>{h}')
     return f'<!DOCTYPE html><html lang="{lang}"><head><meta charset="utf-8"><title>{E(d["name"])}</title><style>{CSS}</style></head><body>{"".join(out)}</body></html>'
 for sid in ('mm', 'it', 'law', 'str'):  # fin: fiche rédigée à la main dans tools/fin-sheet.html
-    for lang in (json.load(open(f'{ROOT}/data/{sid}.json'))['lang'].lower(),):
+    _langs = [json.load(open(f'{ROOT}/data/{sid}.json'))['lang'].lower()]
+    if sid == 'str' and 'fr' not in _langs: _langs.append('fr')  # fiche fr demandée le 7/12
+    for lang in _langs:
         h = build(sid, lang); open(f'/tmp/fiche-{sid}-{lang}.html', 'w').write(h); print(sid, lang, len(h))
