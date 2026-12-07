@@ -7,12 +7,11 @@
    "bls": "Business strategy (S4)",
    "plt": "Platforms, internet and AI (S5)",
    "ma": "Boundaries of the firm: M&A (S6)",
-   "mem": "The Memory case (S7)"
+   "mem": "The Memory case (S7)",
+   "bm": "Business models and CSR (S8)"
   },
   "eval": "Individual participation 25% · interim and final quizzes (Wooclap, individual) 25% · final group presentation 50%.",
-  "pending": [
-   "Strategy and society & business models (S8)"
-  ],
+  "pending": [],
   "ess": {
    "intro": [
     "Core question: why do some companies perform better than others?",
@@ -95,6 +94,20 @@
     "Dual track (funds + corporates): competition sets the price and protects against a walk-away; Carrefour refused to preserve neutrality (= the value).",
     "Vusion chosen at the same price (€80m): certainty, 100% cash at closing, plan and people; commercial synergies disappointed (revenue synergies are the hardest).",
     "A maximum is not a payment: €80m received at closing + €5m+€3m+€1m earn-out; the 'up to €50m' super bonus stayed out of reach."
+   ],
+   "bm": [
+    "A business model = how a firm creates, delivers and captures value (4 boxes: value proposition, profit formula, key resources, key processes).",
+    "Since the internet, the user is often not the payer (advertising, freemium, marketplaces): ask 'who pays?' for any model.",
+    "The model, not the product, decides where the profit is (Apple vs Xiaomi; Back Market vs Swappie).",
+    "Casadesus-Masanell and Ricart: strategy = the choice of a model; model = the logic that follows; tactics = the choices left.",
+    "Stress-testing a model: GMV × share kept = revenue; at Back Market, 2 commission points weigh 3x EBITDA; compare lifetime value and acquisition cost.",
+    "Magretta: the story test (makes sense for customers, partners, the firm) and the numbers test.",
+    "Externality: a cost or benefit borne by people outside the deal; CSR starts where the business model stops counting.",
+    "CSR = the firm's view; ESG = the investor's view; double materiality = impact (us to world) + financial (world to us).",
+    "Three places for CSR (Porter-Kramer): beside, around, inside the model - only CSR inside the model can be a competitive advantage.",
+    "A CSR strategy follows the kernel: diagnosis (value chain, double materiality), guiding policy, coherent actions; otherwise a list of good intentions.",
+    "The law in 4 steps: disclose (NRE 2001, CSRD), prevent (duty of vigilance 2017, CSDDD), prove (AGEC, EU 2026), answer in court (La Poste 2023; Dieselgate EUR 32bn).",
+    "Danone: societe a mission voted by 99% in 2020, Faber removed in 2021 - a mission does not protect from shareholders."
    ]
   },
   "infos": [
